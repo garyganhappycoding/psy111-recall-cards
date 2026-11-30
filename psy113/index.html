@@ -73,6 +73,9 @@ h1 em{color:var(--accent)}
 .btn.danger{color:var(--danger);border-color:var(--danger)}
 .btn.danger.armed{background:var(--danger);color:var(--paper)}
 .btn[disabled]{opacity:.5;cursor:default}
+.rcode{border:1px dashed var(--accent);border-radius:10px;padding:10px 12px;background:var(--bg)}
+.rcode-val{font-family:var(--mono);font-size:20px;letter-spacing:.06em;margin:6px 0;user-select:all;word-break:break-all}
+.acct .warnlink{color:var(--danger)}
 .link{all:unset;cursor:pointer;font-size:12px;color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 
 .group{margin-bottom:26px}
@@ -534,14 +537,35 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 
 <div class="scrim" id="lbox" hidden><img id="lbox-img" alt=""></div>
 
-<!-- sign-in sheet -->
-<div class="scrim" id="ascrim" hidden>
-  <form class="sheet" id="asheet" role="dialog" aria-modal="true" aria-labelledby="a-title" style="--c:var(--accent);--cbg:var(--bg)">
+<!-- account tools: forgot password, change password, recovery code -->
+<div class="scrim" id="rscrim" hidden>
+  <form class="sheet" id="rsheet" role="dialog" aria-modal="true" aria-labelledby="r-title" style="--c:var(--accent);--cbg:var(--bg)">
     <div class="sheet-in">
-      <div><div class="tag">Account</div><h3 id="a-title">Sign in</h3></div>
+      <div><div class="tag">Account</div><h3 id="r-title"></h3></div>
+      <p class="hint" id="r-intro"></p>
+      <div class="field" id="rf-email"><label class="label" for="r-email">Email</label><input type="email" id="r-email" autocomplete="username"></div>
+      <div class="field" id="rf-code"><label class="label" for="r-code">Recovery code</label><input type="text" id="r-code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX"></div>
+      <div class="field" id="rf-old"><label class="label" for="r-old">Current password</label><input type="password" id="r-old" autocomplete="current-password"></div>
+      <div class="field" id="rf-new"><label class="label" for="r-new">New password</label><input type="password" id="r-new" autocomplete="new-password"><span class="hint">At least 8 characters.</span></div>
+      <div class="rcode" id="rf-show"><div class="label">Your recovery code</div><div class="rcode-val" id="r-show"></div><button class="link" type="button" id="r-copy">Copy</button>
+        <p class="hint">Save it somewhere safe (a screenshot, your notes app or a password manager). It's the only way to reset your password if you forget it. It's shown once; you can make a new one any time while signed in.</p></div>
+      <div class="err" id="r-err" hidden></div>
+      <div class="sheet-foot">
+        <button class="btn primary" type="submit" id="r-go"></button>
+        <span class="spacer"></span>
+        <button class="btn" type="button" id="r-cancel">Cancel</button>
+      </div>
+    </div>
+  </form>
+</div>
+<!-- sign-in sheet -->
+<div class="scrim" id="uscrim" hidden>
+  <form class="sheet" id="usheet" role="dialog" aria-modal="true" aria-labelledby="u-title" style="--c:var(--accent);--cbg:var(--bg)">
+    <div class="sheet-in">
+      <div><div class="tag">Account</div><h3 id="u-title">Sign in</h3></div>
       <p class="hint" id="a-intro"></p>
       <div class="field"><label class="label" for="a-email">Email</label><input type="email" id="a-email" autocomplete="email"></div>
-      <div class="field"><label class="label" for="a-pass">Password</label><input type="password" id="a-pass" autocomplete="current-password"><span class="hint" id="a-passhint" hidden>At least 8 characters.</span></div>
+      <div class="field"><label class="label" for="a-pass">Password</label><input type="password" id="a-pass" autocomplete="current-password"><span class="hint" id="a-passhint" hidden>At least 8 characters.</span><button class="link" type="button" id="a-forgot">Forgot password?</button></div>
       <div class="err" id="a-err" hidden></div>
       <div class="sheet-foot">
         <button class="btn primary" type="submit" id="a-go">Sign in</button>
@@ -1079,7 +1103,7 @@ async function syncNow(){
 async function loadAccount(){
   const {data,error}=await sb.rpc("p113_get_state",{p_token:token});
   if(error){if(/not_signed_in/.test(error.message)){signedOut("");}else{setStatus("Couldn't load your saved progress. Try refreshing.")}return false}
-  user={email:data.email};
+  user={email:data.email,hasRecovery:data.has_recovery!==false};
   const localDeck=store.get("p113-local-deck2",null);
   done=new Set([...(data.done||[]),...done]);drafts={...drafts,...(data.drafts||{})};status={...status,...(data.status||{})};
   {const srv=data.attempts||{},m={};new Set([...Object.keys(srv),...Object.keys(attempts)]).forEach(k=>{const seen=new Set(),all=[];[...(attempts[k]||[]),...(srv[k]||[])].forEach(a=>{if(!seen.has(a.at)){seen.add(a.at);all.push(a)}});all.sort((x,y)=>y.at<x.at?-1:1);m[k]=all.slice(0,20)});attempts=m;}
@@ -1105,7 +1129,9 @@ function renderAcct(){
     const o=document.createElement("button");o.className="link";o.textContent="Sign out";
     o.onclick=async()=>{await syncNow();await sb.rpc("recall_sign_out",{p_token:token});signedOut("Signed out")};
     const d=document.createElement("button");d.className="link";d.textContent="Delete account";d.onclick=()=>openAuth("del");
-    el.append(w,o,d);
+    const pw=document.createElement("button");pw.className="link";pw.textContent="Change password";pw.onclick=()=>rOpen("change");
+    const rc=document.createElement("button");rc.className="link"+(user.hasRecovery?"":" warnlink");rc.textContent=user.hasRecovery?"Recovery code":"Set up password recovery";rc.onclick=()=>rOpen("newcode");
+    el.append(w,o,pw,rc,d);
   }else{
     const b=document.createElement("button");b.className="btn primary";b.textContent="Sign in to save progress";b.onclick=()=>openAuth("in");
     const c=document.createElement("button");c.className="link";c.textContent="Create account";c.onclick=()=>openAuth("up");
@@ -1114,21 +1140,21 @@ function renderAcct(){
 }
 function setMode(m){
   authMode=m;const up=m==="up",del=m==="del";
-  $("#a-switch").hidden=del;$("#a-email").readOnly=del;
-  $("#a-title").textContent=up?"Create an account":"Sign in";
+  $("#a-switch").hidden=del;$("#a-email").readOnly=del;$("#a-forgot").hidden=m!=="in";
+  $("#u-title").textContent=up?"Create an account":"Sign in";
   $("#a-intro").textContent=up?"Pick any email and password. You can start straight away — no email to confirm. Your revealed cards, paraphrases and card edits will follow you to any device.":"Sign in to load your saved progress on this device.";
   $("#a-go").textContent=up?"Create account":"Sign in";
   $("#a-switch").textContent=up?"I already have an account":"New here? Create an account";
   $("#a-pass").autocomplete=up?"new-password":"current-password";$("#a-passhint").hidden=!up;
-  if(del){$("#a-title").textContent="Delete your account";$("#a-intro").textContent="This permanently deletes your account and everything saved in it (PSY 111 and PSY 113), on every device. It can't be undone. Enter your password to confirm.";$("#a-go").textContent="Delete forever";$("#a-passhint").hidden=true}
+  if(del){$("#u-title").textContent="Delete your account";$("#a-intro").textContent="This permanently deletes your account and everything saved in it (PSY 111 and PSY 113), on every device. It can't be undone. Enter your password to confirm.";$("#a-go").textContent="Delete forever";$("#a-passhint").hidden=true}
   $("#a-err").hidden=true;$("#a-go").disabled=false;
 }
-function openAuth(m){setMode(m);$("#a-pass").value="";if(m==="del"&&user)$("#a-email").value=user.email;$("#ascrim").hidden=false;$("#a-email").focus()}
-function closeAuth(){$("#ascrim").hidden=true}
+function openAuth(m){setMode(m);$("#a-pass").value="";if(m==="del"&&user)$("#a-email").value=user.email;$("#uscrim").hidden=false;$("#a-email").focus()}
+function closeAuth(){$("#uscrim").hidden=true}
 function authErr(t){const e=$("#a-err");e.textContent=t;e.hidden=false;$("#a-go").disabled=false}
 $("#a-cancel").onclick=closeAuth;$("#a-switch").onclick=()=>setMode(authMode==="up"?"in":"up");
-$("#ascrim").onclick=e=>{if(e.target.id==="ascrim")closeAuth()};
-$("#asheet").addEventListener("submit",async e=>{
+$("#uscrim").onclick=e=>{if(e.target.id==="uscrim")closeAuth()};
+$("#usheet").addEventListener("submit",async e=>{
   e.preventDefault();$("#a-err").hidden=true;
   const email=$("#a-email").value.trim(),pass=$("#a-pass").value;
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){authErr("Enter a valid email address.");return}
@@ -1158,10 +1184,68 @@ $("#asheet").addEventListener("submit",async e=>{
     if(/invalid_email/.test(m)){authErr("Enter a valid email address.");return}
     authErr("Something went wrong. Check your connection and try again.");return;
   }
-  const data=res.token;
+  const data=res.token,rec=res.recovery;
   token=data;store.set("pr-token",token);closeAuth();setStatus("Loading your progress…");
   await loadAccount();
+  if(rec)rOpen("show",rec);
 });
+/* ---- account tools: forgot password, change password, recovery code ---- */
+let rMode="forgot";
+function rOpen(m,code){
+  rMode=m;const F={forgot:["email","code","new"],change:["old","new"],newcode:["old"],show:["show"]}[m];
+  ["email","code","old","new","show"].forEach(k=>{$("#rf-"+k).hidden=!F.includes(k)});
+  ["r-code","r-old","r-new"].forEach(id=>{$("#"+id).value=""});
+  const T={forgot:["Reset your password","Enter your email, the recovery code you saved when you created your account, and a new password.","Reset password"],
+    change:["Change password","Other devices will be signed out. This device stays signed in.","Change password"],
+    newcode:["Get a new recovery code","Enter your password. A new code replaces the old one, which stops working.","Show new code"],
+    show:["Save your recovery code","","I've saved it"]}[m];
+  $("#r-title").textContent=T[0];$("#r-intro").textContent=T[1];$("#r-intro").hidden=!T[1];$("#r-go").textContent=T[2];$("#r-go").disabled=false;
+  $("#r-cancel").hidden=m==="show";$("#r-err").hidden=true;
+  if(m==="forgot")$("#r-email").value=$("#a-email").value||"";
+  if(m==="show"){$("#r-show").textContent=code;$("#r-copy").textContent="Copy"}
+  $("#rscrim").hidden=false;
+  const f={forgot:"#r-email",change:"#r-old",newcode:"#r-old",show:"#r-go"}[m];setTimeout(()=>$(f).focus(),0);
+}
+function rClose(){$("#rscrim").hidden=true}
+function rErr(t){const e=$("#r-err");e.textContent=t;e.hidden=false;$("#r-go").disabled=false}
+$("#r-cancel").onclick=rClose;
+$("#r-copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#r-show").textContent);$("#r-copy").textContent="Copied"}catch(e){$("#r-copy").textContent="Select and copy it"}};
+$("#a-forgot").onclick=()=>{closeAuth();rOpen("forgot")};
+function rMsg(m){
+  if(/invalid_code/.test(m))return "That email and recovery code don't match.";
+  if(/invalid_login/.test(m))return "Wrong password.";
+  if(/too_many_attempts/.test(m))return "Too many wrong tries. Wait an hour, then try again.";
+  if(/weak_password/.test(m))return "Use a new password with at least 8 characters.";
+  if(/long_password/.test(m))return "Use a password of 72 characters or fewer.";
+  return "Something went wrong. Check your connection and try again.";
+}
+$("#rsheet").addEventListener("submit",async e=>{
+  e.preventDefault();$("#r-err").hidden=true;
+  if(rMode==="show"){rClose();if(user){user.hasRecovery=true;renderAcct()}return}
+  const nw=$("#r-new").value;
+  if(rMode==="forgot"){
+    const email=$("#r-email").value.trim();
+    if(!email||!$("#r-code").value.trim()){rErr("Enter your email and recovery code.");return}
+    if(nw.length<8){rErr("Use a new password with at least 8 characters.");return}
+    $("#r-go").disabled=true;
+    const {data,error}=await sb.rpc("recall_reset_password",{p_email:email,p_code:$("#r-code").value,p_new:nw});
+    const m=error?(error.message||"network"):(data&&data.error)||"";
+    if(m){rErr(rMsg(m));return}
+    token=data.token;store.set("pr-token",token);setStatus("Password reset. Loading your progress…");
+    rOpen("show",data.recovery);await loadAccount();return;
+  }
+  if(!token){rClose();openAuth("in");return}
+  const old=$("#r-old").value;if(!old){rErr("Enter your current password.");return}
+  if(rMode==="change"&&nw.length<8){rErr("Use a new password with at least 8 characters.");return}
+  $("#r-go").disabled=true;
+  const {data,error}=rMode==="change"?await sb.rpc("recall_change_password",{p_token:token,p_old:old,p_new:nw}):await sb.rpc("recall_new_recovery_code",{p_token:token,p_password:old});
+  const m=error?(error.message||"network"):(data&&data.error)||"";
+  if(/not_signed_in/.test(m)){rClose();signedOut("Your session ended. Sign in again.");return}
+  if(m){rErr(rMsg(m));return}
+  if(rMode==="change"){rClose();setStatus("Password changed");return}
+  rOpen("show",data.recovery);
+});
+
 
 document.addEventListener("keydown",e=>{
   if(!$("#lbox").hidden){if(e.key==="Escape")$("#lbox").hidden=true;return}
@@ -1172,6 +1256,7 @@ document.addEventListener("keydown",e=>{
       if((e.key==="Enter"||e.key==="ArrowRight")&&quiz.answered){e.preventDefault();$("#q-next").click();return}}
     if(e.key==="Escape"&&!$("#q-done").hidden)closeQuiz();
     return}
+  if(!$("#rscrim").hidden){if(e.key==="Escape"&&rMode!=="show")rClose();return}
   if(!$("#escrim").hidden){if(e.key==="Escape")closeEditor();return}
   if($("#scrim").hidden)return;if(e.key==="Escape")closeCard();
   if(e.target.tagName==="TEXTAREA"){
