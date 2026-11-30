@@ -603,7 +603,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
       <div><div class="tag">Account</div><h3 id="a-title">Sign in</h3></div>
       <p class="hint" id="a-intro"></p>
       <div class="field"><label class="label" for="a-email">Email</label><input type="email" id="a-email" autocomplete="email"></div>
-      <div class="field"><label class="label" for="a-pass">Password</label><input type="password" id="a-pass" autocomplete="current-password"><span class="hint" id="a-passhint" hidden>At least 6 characters.</span></div>
+      <div class="field"><label class="label" for="a-pass">Password</label><input type="password" id="a-pass" autocomplete="current-password"><span class="hint" id="a-passhint" hidden>At least 8 characters.</span></div>
       <div class="err" id="a-err" hidden></div>
       <div class="sheet-foot">
         <button class="btn primary" type="submit" id="a-go">Sign in</button>
@@ -1157,7 +1157,8 @@ function renderAcct(){
     const w=document.createElement("span");w.className="who";w.textContent="Signed in as "+user.email;
     const o=document.createElement("button");o.className="link";o.textContent="Sign out";
     o.onclick=async()=>{await syncNow();await sb.rpc("recall_sign_out",{p_token:token});signedOut("Signed out")};
-    el.append(w,o);
+    const d=document.createElement("button");d.className="link";d.textContent="Delete account";d.onclick=()=>openAuth("del");
+    el.append(w,o,d);
   }else{
     const b=document.createElement("button");b.className="btn primary";b.textContent="Sign in to save progress";b.onclick=()=>openAuth("in");
     const c=document.createElement("button");c.className="link";c.textContent="Create account";c.onclick=()=>openAuth("up");
@@ -1165,15 +1166,17 @@ function renderAcct(){
   }
 }
 function setMode(m){
-  authMode=m;const up=m==="up";
+  authMode=m;const up=m==="up",del=m==="del";
+  $("#a-switch").hidden=del;$("#a-email").readOnly=del;
   $("#a-title").textContent=up?"Create an account":"Sign in";
   $("#a-intro").textContent=up?"Pick any email and password. You can start straight away — no email to confirm. Your revealed cards, paraphrases and card edits will follow you to any device.":"Sign in to load your saved progress on this device.";
   $("#a-go").textContent=up?"Create account":"Sign in";
   $("#a-switch").textContent=up?"I already have an account":"New here? Create an account";
   $("#a-pass").autocomplete=up?"new-password":"current-password";$("#a-passhint").hidden=!up;
+  if(del){$("#a-title").textContent="Delete your account";$("#a-intro").textContent="This permanently deletes your account and everything saved in it (PSY 111 and PSY 113), on every device. It can't be undone. Enter your password to confirm.";$("#a-go").textContent="Delete forever";$("#a-passhint").hidden=true}
   $("#a-err").hidden=true;$("#a-go").disabled=false;
 }
-function openAuth(m){setMode(m);$("#a-pass").value="";$("#ascrim").hidden=false;$("#a-email").focus()}
+function openAuth(m){setMode(m);$("#a-pass").value="";if(m==="del"&&user)$("#a-email").value=user.email;$("#ascrim").hidden=false;$("#a-email").focus()}
 function closeAuth(){$("#ascrim").hidden=true}
 function authErr(t){const e=$("#a-err");e.textContent=t;e.hidden=false;$("#a-go").disabled=false}
 $("#a-cancel").onclick=closeAuth;$("#a-switch").onclick=()=>setMode(authMode==="up"?"in":"up");
@@ -1182,18 +1185,33 @@ $("#asheet").addEventListener("submit",async e=>{
   e.preventDefault();$("#a-err").hidden=true;
   const email=$("#a-email").value.trim(),pass=$("#a-pass").value;
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){authErr("Enter a valid email address.");return}
-  if(authMode==="up"&&pass.length<6){authErr("Use a password with at least 6 characters.");return}
+  if(authMode==="up"&&pass.length<8){authErr("Use a password with at least 8 characters.");return}
   if(!pass){authErr("Enter your password.");return}
+  if(authMode==="del"){
+    $("#a-go").disabled=true;$("#a-go").textContent="Deleting…";
+    const {data,error}=await sb.rpc("recall_delete_account",{p_token:token,p_password:pass});
+    const m=error?(error.message||""):(data&&data.error)||"";
+    if(!error&&data&&data.ok){closeAuth();signedOut("Your account and its saved data were deleted");return}
+    setMode("del");
+    if(/invalid_login/.test(m)){authErr("Wrong password.");return}
+    if(/not_signed_in/.test(m)){closeAuth();signedOut("Your session ended. Sign in again first.");return}
+    authErr("Something went wrong. Check your connection and try again.");return;
+  }
   $("#a-go").disabled=true;$("#a-go").textContent=authMode==="up"?"Creating…":"Signing in…";
-  const {data,error}=await sb.rpc(authMode==="up"?"recall_sign_up":"recall_sign_in",{p_email:email,p_password:pass});
-  if(error){
-    const m=error.message||"";setMode(authMode);
-    if(/account_exists/.test(m)){authErr("An account with this email already exists. Sign in instead.");setMode("in");authErr("An account with this email already exists. Sign in instead.");return}
+  const {data:res,error:rpcErr}=await sb.rpc("recall_login",{p_mode:authMode,p_email:email,p_password:pass});
+  const m=rpcErr?(rpcErr.message||"network"):(res&&res.error)||(res&&res.token?"":"unknown");
+  if(m){
+    setMode(authMode);
+    if(/account_exists/.test(m)){setMode("in");authErr("An account with this email already exists. Sign in instead.");return}
     if(/invalid_login/.test(m)){authErr("Wrong email or password.");return}
-    if(/weak_password/.test(m)){authErr("Use a password with at least 6 characters.");return}
+    if(/too_many_attempts/.test(m)){authErr("Too many wrong tries. Wait 15 minutes, then try again.");return}
+    if(/too_many_signups/.test(m)){authErr("Too many new accounts from this network. Try again in an hour.");return}
+    if(/weak_password/.test(m)){authErr("Use a password with at least 8 characters.");return}
+    if(/long_password/.test(m)){authErr("Use a password of 72 characters or fewer.");return}
     if(/invalid_email/.test(m)){authErr("Enter a valid email address.");return}
     authErr("Something went wrong. Check your connection and try again.");return;
   }
+  const data=res.token;
   token=data;store.set("pr-token",token);closeAuth();setStatus("Loading your progress…");
   await loadAccount();
 });
