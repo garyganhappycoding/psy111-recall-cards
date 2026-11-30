@@ -124,6 +124,10 @@ textarea{resize:vertical}
 .try{min-height:72px}
 .field{display:flex;flex-direction:column;gap:6px}
 .hint{font-size:12px;color:var(--muted)}
+.tipbox{margin-top:10px;border:1px dashed var(--line);border-radius:10px;padding:8px 10px;background:var(--bg)}
+.tipbox label{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:600;color:var(--muted)}
+.tipbox textarea{width:100%;min-height:52px;resize:vertical;border:0;background:transparent;font:inherit;font-size:14px;line-height:1.45;color:var(--ink);padding:4px 0 0;outline:none}
+.tipbox .saved{font-weight:400}
 .err{font-size:13px;color:var(--danger)}
 .flip{animation:flip .38s ease}
 @keyframes flip{from{transform:perspective(900px) rotateY(85deg);opacity:.2}to{transform:none;opacity:1}}
@@ -508,7 +512,8 @@ td.orig .btn{font-size:12px;padding:5px 10px}
       <div class="s-head"><div class="tag" id="s-tag"></div><h3 id="s-name"></h3><span class="step" id="s-step"></span></div>
       <div class="s-body">
       <div class="s-clues"><div class="cluehead"><span class="label">Clues</span><button class="cluebtn" id="s-cluebtn" aria-expanded="false" aria-controls="s-clues">Show clues</button></div><div class="clues" id="s-clues" hidden></div></div>
-      <div id="s-learn" class="s-cols"><div class="s-main field"><div class="label">Read and understand</div><div class="answer" id="s-learn-ans"></div><span class="hint">When you've got it, tap “Done, test me” to flip the card and answer from memory.</span></div><div class="src" id="s-src1" hidden></div></div>
+      <div id="s-learn" class="s-cols"><div class="s-main field"><div class="label">Read and understand</div><div class="answer" id="s-learn-ans"></div><span class="hint">When you've got it, tap “Done, test me” to flip the card and answer from memory.</span>
+        <div class="tipbox"><label for="s-tip"><span>💡 My memory trick or interesting fact</span><span class="saved" id="s-tipsaved"></span></label><textarea id="s-tip" placeholder="e.g. a mnemonic, an example from your life, a funny link… (saves automatically)"></textarea></div></div><div class="src" id="s-src1" hidden></div></div>
       <div id="s-test" class="s-cols"><div class="s-main field">
         <textarea class="try" id="s-try" placeholder="Explain it in your own words before revealing…" aria-label="Your explanation"></textarea>
         <div class="answer hidden" id="s-answer" aria-live="polite"></div>
@@ -1038,7 +1043,7 @@ function openCard(id,opt){
   points($("#s-learn-ans"),c.ans);
   const a=$("#s-answer");points(a,c.ans);a.classList.add("hidden");a.setAttribute("aria-hidden","true");
   $("#s-rate").hidden=!status[id];paintRate();$("#s-savednote").hidden=true;$("#s-hist").open=false;$("#s-hist").hidden=true;
-  $("#s-try").value=drafts[c.id]||"";
+  $("#s-try").value=drafts[c.id]||"";$("#s-tip").value=drafts["tip:"+c.id]||"";$("#s-tipsaved").textContent="";
   $("#s-count").textContent=!spinCtx&&idx>=0?`${idx+1} / ${list.length}`:"";
   $("#s-prev").hidden=$("#s-next").hidden=spinCtx;$("#s-spin").hidden=!spinCtx;
   const f=opt.face||(mode==="learn"?"learn":"test");
@@ -1064,6 +1069,7 @@ document.querySelectorAll("#s-rate button").forEach(b=>b.onclick=()=>{
   saveStatus();paintRate();renderHist();
 });
 $("#s-try").oninput=e=>{drafts[cur]=e.target.value;saveDrafts()};
+$("#s-tip").oninput=e=>{const v=e.target.value;if(v.trim())drafts["tip:"+cur]=v;else delete drafts["tip:"+cur];saveDrafts();$("#s-tipsaved").textContent="Saved"};
 $("#s-prev").onclick=()=>step(-1);$("#s-next").onclick=()=>step(1);$("#s-close").onclick=closeCard;
 $("#s-edit").onclick=()=>{$("#scrim").hidden=true;openEditor(cur)};
 $("#scrim").onclick=e=>{if(e.target.id==="scrim")closeCard()};
