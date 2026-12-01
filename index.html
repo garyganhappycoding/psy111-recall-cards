@@ -387,6 +387,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .mbcard .top{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:12px;color:var(--muted)}
 .mbcard .top .deck{font-family:var(--mono);text-transform:uppercase;letter-spacing:.04em}
 .mbcard .q{font-weight:600;font-size:16px;line-height:1.45}
+.x-q,.mbcard .q{white-space:pre-line}
 .mbcard ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:3px;font-size:15px}
 .mbcard ol li.right{color:var(--ok);font-weight:600}.mbcard ol li.yours{color:var(--bad);text-decoration:line-through}
 .mbcard .why{color:var(--muted);font-size:14px}
@@ -466,8 +467,9 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 
   <section id="view-xexam" hidden>
     <div class="exambox">
-      <div><h2 class="xh">Exam mode</h2><p class="note">Practise under exam conditions: Section A has 50 scenario-based MCQs from every chapter, and Section B has 2 essay questions. You get no feedback until you submit. Then you see your MCQ score, why each answer is right, and the model answers with a checklist to mark your essays.</p></div>
+      <div><h2 class="xh">Exam mode</h2><p class="note">Practise under exam conditions: Section A has 50 exam-style MCQs in many formats (scenarios, I/II/III combinations, "which is FALSE", sequences, statement + reason, and more), and Section B has 2 essay questions. By default the paper covers only the final exam: Modules 2 and 3 (biopsychology and cognitive psychology). You get no feedback until you submit. Then you see your MCQ score, why each answer is right, and the model answers with a checklist to mark your essays.</p></div>
       <div class="field"><span class="label">Paper</span><div class="seg" role="group" aria-label="Paper" id="xx-fmt"><button data-f="full">Full exam (50 MCQ + 2 essays)</button><button data-f="mcq">MCQs only</button><button data-f="essay">Essays only</button></div></div>
+      <div class="field"><span class="label">Chapters</span><div class="seg" role="group" aria-label="Chapters" id="xx-scope"><button data-s="final">Final exam: Modules 2 &amp; 3</button><button data-s="all">All chapters</button></div><span class="hint">Final exam = Nerve Cells, Synapses, Nervous System, Sensation &amp; Perception, Memory, Learning 1, Learning 2, Language &amp; Thought.</span></div>
       <div class="field"><span class="label">Timer</span><div class="seg" role="group" aria-label="Timer" id="xx-time"><button data-t="0">No timer</button><button data-t="60">60 min</button><button data-t="90">90 min</button><button data-t="120">2 hours</button><button data-t="150">2.5 hours</button></div></div>
       <div><button class="btn primary" id="xx-go">Start exam</button> <span class="hint" id="xx-bank"></span></div>
       <div class="xhist" id="xx-histbox" hidden>
@@ -479,7 +481,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-essays" hidden>
-    <p class="note">Every essay question, for practice. Each one is a scenario worth 20 marks: write your answer, then reveal the model answer and tick the checklist to mark yourself.</p>
+    <p class="note">Essay questions for the final exam (Modules 2 &amp; 3). To see the other chapters too, choose "All chapters" in Exam mode. Each one is a scenario worth 20 marks: write your answer, then reveal the model answer and tick the checklist to mark yourself.</p>
     <div class="toolbar" id="es-filter"></div>
     <div class="artgrid" id="es-grid"></div>
   </section>
@@ -1403,14 +1405,19 @@ function mbRemove(id){if(mistakes[id])mistakes[id]={...mistakes[id],removed:true
 function mbBtn(id,pick){const b=document.createElement("button");b.className="mbadd";
   const paint=()=>{const on=inMB(id);b.setAttribute("aria-pressed",on);b.textContent=on?"✓ In your mistake book":"＋ Add to mistake book";b.title=on?"Tap to remove it from your mistake book":"Save this question so you can review it and write notes"};
   b.onclick=e=>{e.stopPropagation();if(inMB(id))mbRemove(id);else mbAdd(id,pick);mbSave();paint();document.querySelectorAll(".mbaddall").forEach(x=>x.dispatchEvent(new Event("repaint")))};paint();return b}
+const FINAL_DECKS=["Nerve Cells","Synapses","Nervous System","Sensation & Perception","Memory","Learning 1","Learning 2","Language & Thought"];
+let xScope=store.get("pr-xscope","final");
+const inScope=d=>xScope==="all"||FINAL_DECKS.includes(d);
+const scopeMCQ=()=>XMCQ.filter(m=>inScope(m.deck)),scopeEss=()=>ESSAYS.filter(e=>e.decks.every(inScope));
 let xFmt=store.get("pr-xfmt","full"),xTime=store.get("pr-xtime",0),X=null,xTick=null;
 const ETYPE={A:"Analyse the scenario",B:"Compare theories",C:"Design an intervention",D:"Cross-chapter case"};
 function fmtDur(sec){sec=Math.max(0,Math.round(sec));const h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s2=sec%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s2).padStart(2,"0")}
 function segSet(sel,attr,val,cb){document.querySelectorAll(sel+" button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset[attr])===String(val));b.onclick=()=>cb(b.dataset[attr])})}
 function renderXSetup(){
   segSet("#xx-fmt","f",xFmt,v=>{xFmt=v;store.set("pr-xfmt",v);renderXSetup()});
+  segSet("#xx-scope","s",xScope,v=>{xScope=v;store.set("pr-xscope",v);renderXSetup()});
   segSet("#xx-time","t",xTime,v=>{xTime=+v;store.set("pr-xtime",xTime);renderXSetup()});
-  $("#xx-bank").textContent=`${XMCQ.length} exam MCQs and ${ESSAYS.length} essay questions in the bank. Every attempt is a new random paper.`;
+  $("#xx-bank").textContent=`${scopeMCQ().length} exam MCQs and ${scopeEss().length} essay questions in ${xScope==="all"?"the bank":"the final-exam bank"}. Every attempt is a new random paper.`;
   renderXHistory();
 }
 const pct=(a,b)=>b?Math.round(a/b*100):null;
@@ -1475,13 +1482,20 @@ function startRedo(ids){
   $("#xscrim").hidden=false;$("#x-timer").hidden=true;clearInterval(xTick);renderX();$("#xsheet").focus({preventScroll:true});
 }
 function pickXMCQ(n){
-  const by={};XMCQ.forEach(m=>(by[m.deck]=by[m.deck]||[]).push(m));Object.keys(by).forEach(k=>by[k]=shuffleArr(by[k]));
+  // spread across chapters; within a chapter, mix question formats and prefer questions not seen in recent papers
+  const recent=new Set(xExams.slice(0,3).flatMap(x=>(x.items||[]).map(it=>it.id)));
+  const by={};scopeMCQ().forEach(m=>(by[m.deck]=by[m.deck]||[]).push(m));
+  Object.keys(by).forEach(k=>{const fresh=shuffleArr(by[k].filter(m=>!recent.has(m.id))),old=shuffleArr(by[k].filter(m=>recent.has(m.id)));
+    const ordered=[],used=new Set();                       // round-robin over formats so one paper isn't all the same type
+    for(const pool of [fresh,old]){const byT={};pool.forEach(m=>(byT[m.type]=byT[m.type]||[]).push(m));const ts=shuffleArr(Object.keys(byT));
+      while(ts.some(t=>byT[t].length))for(const t of ts){const m=byT[t].shift();if(m)ordered.push(m)}}
+    by[k]=ordered.reverse()});                             // pop() takes from the end
   const keys=shuffleArr(Object.keys(by)),out=[];while(out.length<n&&keys.some(k=>by[k].length)){for(const k of keys){if(out.length>=n)break;const m=by[k].pop();if(m)out.push(m)}}
   return shuffleArr(out).map(m=>({id:m.id,opts:shuffleArr(m.opts.slice()),pick:null,flag:false}));
 }
 function pickEssays(n){
   // two essays from different areas where possible, least-practised first
-  const seen=new Set(),out=[];const pool=shuffleArr(ESSAYS.slice()).sort((a,b)=>((esState[a.id]||{}).best!=null)-((esState[b.id]||{}).best!=null));
+  const seen=new Set(),out=[];const pool=shuffleArr(scopeEss()).sort((a,b)=>((esState[a.id]||{}).best!=null)-((esState[b.id]||{}).best!=null));
   for(const e of pool){if(out.length>=n)break;if(e.decks.some(d=>seen.has(d)))continue;out.push(e);e.decks.forEach(d=>seen.add(d))}
   for(const e of pool){if(out.length>=n)break;if(!out.includes(e))out.push(e)}
   return out.map(e=>({id:e.id,ans:{}}));
@@ -1576,7 +1590,7 @@ function renderXResults(){
       all.addEventListener("repaint",paint);paint();body.appendChild(all)}
     const rv=document.createElement("div");rv.className="x-review";
     wrong.forEach(({it,i,m})=>{const d=document.createElement("div");d.className="x-rev";
-      const q=document.createElement("div");q.textContent=`Q${i+1}. ${m.q}`;q.style.fontWeight="600";
+      const q=document.createElement("div");q.textContent=`Q${i+1}. ${m.q}`;q.style.fontWeight="600";q.style.whiteSpace="pre-line";
       const y=document.createElement("span");y.className="yours";y.textContent=it.pick==null?"You didn't answer.":`Your answer: ${it.pick}`;
       const r=document.createElement("span");r.className="right";r.textContent=`Answer: ${m.opts[m.a]}`;
       const w=document.createElement("span");w.className="why";w.textContent=m.why;d.append(q,y,r,w,mbBtn(it.id,it.pick));rv.appendChild(d)});
@@ -1670,7 +1684,7 @@ function renderEssayList(){
   const f=$("#es-filter");f.innerHTML="";
   [["all","All types"],...Object.entries(ETYPE).map(([k,v])=>[k,`${k} · ${v}`])].forEach(([k,t])=>{const b=document.createElement("button");b.className="chip";b.textContent=t;b.setAttribute("aria-pressed",esType===k);b.onclick=()=>{esType=k;renderEssayList()};f.appendChild(b)});
   const g=$("#es-grid");g.innerHTML="";
-  ESSAYS.filter(e=>esType==="all"||e.type===esType).forEach(e=>{const b=document.createElement("button");b.className="artcard";b.style.setProperty("--lv",{A:"var(--accent)",B:"var(--warn)",C:"var(--ok)",D:"var(--bad)"}[e.type]||"var(--accent)");
+  ESSAYS.filter(e=>(esType==="all"||e.type===esType)&&e.decks.every(inScope)).forEach(e=>{const b=document.createElement("button");b.className="artcard";b.style.setProperty("--lv",{A:"var(--accent)",B:"var(--warn)",C:"var(--ok)",D:"var(--bad)"}[e.type]||"var(--accent)");
     const st=esState[e.id];b.innerHTML='<span class="lvl"></span><h4></h4><span class="meta"></span><span class="best"></span>';
     b.querySelector(".lvl").textContent=`Type ${e.type} · ${ETYPE[e.type]||""}`;b.querySelector("h4").textContent=e.title;b.querySelector(".meta").textContent=e.decks.join(" · ");
     b.querySelector(".best").textContent=st&&st.best!=null?`Best: ${st.best}/${e.total}`:(st&&st.ans&&Object.values(st.ans).some(t=>t&&t.trim())?"Draft saved":"Not tried yet");

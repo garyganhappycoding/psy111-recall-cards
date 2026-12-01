@@ -2434,5 +2434,1769 @@
   ],
   "a": 0,
   "why": "'Elephant' is a single unit of meaning — its parts don't carry meaning on their own. 'Play + ing', 'book + s' and 'un + kind' each combine two morphemes, like the lecture example 'playing'."
+ },
+ {
+  "id": "xf-1",
+  "deck": "Nerve Cells",
+  "type": "definition",
+  "q": "Which glial cell builds the myelin sheath around axons in the peripheral nervous system and can help a damaged nerve repair itself?",
+  "opts": [
+   "Schwann cell",
+   "Oligodendrocyte",
+   "Astrocyte",
+   "Microglia"
+  ],
+  "a": 0,
+  "why": "Schwann cells myelinate axons in the PNS and can reconnect and repair. Oligodendrocytes do the same job in the CNS but damage there is more likely to be permanent."
+ },
+ {
+  "id": "xf-2",
+  "deck": "Nerve Cells",
+  "type": "roman",
+  "q": "Which statements about the sodium-potassium pump are correct?\nI. It pushes 3 sodium ions out and draws 2 potassium ions in.\nII. It needs energy (ATP) to work.\nIII. It causes the depolarisation phase of the action potential.",
+  "opts": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Depolarisation happens when sodium rushes IN through opened sodium channels. The pump works afterwards, using ATP, to restore the resting potential."
+ },
+ {
+  "id": "xf-3",
+  "deck": "Nerve Cells",
+  "type": "sequence",
+  "q": "Which sequence of events during an action potential is correct?",
+  "opts": [
+   "Na⁺ channels open, Na⁺ rushes in → Na⁺ channels close at the peak → K⁺ flows out → hyperpolarisation → pump restores rest",
+   "K⁺ channels open, K⁺ rushes in → Na⁺ flows out → depolarisation → hyperpolarisation → pump restores rest",
+   "Na⁺ rushes in → hyperpolarisation → K⁺ channels open, K⁺ flows out → depolarisation → pump restores rest",
+   "Pump pushes Na⁺ into the cell → depolarisation → K⁺ channels close at the peak → neuron returns to rest"
+  ],
+  "a": 0,
+  "why": "Sodium entry depolarises the neuron; at the peak sodium channels close while potassium channels stay open; potassium leaving overshoots below rest (hyperpolarisation); the pump then restores −70 mV."
+ },
+ {
+  "id": "xf-4",
+  "deck": "Nerve Cells",
+  "type": "false",
+  "q": "Which statement about action potentials is FALSE?",
+  "opts": [
+   "A stronger stimulus produces a larger action potential",
+   "The action potential begins at the axon hillock",
+   "Stimulus strength is coded by how often neurons fire",
+   "No stimulus can trigger firing in the absolute refractory period"
+  ],
+  "a": 0,
+  "why": "All-or-none law: action potentials are the same size within a neuron. Strength is signalled by firing frequency and by the number of neurons firing."
+ },
+ {
+  "id": "xf-5",
+  "deck": "Nerve Cells",
+  "type": "match",
+  "q": "Which pairing of neuron type and description is correct?",
+  "opts": [
+   "Afferent neuron: carries sensory information towards the CNS",
+   "Efferent neuron: carries touch information from skin to the brain",
+   "Interneuron: carries commands straight from the brain to the eyes",
+   "Motor neuron: carries pain information from the skin to the CNS"
+  ],
+  "a": 0,
+  "why": "Afferent = arriving (sensory neurons into the CNS). Efferent = exiting (motor neurons from the CNS to muscles). Interneurons sit in the spinal cord/brain linking the two."
+ },
+ {
+  "id": "xf-6",
+  "deck": "Nerve Cells",
+  "type": "analogy",
+  "q": "Oligodendrocyte is to the central nervous system as ______ is to the peripheral nervous system.",
+  "opts": [
+   "Schwann cell",
+   "Astrocyte",
+   "Radial glia",
+   "Microglia"
+  ],
+  "a": 0,
+  "why": "Both build myelin; oligodendrocytes in the CNS, Schwann cells in the PNS."
+ },
+ {
+  "id": "xf-7",
+  "deck": "Nerve Cells",
+  "type": "data",
+  "q": "A recording shows a neuron's membrane at −70 mV, rising to +40 mV, dropping to −80 mV, then settling back at −70 mV. What does the −80 mV reading show?",
+  "opts": [
+   "Hyperpolarisation: K⁺ has flowed out past the resting level",
+   "Depolarisation: Na⁺ is still rushing into the neuron",
+   "The threshold of excitement has just been reached",
+   "The resting potential with all channels fully closed"
+  ],
+  "a": 0,
+  "why": "−70 mV is rest, +40 mV the peak of depolarisation. Going below rest (−80 mV) is hyperpolarisation caused by potassium leaving the cell."
+ },
+ {
+  "id": "xf-8",
+  "deck": "Nerve Cells",
+  "type": "assertion",
+  "q": "Statement: Myelinated axons conduct action potentials faster than unmyelinated axons.\nReason: The action potential is regenerated only at the nodes of Ranvier, so it 'jumps' along the axon.",
+  "opts": [
+   "Both are true, and the reason explains the statement",
+   "Both are true, but the reason does not explain the statement",
+   "The statement is true, but the reason is false",
+   "The statement is false, but the reason is true"
+  ],
+  "a": 0,
+  "why": "Saltatory conduction (jumping from node to node) is exactly why myelin speeds up conduction, so the reason explains the statement."
+ },
+ {
+  "id": "xf-9",
+  "deck": "Nerve Cells",
+  "type": "definition",
+  "q": "What is the name for the state of a neuron that is not firing, with the inside charged at about −70 mV?",
+  "opts": [
+   "Resting potential",
+   "Action potential",
+   "Threshold of excitement",
+   "Relative refractory period"
+  ],
+  "a": 0,
+  "why": "At resting potential the inside is negative (−70 mV), sodium and potassium channels are closed, and the gradient sets the stage for a fast action potential."
+ },
+ {
+  "id": "xf-10",
+  "deck": "Nerve Cells",
+  "type": "cross",
+  "q": "When Aina touches a hot kettle, which pathway carries the signal in her spinal reflex? (Nerve Cells + Nervous System)",
+  "opts": [
+   "Sensory neuron → interneuron → motor neuron",
+   "Motor neuron → interneuron → sensory neuron",
+   "Interneuron → sensory neuron → motor neuron",
+   "Sensory neuron → motor neuron → interneuron"
+  ],
+  "a": 0,
+  "why": "Sensory (afferent) neurons bring the signal to the spinal cord's grey matter, interneurons relay it, and motor (efferent) neurons move the muscles — before the brain is involved."
+ },
+ {
+  "id": "xf-11",
+  "deck": "Nerve Cells",
+  "type": "predict",
+  "q": "A toxin keeps sodium channels open after the peak of the action potential. What is the most likely result?",
+  "opts": [
+   "The neuron stays depolarised longer and struggles to return to rest",
+   "The neuron hyperpolarises much faster than it normally would",
+   "Each action potential becomes bigger than the one before it",
+   "The sodium-potassium pump no longer needs any energy to work"
+  ],
+  "a": 0,
+  "why": "Sodium channels normally close at the peak so potassium can repolarise the cell. If sodium keeps flowing in, the cell stays positive and can't reset normally."
+ },
+ {
+  "id": "xf-12",
+  "deck": "Nerve Cells",
+  "type": "roman",
+  "q": "Which statements about radial glia are correct?\nI. They guide the migration of neurons during early brain development.\nII. Most of them later turn into neurons.\nIII. They build the myelin sheath in the adult brain.",
+  "opts": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Radial glia guide neuron migration and axon/dendrite growth, and most later become neurons. Myelin is built by oligodendrocytes and Schwann cells."
+ },
+ {
+  "id": "xf-13",
+  "deck": "Nerve Cells",
+  "type": "definition",
+  "q": "Which researcher first theorised that the individual cells of the nervous system remain separate from each other?",
+  "opts": [
+   "Santiago Ramón y Cajal",
+   "Charles Sherrington",
+   "Otto Loewi",
+   "Ivan Pavlov"
+  ],
+  "a": 0,
+  "why": "Cajal proposed that neurons are separate cells. Sherrington later named the gap (synapse) and Loewi showed transmission across it is chemical."
+ },
+ {
+  "id": "xf-14",
+  "deck": "Nerve Cells",
+  "type": "predict",
+  "q": "During the relative refractory period, what is needed to make a neuron fire again?",
+  "opts": [
+   "A stronger-than-usual stimulus",
+   "No stimulus: it fires by itself",
+   "Nothing; firing is impossible",
+   "A weaker-than-usual stimulus"
+  ],
+  "a": 0,
+  "why": "Absolute refractory: firing is impossible. Relative refractory: firing is possible but only with a stronger-than-usual stimulus."
+ },
+ {
+  "id": "xf-15",
+  "deck": "Nerve Cells",
+  "type": "evidence",
+  "q": "Why do sodium and potassium ions need channels or pumps to cross a neuron's membrane, while some molecules pass freely?",
+  "opts": [
+   "The membrane is semipermeable, letting only some molecules through",
+   "The membrane is fully impermeable, so nothing can ever cross it",
+   "The nucleus decides which ions may enter or leave the neuron",
+   "Myelin covers the whole membrane and blocks every ion"
+  ],
+  "a": 0,
+  "why": "A semipermeable membrane lets some molecules pass freely; charged ions like Na⁺ and K⁺ need gated channels or the pump."
+ },
+ {
+  "id": "xf-16",
+  "deck": "Synapses",
+  "type": "sequence",
+  "q": "Which sequence describes chemical transmission at a synapse?",
+  "opts": [
+   "Action potential reaches terminal → calcium enters → exocytosis → binding to receptors → reuptake or breakdown",
+   "Calcium enters → receptors bind → action potential reaches terminal → exocytosis → reuptake or breakdown",
+   "Exocytosis → action potential reaches terminal → reuptake → calcium enters → binding to receptors",
+   "Action potential reaches terminal → reuptake → calcium enters → binding to receptors → exocytosis"
+  ],
+  "a": 0,
+  "why": "The action potential lets calcium into the terminal, which releases transmitter (exocytosis). It crosses the cleft, binds receptors, then is cleared by reuptake or enzymatic degradation."
+ },
+ {
+  "id": "xf-17",
+  "deck": "Synapses",
+  "type": "roman",
+  "q": "Which statements describe ionotropic effects?\nI. They are very fast (under about 1 ms).\nII. They work through G-proteins and second messengers such as cyclic AMP.\nIII. They suit information that must update quickly, such as vision.",
+  "opts": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Ionotropic receptors open ion channels directly: fast and short, good for vision. G-proteins and second messengers are metabotropic (slower, longer-lasting)."
+ },
+ {
+  "id": "xf-18",
+  "deck": "Synapses",
+  "type": "match",
+  "q": "Which neurotransmitter–function pairing is correct?",
+  "opts": [
+   "Glutamate: major excitatory; learning and memory",
+   "GABA: major excitatory; learning and plasticity",
+   "Serotonin: mainly controls skeletal muscle movement",
+   "Endorphins: raise arousal and speed up the heart"
+  ],
+  "a": 0,
+  "why": "Glutamate is the major excitatory transmitter (learning, memory, plasticity). GABA is the major inhibitory one; serotonin is sleep/mood/appetite; endorphins relieve pain."
+ },
+ {
+  "id": "xf-19",
+  "deck": "Synapses",
+  "type": "false",
+  "q": "Which statement about IPSPs is FALSE?",
+  "opts": [
+   "They make the postsynaptic neuron more likely to fire",
+   "They are a temporary hyperpolarisation of the membrane",
+   "They can happen when chloride ions enter the cell",
+   "They act as an active brake that suppresses excitation"
+  ],
+  "a": 0,
+  "why": "IPSPs push the membrane further from threshold, so they make firing LESS likely. EPSPs make firing more likely."
+ },
+ {
+  "id": "xf-20",
+  "deck": "Synapses",
+  "type": "definition",
+  "q": "What is the term for the release of neurotransmitter from the presynaptic terminal into the synaptic cleft?",
+  "opts": [
+   "Exocytosis",
+   "Reuptake",
+   "Enzymatic degradation",
+   "Spatial summation"
+  ],
+  "a": 0,
+  "why": "Exocytosis = excretion of neurotransmitter from the terminal into the cleft, triggered by calcium entry."
+ },
+ {
+  "id": "xf-21",
+  "deck": "Synapses",
+  "type": "scenario",
+  "q": "A postsynaptic neuron receives weak EPSPs at the same moment from four different synapses and fires, although any one of them alone would not have been enough. Which process is this?",
+  "opts": [
+   "Spatial summation",
+   "Temporal summation",
+   "Negative feedback",
+   "Reuptake"
+  ],
+  "a": 0,
+  "why": "Input from several LOCATIONS adding up = spatial summation. Repeated input from one place over a short time = temporal summation."
+ },
+ {
+  "id": "xf-22",
+  "deck": "Synapses",
+  "type": "analogy",
+  "q": "SSRI is to reuptake as MAOI is to ______.",
+  "opts": [
+   "enzymatic degradation",
+   "exocytosis into the cleft",
+   "binding at the receptor",
+   "calcium entry to the terminal"
+  ],
+  "a": 0,
+  "why": "SSRIs block serotonin reuptake. MAOIs block monoamine oxidase, the enzyme that breaks down serotonin, dopamine and norepinephrine."
+ },
+ {
+  "id": "xf-23",
+  "deck": "Synapses",
+  "type": "assertion",
+  "q": "Statement: Antipsychotic drugs are dopamine antagonists.\nReason: An antagonist mimics or enhances a neurotransmitter's effect at the receptor.",
+  "opts": [
+   "Both are true, and the reason explains the statement",
+   "Both are true, but the reason does not explain the statement",
+   "The statement is true, but the reason is false",
+   "The statement is false, but the reason is true"
+  ],
+  "a": 2,
+  "why": "The statement is correct, but the reason defines an AGONIST. An antagonist blocks or reduces the cell's response."
+ },
+ {
+  "id": "xf-24",
+  "deck": "Synapses",
+  "type": "scenario",
+  "q": "Late at night Danial feels sleepy as a hormone from a small gland in his brain rises. Which hormone and gland?",
+  "opts": [
+   "Melatonin from the pineal gland",
+   "Oxytocin from the posterior pituitary",
+   "Cortisol from the adrenal cortex",
+   "Insulin from the pancreas"
+  ],
+  "a": 0,
+  "why": "The pineal gland releases melatonin, linked to sleepiness. Cortisol raises blood sugar and metabolism; oxytocin is for contractions and milk release."
+ },
+ {
+  "id": "xf-25",
+  "deck": "Synapses",
+  "type": "data",
+  "q": "When thyroid hormone in the blood rises too high, the hypothalamus and pituitary send weaker signals, so the thyroid makes less. What is this an example of?",
+  "opts": [
+   "Negative feedback",
+   "Temporal summation",
+   "Spontaneous recovery",
+   "Enzymatic degradation"
+  ],
+  "a": 0,
+  "why": "Negative feedback: a product feeds back to reduce its own production, bringing levels back to normal (hypothalamus → pituitary → thyroid loop)."
+ },
+ {
+  "id": "xf-26",
+  "deck": "Synapses",
+  "type": "roman",
+  "q": "Which of these were Sherrington's findings from studying reflexes in dogs?\nI. Reflexes are slower than conduction along an axon.\nII. Several weak stimuli close together give a stronger reflex than one.\nIII. As one set of muscles relaxes, another set becomes excited.\nIV. Fluid from one heart could slow another heart.",
+  "opts": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "a": 0,
+  "why": "Statement IV is Loewi's frog-heart experiment, which showed transmission is chemical. Sherrington's three findings suggested special processes at the synapse."
+ },
+ {
+  "id": "xf-27",
+  "deck": "Synapses",
+  "type": "predict",
+  "q": "A neurotransmitter binds to a receptor that releases a G-protein and raises cyclic AMP inside the cell. What kind of effect should follow?",
+  "opts": [
+   "A slower effect that can last seconds to minutes",
+   "An instant effect lasting only about 5 ms",
+   "Only the immediate opening of a ligand-gated channel",
+   "Breakdown of the transmitter by the enzyme MAO"
+  ],
+  "a": 0,
+  "why": "G-protein and second messenger = metabotropic: slower (~30 ms) but long-lasting, suited to taste, smell and attention."
+ },
+ {
+  "id": "xf-28",
+  "deck": "Synapses",
+  "type": "evidence",
+  "q": "How do hormones differ from neurotransmitters?",
+  "opts": [
+   "Hormones travel in the blood and cause longer-lasting changes",
+   "Hormones cross only the synaptic cleft between two neurons",
+   "Hormones always act faster than any neurotransmitter can",
+   "Hormones are stored in synaptic vesicles in axon terminals"
+  ],
+  "a": 0,
+  "why": "Hormones are secreted by glands and carried by the blood to distant organs, triggering long-lasting changes. Neurotransmitters act locally across the cleft."
+ },
+ {
+  "id": "xf-29",
+  "deck": "Synapses",
+  "type": "cross",
+  "q": "Repeated stimulation makes synapses in the hippocampus more numerous and more sensitive (long-term potentiation). Which neurotransmitter is most closely linked to this learning and plasticity? (Synapses + Memory)",
+  "opts": [
+   "Glutamate",
+   "GABA",
+   "Melatonin",
+   "Endorphins"
+  ],
+  "a": 0,
+  "why": "Glutamate is the major excitatory transmitter for learning, memory and plasticity. Melatonin is a hormone; GABA is inhibitory; endorphins relieve pain."
+ },
+ {
+  "id": "xf-30",
+  "deck": "Synapses",
+  "type": "false",
+  "q": "Which statement about acetylcholine (ACh) is FALSE?",
+  "opts": [
+   "It speeds up the heart muscle",
+   "It makes skeletal muscles contract",
+   "It plays a role in memory in the hippocampus",
+   "It can be excitatory or inhibitory"
+  ],
+  "a": 0,
+  "why": "ACh stimulates skeletal muscle but SLOWS heart muscle (remember Loewi's vagus nerve slowing the frog heart)."
+ },
+ {
+  "id": "xf-31",
+  "deck": "Nervous System",
+  "type": "definition",
+  "q": "In the lecture's description of brain planes, which plane gives 'side-to-side' slices?",
+  "opts": [
+   "Sagittal plane",
+   "Coronal plane",
+   "Horizontal plane",
+   "Lateral plane"
+  ],
+  "a": 0,
+  "why": "Coronal = front-to-back slices; horizontal = top-to-bottom slices; sagittal = side-to-side slices."
+ },
+ {
+  "id": "xf-32",
+  "deck": "Nervous System",
+  "type": "analogy",
+  "q": "Rostral is to the nose as caudal is to the ______.",
+  "opts": [
+   "tail",
+   "top of the head",
+   "stomach",
+   "middle of the body"
+  ],
+  "a": 0,
+  "why": "Rostral = towards the nose; caudal = towards the tail. Dorsal = back/top of the head; ventral = stomach; medial = middle."
+ },
+ {
+  "id": "xf-33",
+  "deck": "Nervous System",
+  "type": "match",
+  "q": "Which structure–function pairing is correct?",
+  "opts": [
+   "Reticular formation: attention, alertness and arousal",
+   "Pons: breathing, swallowing and heart rate",
+   "Thalamus: hunger, thirst and body temperature",
+   "Superior colliculus: processing of hearing"
+  ],
+  "a": 0,
+  "why": "Breathing/heart rate = medulla; hunger/temperature = hypothalamus; superior colliculus = vision (inferior colliculus = hearing)."
+ },
+ {
+  "id": "xf-34",
+  "deck": "Nervous System",
+  "type": "roman",
+  "q": "Which statements about the thalamus are correct?\nI. It relays most sensory information to the cortex.\nII. Smell information must pass through it first.\nIII. Damage can cause loss or partial loss of sensations.",
+  "opts": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "The thalamus is the sensory relay station EXCEPT for smell, which goes straight to the olfactory bulbs."
+ },
+ {
+  "id": "xf-35",
+  "deck": "Nervous System",
+  "type": "sequence",
+  "q": "Moving upward from the spinal cord, which order is correct?",
+  "opts": [
+   "Spinal cord → medulla → pons",
+   "Spinal cord → pons → medulla",
+   "Medulla → spinal cord → pons",
+   "Pons → medulla → spinal cord"
+  ],
+  "a": 0,
+  "why": "The medulla is the first swelling at the top of the spinal cord (lowest part of the brain); the pons is the larger swelling just above it."
+ },
+ {
+  "id": "xf-36",
+  "deck": "Nervous System",
+  "type": "scenario",
+  "q": "After a stroke, Encik Rahman understands what his daughter says but speaks slowly, with great effort, and can't pronounce words accurately. Where is the damage most likely?",
+  "opts": [
+   "Broca's area, left frontal lobe",
+   "Wernicke's area, left temporal lobe",
+   "Primary visual cortex, occipital lobe",
+   "Cerebellum, behind the pons"
+  ],
+  "a": 0,
+  "why": "Broca's aphasia: comprehension intact but speech production impaired. Wernicke's aphasia is the reverse: fluent speech without meaning, poor understanding."
+ },
+ {
+  "id": "xf-37",
+  "deck": "Nervous System",
+  "type": "scenario",
+  "q": "A doctor needs a structural scan to look for a tumour in a patient who has a metal plate in his skull. Which method fits best?",
+  "opts": [
+   "CT scan",
+   "MRI scan",
+   "fMRI scan",
+   "TMS"
+  ],
+  "a": 0,
+  "why": "CT uses X-rays and is suitable with metal in the body; MRI and fMRI use strong magnets. TMS stimulates the brain rather than imaging it."
+ },
+ {
+  "id": "xf-38",
+  "deck": "Nervous System",
+  "type": "false",
+  "q": "Which statement about the spinal cord is FALSE?",
+  "opts": [
+   "White matter in its centre holds the cell bodies for reflexes",
+   "Grey matter in its centre is packed with cell bodies and dendrites",
+   "White matter is made mostly of myelinated axons",
+   "It communicates with sense organs and muscles below the head"
+  ],
+  "a": 0,
+  "why": "The CENTRE is grey matter (cell bodies, dendrites, reflexes). White matter surrounds it and carries information up and along the cord."
+ },
+ {
+  "id": "xf-39",
+  "deck": "Nervous System",
+  "type": "assertion",
+  "q": "Statement: Damage to the right parietal lobe may reduce touch sensation on the LEFT side of the body.\nReason: Each hemisphere mainly controls the opposite (contralateral) side of the body.",
+  "opts": [
+   "Both are true, and the reason explains the statement",
+   "Both are true, but the reason does not explain the statement",
+   "The statement is true, but the reason is false",
+   "The statement is false, but the reason is true"
+  ],
+  "a": 0,
+  "why": "The somatosensory cortex is in the parietal lobe, and the contralateral organisation explains why right-side damage affects the left side."
+ },
+ {
+  "id": "xf-40",
+  "deck": "Nervous System",
+  "type": "predict",
+  "q": "Neurons in the substantia nigra gradually die. Which problem is most likely?",
+  "opts": [
+   "Difficulty getting ready to move",
+   "Loss of hearing in both ears",
+   "Inability to form new memories",
+   "Loss of the sense of smell"
+  ],
+  "a": 0,
+  "why": "The substantia nigra gives rise to the dopamine pathway for readiness to move; its loss is linked to the movement problems of Parkinson's disease."
+ },
+ {
+  "id": "xf-41",
+  "deck": "Nervous System",
+  "type": "definition",
+  "q": "Which structure signals the pituitary gland to change its hormone release?",
+  "opts": [
+   "Hypothalamus",
+   "Thalamus",
+   "Amygdala",
+   "Cingulate cortex"
+  ],
+  "a": 0,
+  "why": "The hypothalamus sits just above the pituitary and controls it; it also regulates temperature, eating, drinking, sleep-wake and sexual behaviour."
+ },
+ {
+  "id": "xf-42",
+  "deck": "Nervous System",
+  "type": "data",
+  "q": "A researcher wants to see which brain areas become more active while students solve maths problems, with clear spatial detail and no radioactive injection. Which method is best?",
+  "opts": [
+   "fMRI",
+   "PET",
+   "EEG",
+   "CT"
+  ],
+  "a": 0,
+  "why": "fMRI tracks oxygenation with good spatial detail and no injection. PET needs radioactive glucose; EEG has poor spatial resolution; CT shows structure, not activity."
+ },
+ {
+  "id": "xf-43",
+  "deck": "Nervous System",
+  "type": "roman",
+  "q": "Which belong to the peripheral nervous system?\nI. The somatic nervous system\nII. The autonomic nervous system\nIII. The spinal cord",
+  "opts": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "The CNS is the brain plus spinal cord. The PNS is everything else, divided into somatic and autonomic systems."
+ },
+ {
+  "id": "xf-44",
+  "deck": "Nervous System",
+  "type": "definition",
+  "q": "What is the clear fluid that cushions the brain and stores hormones and nutrients?",
+  "opts": [
+   "Cerebrospinal fluid",
+   "Myelin sheath fluid",
+   "Grey matter tissue",
+   "Synaptic cleft fluid"
+  ],
+  "a": 0,
+  "why": "Cerebrospinal fluid fills the four ventricles and the central canal of the spinal cord."
+ },
+ {
+  "id": "xf-45",
+  "deck": "Nervous System",
+  "type": "definition",
+  "q": "The caudate nucleus, putamen and globus pallidus together form which structure, mainly involved in motor control?",
+  "opts": [
+   "Basal ganglia",
+   "Limbic system",
+   "Brain stem",
+   "Tectum"
+  ],
+  "a": 0,
+  "why": "The basal ganglia are mainly for motor control, plus motor learning and executive functions."
+ },
+ {
+  "id": "xf-46",
+  "deck": "Nervous System",
+  "type": "cross",
+  "q": "Bilal can recall his school days clearly but, after damage to his cerebellum, he fumbles skills he has done for years, like riding a motorbike. Which memory type is affected? (Nervous System + Memory)",
+  "opts": [
+   "Nondeclarative (procedural) memory",
+   "Declarative (episodic) memory",
+   "Declarative (semantic) memory",
+   "Sensory (iconic) memory"
+  ],
+  "a": 0,
+  "why": "The cerebellum stores learned reflexes, skills and habits — nondeclarative/procedural memory. His episodic and semantic memories are intact."
+ },
+ {
+  "id": "xf-47",
+  "deck": "Sensation & Perception",
+  "type": "definition",
+  "q": "What is the term for turning outside stimuli (such as light or sound waves) into neural activity?",
+  "opts": [
+   "Transduction",
+   "Perception",
+   "Sensory adaptation",
+   "Accommodation"
+  ],
+  "a": 0,
+  "why": "Sensory receptors transduce physical energy into neural signals. Perception is the later organising and interpreting of those signals."
+ },
+ {
+  "id": "xf-48",
+  "deck": "Sensation & Perception",
+  "type": "roman",
+  "q": "Which statements about rods are correct?\nI. They work well in dim light.\nII. They are concentrated in the fovea.\nIII. They do not give colour vision.",
+  "opts": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Rods: low-light, non-colour vision, concentrated in the periphery. Cones: colour and sharpness, concentrated in the fovea."
+ },
+ {
+  "id": "xf-49",
+  "deck": "Sensation & Perception",
+  "type": "match",
+  "q": "Which skin receptor is correctly matched to what it mainly detects?",
+  "opts": [
+   "Pacinian corpuscle: pressure",
+   "Meissner's corpuscle: temperature only",
+   "Ruffini ending: sharp pain only",
+   "Organ of Corti: touch on the skin"
+  ],
+  "a": 0,
+  "why": "Pacinian = pressure; Meissner = touch; Ruffini = pressure and stretching; free nerve endings = pain, touch and temperature. The organ of Corti is in the ear."
+ },
+ {
+  "id": "xf-50",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "At karaoke, Aina slides from a low note to a high note while keeping the same loudness. Which property of the sound wave changed?",
+  "opts": [
+   "Frequency (pitch)",
+   "Amplitude (volume)",
+   "Purity (timbre)",
+   "Saturation"
+  ],
+  "a": 0,
+  "why": "Wavelength/frequency → pitch; amplitude → volume; purity → timbre. Saturation is a property of colour, not sound."
+ },
+ {
+  "id": "xf-51",
+  "deck": "Sensation & Perception",
+  "type": "predict",
+  "q": "Two lights have exactly the same wavelength, but one looks much brighter. How do they differ?",
+  "opts": [
+   "In amplitude",
+   "In wavelength",
+   "In hue",
+   "In saturation"
+  ],
+  "a": 0,
+  "why": "Brightness = amplitude of the light wave. Same wavelength means same hue (colour)."
+ },
+ {
+  "id": "xf-52",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "Ahmad cannot tell blue from yellow but sees red and green normally. Which type of colour vision deficiency fits?",
+  "opts": [
+   "Tritanopia",
+   "Protanopia",
+   "Deuteranopia",
+   "Monochromatism"
+  ],
+  "a": 0,
+  "why": "Tritanopia = no blue cones, so blue and yellow are confused. Protanopia (red cones) and deuteranopia (green cones) cause red-green confusion."
+ },
+ {
+  "id": "xf-53",
+  "deck": "Sensation & Perception",
+  "type": "evidence",
+  "q": "Which theory proposes that the brain works out colour from the relative activity of three types of cones?",
+  "opts": [
+   "Young–Helmholtz trichromatic theory",
+   "Hering's opponent-process theory",
+   "Gate-control theory",
+   "The Gestalt principle of similarity"
+  ],
+  "a": 0,
+  "why": "Trichromatic theory: short, medium and long-wavelength cones. Opponent-process explains afterimages with red–green and blue–yellow pairs."
+ },
+ {
+  "id": "xf-54",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "In a crowded group photo, Danial sees everyone in blue HELP shirts as one group and everyone in red as another, even though they are standing mixed together. Which principle is he using?",
+  "opts": [
+   "Similarity",
+   "Proximity",
+   "Closure",
+   "Continuity"
+  ],
+  "a": 0,
+  "why": "They are NOT close together, so it isn't proximity; they look alike, so he groups them by similarity."
+ },
+ {
+  "id": "xf-55",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "A logo shows a panda drawn with gaps in its outline, yet everyone sees a complete panda. Which principle explains this?",
+  "opts": [
+   "Closure",
+   "Contiguity",
+   "Figure-ground",
+   "Similarity"
+  ],
+  "a": 0,
+  "why": "Closure: we complete figures that are incomplete. Contiguity is about events close together in TIME."
+ },
+ {
+  "id": "xf-56",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "A 3D movie shows each eye a slightly different image, creating a strong sense of depth. Which cue is the movie using?",
+  "opts": [
+   "Binocular disparity",
+   "Convergence",
+   "Linear perspective",
+   "Accommodation"
+  ],
+  "a": 0,
+  "why": "Binocular disparity = difference between the two eyes' images. Convergence is the muscular cue of the eyes turning inward."
+ },
+ {
+  "id": "xf-57",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "From KL Tower, faraway hills look hazy and bluish, so they seem very distant. Which depth cue is this?",
+  "opts": [
+   "Aerial perspective",
+   "Texture gradient",
+   "Overlap",
+   "Motion parallax"
+  ],
+  "a": 0,
+  "why": "Aerial perspective: farther objects look hazier. Texture gradient is about surfaces looking finer with distance."
+ },
+ {
+  "id": "xf-58",
+  "deck": "Sensation & Perception",
+  "type": "false",
+  "q": "Which statement about the sense of smell is FALSE?",
+  "opts": [
+   "Smell signals pass through the thalamus first, like vision",
+   "Olfactory receptors sit at the top of the nasal passage",
+   "Signals go to the olfactory bulbs, then the amygdala",
+   "Like taste, smell is a chemical sense"
+  ],
+  "a": 0,
+  "why": "Smell is the exception: it goes straight to the olfactory bulbs without passing through the thalamus."
+ },
+ {
+  "id": "xf-59",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "An advert flashes 'Buy Milo' for 1 millisecond. It activates viewers' visual receptors, but nobody consciously notices it. What is the message?",
+  "opts": [
+   "A subliminal stimulus",
+   "A stimulus at the absolute threshold",
+   "A just noticeable difference",
+   "An example of sensory adaptation"
+  ],
+  "a": 0,
+  "why": "Subliminal stimuli are strong enough to activate receptors but below conscious awareness."
+ },
+ {
+  "id": "xf-60",
+  "deck": "Sensation & Perception",
+  "type": "scenario",
+  "q": "Mei Ling easily reads her friend's messy note 'Meet at the c_fe at 3' because they always meet at the same café. Which kind of processing is she using?",
+  "opts": [
+   "Top-down processing",
+   "Bottom-up processing",
+   "Sensory adaptation",
+   "Transduction"
+  ],
+  "a": 0,
+  "why": "Using existing knowledge and expectations to fill in the whole = top-down. Building up from small features without context = bottom-up."
+ },
+ {
+  "id": "xf-61",
+  "deck": "Sensation & Perception",
+  "type": "predict",
+  "q": "When you stare at a still object, why doesn't the image fade from view through sensory adaptation?",
+  "opts": [
+   "Tiny eye movements (microsaccades) keep it moving",
+   "The brain habituates to the unchanging object",
+   "The eyes converge more strongly on still objects",
+   "The lens keeps changing its thickness to refocus"
+  ],
+  "a": 0,
+  "why": "Microsaccades keep shifting the image on the retina, so receptors keep responding."
+ },
+ {
+  "id": "xf-62",
+  "deck": "Sensation & Perception",
+  "type": "cross",
+  "q": "When Aina burns her finger, her pain receptors send the signal through which kind of neuron to her spinal cord? (Sensation + Nerve Cells)",
+  "opts": [
+   "Afferent (sensory) neuron",
+   "Efferent (motor) neuron",
+   "Interneuron only",
+   "Schwann cell"
+  ],
+  "a": 0,
+  "why": "Free nerve endings detect pain and pass it along afferent (sensory) neurons into the CNS. A Schwann cell is a glial cell, not a neuron."
+ },
+ {
+  "id": "xf-63",
+  "deck": "Memory",
+  "type": "sequence",
+  "q": "Which order matches the information-processing model of memory?",
+  "opts": [
+   "Sensory memory → short-term memory → long-term memory",
+   "Short-term memory → sensory memory → long-term memory",
+   "Long-term memory → sensory memory → short-term memory",
+   "Sensory memory → long-term memory → short-term memory"
+  ],
+  "a": 0,
+  "why": "Information enters through the senses (sensory memory), is held briefly while used (STM), then is stored more or less permanently (LTM)."
+ },
+ {
+  "id": "xf-64",
+  "deck": "Memory",
+  "type": "roman",
+  "q": "In Baddeley and Hitch's working memory model, which are the 'slave systems'?\nI. Phonological loop\nII. Visuo-spatial sketchpad\nIII. Episodic buffer\nIV. Central executive",
+  "opts": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "a": 0,
+  "why": "The central executive is the controller; the phonological loop, visuo-spatial sketchpad and episodic buffer are the slave systems it controls."
+ },
+ {
+  "id": "xf-65",
+  "deck": "Memory",
+  "type": "match",
+  "q": "Which memory store is matched with its correct duration?",
+  "opts": [
+   "Iconic memory: about a quarter of a second",
+   "Echoic memory: about 12 to 30 seconds",
+   "Short-term memory: about a quarter of a second",
+   "Echoic memory: about a quarter of a second"
+  ],
+  "a": 0,
+  "why": "Iconic ≈ ¼ second; echoic ≈ 2–4 seconds; STM ≈ 12–30 seconds without rehearsal."
+ },
+ {
+  "id": "xf-66",
+  "deck": "Memory",
+  "type": "scenario",
+  "q": "At a noisy party, Aina is focused on her friend, yet she notices when someone across the room says her name. Which model explains this better?",
+  "opts": [
+   "Treisman's attenuation model",
+   "Broadbent's filter model",
+   "The levels-of-processing model",
+   "The PDP model"
+  ],
+  "a": 0,
+  "why": "Broadbent's filter blocks unattended messages fully, so she shouldn't hear her name. Treisman: unattended input is weakened, not blocked, so important words can still get through."
+ },
+ {
+  "id": "xf-67",
+  "deck": "Memory",
+  "type": "definition",
+  "q": "Which model says memory processes take place at the same time over a large network of neural connections?",
+  "opts": [
+   "Parallel distributed processing model",
+   "Information-processing model",
+   "Levels-of-processing model",
+   "Semantic network model"
+  ],
+  "a": 0,
+  "why": "PDP = processes happen simultaneously (in parallel) across a network. The information-processing model uses three stages, like a computer."
+ },
+ {
+  "id": "xf-68",
+  "deck": "Memory",
+  "type": "evidence",
+  "q": "People answer 'Is a canary a bird?' faster than 'Is a canary an animal?'. Which model best explains this?",
+  "opts": [
+   "Semantic network model",
+   "Information-processing model",
+   "Working memory model",
+   "Memory trace decay theory"
+  ],
+  "a": 0,
+  "why": "In a semantic network, related concepts are stored closer together; 'bird' is nearer to 'canary' than 'animal' is, so it's retrieved faster."
+ },
+ {
+  "id": "xf-69",
+  "deck": "Memory",
+  "type": "scenario",
+  "q": "Danial revised for his test after drinking three cups of kopi. He finds he recalls the material best when he has had kopi again before the test. Which effect is this?",
+  "opts": [
+   "State-dependent learning",
+   "Context-dependent learning",
+   "Flashbulb memory",
+   "Misinformation effect"
+  ],
+  "a": 0,
+  "why": "Same physiological/psychological state at encoding and retrieval = state-dependent. Same physical place = context-dependent. Both are encoding specificity."
+ },
+ {
+  "id": "xf-70",
+  "deck": "Memory",
+  "type": "scenario",
+  "q": "After learning Japanese this semester, Mei Ling struggles to recall the Korean words she learned last year. Which type of interference is this?",
+  "opts": [
+   "Retroactive interference",
+   "Proactive interference",
+   "Encoding failure",
+   "Memory trace decay"
+  ],
+  "a": 0,
+  "why": "Retroactive: NEW learning (Japanese) interferes with retrieving OLD information (Korean). Proactive is old interfering with new."
+ },
+ {
+  "id": "xf-71",
+  "deck": "Memory",
+  "type": "false",
+  "q": "Which statement about false memories is FALSE?",
+  "opts": [
+   "They can be implanted for any event, however implausible",
+   "They can be created through other people's suggestion",
+   "Misleading questions after an event can alter the memory",
+   "Each retrieval can be influenced by newer information"
+  ],
+  "a": 0,
+  "why": "False memories must be plausible; they can't be created for just anything."
+ },
+ {
+  "id": "xf-72",
+  "deck": "Memory",
+  "type": "data",
+  "q": "Which description matches Ebbinghaus's forgetting curve?",
+  "opts": [
+   "Very fast loss in the first hour, then a gradual taper",
+   "A steady loss at exactly the same rate every day",
+   "Little loss for a week, then a sudden steep drop",
+   "Almost no loss at all for well-learned material"
+  ],
+  "a": 0,
+  "why": "Ebbinghaus found forgetting is fastest soon after learning and then levels off."
+ },
+ {
+  "id": "xf-73",
+  "deck": "Memory",
+  "type": "predict",
+  "q": "Kumar studies 6 hours the night before the exam; Aina studies 1 hour a day for 6 days. Assuming equal ability, who will likely retrieve more, and why?",
+  "opts": [
+   "Aina, because spaced (distributed) practice aids retrieval",
+   "Kumar, because massed practice keeps it fresh in STM",
+   "Both the same, because total study time was equal",
+   "Kumar, because cramming encodes it more deeply"
+  ],
+  "a": 0,
+  "why": "Distributed practice gives better retrieval than massed practice (cramming), even with the same total time."
+ },
+ {
+  "id": "xf-74",
+  "deck": "Memory",
+  "type": "scenario",
+  "q": "After the general election, Encik Lim insists he 'knew all along' who would win, although he was unsure before voting. Which is this?",
+  "opts": [
+   "Hindsight bias",
+   "Flashbulb memory",
+   "Proactive interference",
+   "Encoding specificity"
+  ],
+  "a": 0,
+  "why": "Hindsight bias: older memories are revised with new information, so you falsely believe you could have predicted the outcome."
+ },
+ {
+  "id": "xf-75",
+  "deck": "Memory",
+  "type": "roman",
+  "q": "Which statements about Alzheimer's disease are correct?\nI. It is the most common type of dementia in the elderly.\nII. It begins mainly with anterograde amnesia.\nIII. Current drugs can reverse it.\nIV. High blood pressure is a risk factor.",
+  "opts": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "a": 0,
+  "why": "Drugs can slow Alzheimer's but cannot stop or reverse it."
+ },
+ {
+  "id": "xf-76",
+  "deck": "Memory",
+  "type": "match",
+  "q": "Which brain area is correctly matched to its memory role?",
+  "opts": [
+   "Amygdala: forming new emotional memories",
+   "Cerebellum: forming new episodic memories",
+   "Hippocampus: storing motor skills and habits",
+   "Prefrontal cortex: storing procedural memory"
+  ],
+  "a": 0,
+  "why": "Amygdala = new emotional memories; hippocampus = forming new semantic/episodic memories; cerebellum and motor cortex = procedural; prefrontal = STM."
+ },
+ {
+  "id": "xf-77",
+  "deck": "Memory",
+  "type": "evidence",
+  "q": "Why can't most adults recall events from before about age three?",
+  "opts": [
+   "Explicit memory needs a more developed hippocampus and language",
+   "Infants' sensory memory lasts only a quarter of a second",
+   "Early memories are erased by retroactive interference at birth",
+   "Infants have no long-term memory of any kind"
+  ],
+  "a": 0,
+  "why": "Infantile amnesia: early memories may be implicit and hard to report; explicit memory develops with hippocampal changes and language."
+ },
+ {
+  "id": "xf-78",
+  "deck": "Memory",
+  "type": "assertion",
+  "q": "Statement: Elaborative rehearsal leads to better long-term memory than rote repetition.\nReason: Making information meaningful adds retrieval cues and deeper processing.",
+  "opts": [
+   "Both are true, and the reason explains the statement",
+   "Both are true, but the reason does not explain the statement",
+   "The statement is true, but the reason is false",
+   "The statement is false, but the reason is true"
+  ],
+  "a": 0,
+  "why": "Elaborative rehearsal links to the levels-of-processing model: meaning-based (deep) processing plus extra retrieval cues explains better recall."
+ },
+ {
+  "id": "xf-79",
+  "deck": "Memory",
+  "type": "definition",
+  "q": "Repeated stimulation creates more, and more sensitive, receptor sites and synapses. What is this called?",
+  "opts": [
+   "Long-term potentiation",
+   "Maintenance rehearsal",
+   "Chunking",
+   "Sensory adaptation"
+  ],
+  "a": 0,
+  "why": "Long-term potentiation is part of consolidation — the physical change in neurons when a memory forms."
+ },
+ {
+  "id": "xf-80",
+  "deck": "Learning 1",
+  "type": "match",
+  "q": "In Watson's Little Albert study, which label is correct?",
+  "opts": [
+   "Loud noise = UCS",
+   "White rat = UCS",
+   "Fear of the rat = UCR",
+   "Loud noise = CS"
+  ],
+  "a": 0,
+  "why": "The loud noise naturally caused fear (UCS → UCR). The white rat was the NS that became the CS; fear of the rat is the CR."
+ },
+ {
+  "id": "xf-81",
+  "deck": "Learning 1",
+  "type": "roman",
+  "q": "Which are principles for effective classical conditioning?\nI. The CS must come before the UCS.\nII. The CS and UCS should be close together in time.\nIII. The UCS should come several minutes before the CS.\nIV. The CS should be distinctive.",
+  "opts": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "a": 0,
+  "why": "The CS should come just BEFORE the UCS (ideally a few seconds), be paired several times, and be distinctive."
+ },
+ {
+  "id": "xf-82",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "A dog already salivates to a bell. A light is then repeatedly paired with the bell (no food). Soon the dog salivates to the light alone. What is this?",
+  "opts": [
+   "Higher-order conditioning",
+   "Stimulus generalisation",
+   "Spontaneous recovery",
+   "Vicarious conditioning"
+  ],
+  "a": 0,
+  "why": "A strong CS (bell) is paired with a new neutral stimulus (light), which becomes a second CS."
+ },
+ {
+  "id": "xf-83",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "A dog conditioned to a bell first salivates to the similar-sounding doorbell too, but the doorbell is never followed by food. Over time it salivates only to the bell. What has developed?",
+  "opts": [
+   "Stimulus discrimination",
+   "Stimulus generalisation",
+   "Extinction",
+   "Higher-order conditioning"
+  ],
+  "a": 0,
+  "why": "Discrimination: the generalised response to a similar stimulus stops because that stimulus is never paired with the UCS."
+ },
+ {
+  "id": "xf-84",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "Siew Lin, 5, watches her older sister scream at a cockroach. Without ever being hurt by one, Siew Lin now feels afraid whenever she sees a cockroach. Which process is this?",
+  "opts": [
+   "Vicarious conditioning",
+   "Higher-order conditioning",
+   "Latent learning",
+   "Stimulus discrimination"
+  ],
+  "a": 0,
+  "why": "Vicarious conditioning: classical conditioning of an emotion by watching someone else's reaction."
+ },
+ {
+  "id": "xf-85",
+  "deck": "Learning 1",
+  "type": "data",
+  "q": "Which schedule produces a 'scalloped' response pattern, with a pause after each reinforcement and faster responding as the next one becomes available?",
+  "opts": [
+   "Fixed interval",
+   "Variable interval",
+   "Fixed ratio",
+   "Variable ratio"
+  ],
+  "a": 0,
+  "why": "Fixed interval gives a scalloped graph. Fixed ratio gives a stair-step graph; variable schedules give no pause."
+ },
+ {
+  "id": "xf-86",
+  "deck": "Learning 1",
+  "type": "match",
+  "q": "Which schedule–example pairing is correct?",
+  "opts": [
+   "Variable ratio: a slot machine",
+   "Fixed interval: a 'buy 9, get 1 free' coffee card",
+   "Fixed ratio: a monthly pay day",
+   "Variable interval: a 'buy 9, get 1 free' coffee card"
+  ],
+  "a": 0,
+  "why": "Slot machine = variable ratio. Coffee loyalty card = fixed ratio. Pay day = fixed interval."
+ },
+ {
+  "id": "xf-87",
+  "deck": "Learning 1",
+  "type": "definition",
+  "q": "Which of these is a SECONDARY reinforcer?",
+  "opts": [
+   "Merit points on a reward chart",
+   "A drink of water when thirsty",
+   "Food pellets for a hungry rat",
+   "A warm hug for a crying baby"
+  ],
+  "a": 0,
+  "why": "Secondary reinforcers become reinforcing by being paired with primary ones (praise, tokens, gold stars). Water, food and touch meet basic needs."
+ },
+ {
+  "id": "xf-88",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "Arif's parents switch off his Wi-Fi for the night after he swears at his sister. Which consequence is this?",
+  "opts": [
+   "Negative punishment",
+   "Negative reinforcement",
+   "Positive punishment",
+   "Extinction"
+  ],
+  "a": 0,
+  "why": "A pleasant stimulus (Wi-Fi) is REMOVED to make swearing less likely = negative punishment (punishment by removal)."
+ },
+ {
+  "id": "xf-89",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "To teach a dolphin to jump through a hoop, a trainer first rewards it for swimming near the hoop, then for touching it, then for passing through it. Which technique is this?",
+  "opts": [
+   "Shaping",
+   "Instinctive drift",
+   "Higher-order conditioning",
+   "Latent learning"
+  ],
+  "a": 0,
+  "why": "Shaping reinforces successive approximations — small steps towards the goal behaviour."
+ },
+ {
+  "id": "xf-90",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "Pigs trained to drop coins into a piggy bank start pushing the coins around with their snouts instead, even though this delays their food. What explains this?",
+  "opts": [
+   "Instinctive drift",
+   "Extinction",
+   "Spontaneous recovery",
+   "Stimulus generalisation"
+  ],
+  "a": 0,
+  "why": "Instinctive drift: behaviour reverts to genetically controlled patterns (pigs root with their snouts), like raccoons dunking food."
+ },
+ {
+  "id": "xf-91",
+  "deck": "Learning 1",
+  "type": "roman",
+  "q": "Which statements correctly compare operant and classical conditioning?\nI. Operant responses are voluntary (emitted).\nII. In classical conditioning, consequences after the response matter most.\nIII. In classical conditioning, the CS comes just before the UCS.",
+  "opts": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Consequences matter in OPERANT conditioning. In classical conditioning, the antecedent stimuli (CS before UCS) matter."
+ },
+ {
+  "id": "xf-92",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "A patient learns to lower her blood pressure by watching a screen that shows her readings as she relaxes. Which technique is this?",
+  "opts": [
+   "Biofeedback",
+   "Neurofeedback",
+   "Token economy",
+   "Applied behaviour analysis"
+  ],
+  "a": 0,
+  "why": "Biofeedback brings involuntary bodily responses under voluntary control. Neurofeedback specifically gives feedback about brain activity (EEG, fMRI)."
+ },
+ {
+  "id": "xf-93",
+  "deck": "Learning 1",
+  "type": "evidence",
+  "q": "Thorndike's cat escapes the puzzle box faster on each trial, as the lever-pressing that opens the door becomes more frequent. Which principle does this support?",
+  "opts": [
+   "Law of effect",
+   "Insight learning",
+   "Latent learning",
+   "Classical conditioning"
+  ],
+  "a": 0,
+  "why": "Responses followed by pleasurable consequences (escape, food) are repeated — the law of effect."
+ },
+ {
+  "id": "xf-94",
+  "deck": "Learning 1",
+  "type": "false",
+  "q": "Which statement about learning is FALSE?",
+  "opts": [
+   "A toddler starting to walk is a clear example of learning",
+   "Learning is a relatively permanent change from experience",
+   "Learning physically changes part of the brain",
+   "Spontaneous recovery suggests learning is relatively permanent"
+  ],
+  "a": 0,
+  "why": "Walking is mainly maturation, not learning. Not all change is learning."
+ },
+ {
+  "id": "xf-95",
+  "deck": "Learning 1",
+  "type": "scenario",
+  "q": "Students only ask their lecturer for deadline extensions when she is smiling, because that is when she usually says yes. What is her smile?",
+  "opts": [
+   "A discriminative stimulus",
+   "A conditioned emotional response",
+   "A negative reinforcer",
+   "A primary reinforcer"
+  ],
+  "a": 0,
+  "why": "A discriminative stimulus is a cue that a response will be reinforced now."
+ },
+ {
+  "id": "xf-96",
+  "deck": "Learning 2",
+  "type": "sequence",
+  "q": "Which lists Bandura's four elements of observational learning in the correct order?",
+  "opts": [
+   "Attention → memory → imitation → motivation",
+   "Memory → attention → motivation → imitation",
+   "Motivation → attention → imitation → memory",
+   "Attention → imitation → memory → motivation"
+  ],
+  "a": 0,
+  "why": "The learner must first pay attention, then retain it, be able to reproduce it, and finally want to perform it."
+ },
+ {
+  "id": "xf-97",
+  "deck": "Learning 2",
+  "type": "data",
+  "q": "In Tolman and Honzik's maze study, Group 3 was never rewarded and its errors stayed high throughout. What role does Group 3 play in the conclusion?",
+  "opts": [
+   "It shows that without a reward, learning isn't displayed",
+   "It proves the rats in Group 3 learned nothing at all",
+   "It shows rewards slow down learning a maze",
+   "It shows insight is needed to learn a maze"
+  ],
+  "a": 0,
+  "why": "Group 3 is a comparison: without reward, learning isn't shown. Group 2's sudden drop after Day 11 shows the learning had been hidden (latent), so Group 3 may also have learned without showing it."
+ },
+ {
+  "id": "xf-98",
+  "deck": "Learning 2",
+  "type": "definition",
+  "q": "Bandura argued a behaviour can be learned without being performed until there is a reason to show it. What is this called?",
+  "opts": [
+   "Learning/performance distinction",
+   "Insight learning in apes",
+   "Learned helplessness",
+   "Thorndike's law of effect"
+  ],
+  "a": 0,
+  "why": "The learning/performance distinction: children who saw the model punished still imitated once they were offered a reward."
+ },
+ {
+  "id": "xf-99",
+  "deck": "Learning 2",
+  "type": "match",
+  "q": "Which researcher–concept pairing is correct?",
+  "opts": [
+   "Köhler: insight learning",
+   "Seligman: latent learning",
+   "Tolman: Bobo doll experiment",
+   "Bandura: learned helplessness"
+  ],
+  "a": 0,
+  "why": "Köhler = insight (chimps and boxes); Tolman = latent learning (maze); Seligman = learned helplessness (dogs); Bandura = observational learning (Bobo doll)."
+ },
+ {
+  "id": "xf-100",
+  "deck": "Learning 2",
+  "type": "roman",
+  "q": "Which statements about Seligman's learned helplessness study are correct?\nI. Group A dogs had earlier received shocks they could not escape.\nII. Control dogs quickly jumped the hurdle to the safe side.\nIII. Group A dogs jumped to the safe side as soon as they heard the tone.",
+  "opts": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Group A dogs stayed on the shock side and didn't try to escape — that is learned helplessness."
+ },
+ {
+  "id": "xf-101",
+  "deck": "Learning 2",
+  "type": "scenario",
+  "q": "Mei Ling watched a YouTuber bake a fancy cake. She remembers the steps and has the skills, but she doesn't try it because the YouTuber's cake collapsed and viewers mocked it. Which element is missing?",
+  "opts": [
+   "Motivation",
+   "Attention",
+   "Memory (retention)",
+   "Imitation (motor reproduction)"
+  ],
+  "a": 0,
+  "why": "Motivation is low when the model fails or is punished."
+ },
+ {
+  "id": "xf-102",
+  "deck": "Learning 2",
+  "type": "scenario",
+  "q": "An advert for a new drink stars a famous singer in a bright, unusual costume. According to Bandura, which element of observational learning is this design aimed at?",
+  "opts": [
+   "Attention",
+   "Memory (retention)",
+   "Imitation (motor reproduction)",
+   "Learned helplessness"
+  ],
+  "a": 0,
+  "why": "Distinctive features of a model help capture attention — the first element."
+ },
+ {
+  "id": "xf-103",
+  "deck": "Learning 2",
+  "type": "cross",
+  "q": "Why is learned helplessness treated as cognitive learning rather than simple operant conditioning? (Learning 2 + Learning 1)",
+  "opts": [
+   "The dogs formed an expectation that their actions didn't matter",
+   "The dogs were reinforced each time they stayed still",
+   "The dogs' fear was a reflex with no learning involved",
+   "The dogs simply became too tired to jump the hurdle"
+  ],
+  "a": 0,
+  "why": "Cognitive theories study the mental events behind learning: the dogs learned an expectation that escape was impossible, so they stopped trying."
+ },
+ {
+  "id": "xf-104",
+  "deck": "Learning 2",
+  "type": "false",
+  "q": "Which statement about insight is FALSE?",
+  "opts": [
+   "It is gained gradually through trial and error",
+   "It is the sudden perception of relationships in a problem",
+   "It allows the solution to come quickly",
+   "Köhler described it in chimpanzees"
+  ],
+  "a": 0,
+  "why": "Insight cannot be gained through trial-and-error learning alone; it is the sudden 'aha' moment."
+ },
+ {
+  "id": "xf-105",
+  "deck": "Learning 2",
+  "type": "assertion",
+  "q": "Statement: Children who saw the model punished had still learned the aggressive actions.\nReason: When the experimenter later offered them a reward, they imitated the aggression.",
+  "opts": [
+   "Both are true, and the reason explains the statement",
+   "Both are true, but the reason does not explain the statement",
+   "The statement is true, but the reason is false",
+   "The statement is false, but the reason is true"
+  ],
+  "a": 0,
+  "why": "Their later performance for a reward shows the learning had already happened — the learning/performance distinction."
+ },
+ {
+  "id": "xf-106",
+  "deck": "Learning 2",
+  "type": "scenario",
+  "q": "Kumar rode to campus as a passenger every day for a term. The first time he drives himself, he takes the route perfectly without any mistakes. Which type of learning does this show?",
+  "opts": [
+   "Latent learning",
+   "Insight learning",
+   "Shaping",
+   "Learned helplessness"
+  ],
+  "a": 0,
+  "why": "Learning that stays hidden until it becomes useful = latent learning, like Tolman's Group 2 rats."
+ },
+ {
+  "id": "xf-107",
+  "deck": "Learning 2",
+  "type": "roman",
+  "q": "Which are cognitive learning theories covered in this chapter?\nI. Latent learning\nII. Insight learning\nIII. Learned helplessness\nIV. Conditioned taste aversion",
+  "opts": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "a": 0,
+  "why": "Conditioned taste aversion is classical conditioning (Learning 1)."
+ },
+ {
+  "id": "xf-108",
+  "deck": "Learning 2",
+  "type": "definition",
+  "q": "Apart from learned helplessness, Martin Seligman is known for helping to develop which field?",
+  "opts": [
+   "Positive psychology",
+   "Classical conditioning",
+   "Gestalt psychology",
+   "Psychoanalysis"
+  ],
+  "a": 0,
+  "why": "Seligman played a significant role in developing positive psychology."
+ },
+ {
+  "id": "xf-109",
+  "deck": "Learning 2",
+  "type": "predict",
+  "q": "Based on the Bobo doll studies, what would you predict for children who often watch a cartoon hero being praised for hitting villains?",
+  "opts": [
+   "They will be more likely to imitate the hitting",
+   "They will avoid hitting, because they saw violence",
+   "They won't learn the hitting unless they are rewarded",
+   "They won't notice the hitting at all"
+  ],
+  "a": 0,
+  "why": "Children who saw an aggressive model rewarded imitated without prompting; a rewarded model raises motivation."
+ },
+ {
+  "id": "xf-110",
+  "deck": "Language & Thought",
+  "type": "definition",
+  "q": "What is the smallest unit of MEANING in a language?",
+  "opts": [
+   "Morpheme",
+   "Phoneme",
+   "Syntax",
+   "Pragmatics"
+  ],
+  "a": 0,
+  "why": "Phonemes are the basic units of sound; morphemes are the smallest units of meaning ('playing' = play + ing)."
+ },
+ {
+  "id": "xf-111",
+  "deck": "Language & Thought",
+  "type": "match",
+  "q": "Which pairing is correct?",
+  "opts": [
+   "Pragmatics: adjusting language to the social situation",
+   "Syntax: the meaning of words and sentences",
+   "Semantics: rules for word order in a sentence",
+   "Phoneme: the smallest unit of meaning"
+  ],
+  "a": 0,
+  "why": "Syntax = rules for combining words; semantics = rules for meaning; pragmatics = practical, social side (e.g. simpler language with children)."
+ },
+ {
+  "id": "xf-112",
+  "deck": "Language & Thought",
+  "type": "sequence",
+  "q": "Which order of language development is correct?",
+  "opts": [
+   "Cooing → babbling → one-word speech → telegraphic speech → whole sentences",
+   "Babbling → cooing → telegraphic speech → one-word speech → whole sentences",
+   "Cooing → one-word speech → babbling → telegraphic speech → whole sentences",
+   "Babbling → one-word speech → cooing → whole sentences → telegraphic speech"
+  ],
+  "a": 0,
+  "why": "Cooing (~2 months), babbling (~6 months), one-word/holophrases (~1 year), telegraphic (~1.5 years), whole sentences (preschool)."
+ },
+ {
+  "id": "xf-113",
+  "deck": "Language & Thought",
+  "type": "scenario",
+  "q": "Danial solves a quadratic equation using the quadratic formula, which always gives the answer if one exists. Which strategy is this?",
+  "opts": [
+   "Algorithm",
+   "Heuristic",
+   "Insight",
+   "Trial and error"
+  ],
+  "a": 0,
+  "why": "An algorithm is a step-by-step procedure that always finds the correct solution if there is one."
+ },
+ {
+  "id": "xf-114",
+  "deck": "Language & Thought",
+  "type": "scenario",
+  "q": "To catch a 9 a.m. flight, Mei Ling starts from boarding time and plans each step backwards to decide when she must leave home. Which strategy is this?",
+  "opts": [
+   "Working backward",
+   "Subgoals",
+   "Algorithm",
+   "Mental set"
+  ],
+  "a": 0,
+  "why": "Working backward starts from the goal and plans the route back to the starting point."
+ },
+ {
+  "id": "xf-115",
+  "deck": "Language & Thought",
+  "type": "scenario",
+  "q": "Faced with a 10,000-word thesis, Aina splits it into chapters and sets herself one chapter a week. Which strategy is this?",
+  "opts": [
+   "Subgoals",
+   "Working backward",
+   "Functional fixedness",
+   "Convergent thinking"
+  ],
+  "a": 0,
+  "why": "Subgoals break a goal into smaller steps, each bringing the solution closer."
+ },
+ {
+  "id": "xf-116",
+  "deck": "Language & Thought",
+  "type": "scenario",
+  "q": "Encik Lim believes durian is unhealthy, so he reads only articles that agree and skips any that disagree. Which barrier is this?",
+  "opts": [
+   "Confirmation bias",
+   "Functional fixedness",
+   "Mental set",
+   "Availability heuristic"
+  ],
+  "a": 0,
+  "why": "Confirmation bias: seeking evidence that fits our beliefs and ignoring evidence that doesn't."
+ },
+ {
+  "id": "xf-117",
+  "deck": "Language & Thought",
+  "type": "scenario",
+  "q": "Asked for an example of a 'bird', most Malaysian students say 'sparrow' rather than 'penguin'. What is the sparrow for them?",
+  "opts": [
+   "A prototype",
+   "A formal concept",
+   "A script",
+   "A morpheme"
+  ],
+  "a": 0,
+  "why": "A prototype is the example that best matches a concept's defining characteristics, developed from experience."
+ },
+ {
+  "id": "xf-118",
+  "deck": "Language & Thought",
+  "type": "definition",
+  "q": "Which of these is a FORMAL concept?",
+  "opts": [
+   "A triangle: a closed shape with three straight sides",
+   "A 'good friend'",
+   "A 'vehicle', which some people say includes a raft",
+   "'Comfort food'"
+  ],
+  "a": 0,
+  "why": "Formal concepts are defined by strict rules or features. Natural concepts come from experience and are fuzzy."
+ },
+ {
+  "id": "xf-119",
+  "deck": "Language & Thought",
+  "type": "definition",
+  "q": "Which theorist argued that language comes first and then concepts develop?",
+  "opts": [
+   "Vygotsky",
+   "Piaget",
+   "Kosslyn",
+   "Köhler"
+  ],
+  "a": 0,
+  "why": "Vygotsky: language first, then concepts. Piaget: concepts first, then language."
+ },
+ {
+  "id": "xf-120",
+  "deck": "Language & Thought",
+  "type": "roman",
+  "q": "Comparing mental imagery with perception, which statements are correct?\nI. Imagery is slower than perception.\nII. Imagery is top-down.\nIII. Imagery activates the visual cortex more strongly than perception does.",
+  "opts": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "a": 0,
+  "why": "Perception is faster, bottom-up and shows stronger visual cortex activity; imagery is slower, top-down and weaker."
+ },
+ {
+  "id": "xf-121",
+  "deck": "Language & Thought",
+  "type": "scenario",
+  "q": "A mother talks to her 6-month-old baby in a high-pitched, repetitive, sing-song voice. What is this called?",
+  "opts": [
+   "Child-directed speech",
+   "Telegraphic speech",
+   "Babbling",
+   "Holophrase"
+  ],
+  "a": 0,
+  "why": "Child-directed speech is how adults and older children talk to infants; telegraphic speech and holophrases are produced by the child."
+ },
+ {
+  "id": "xf-122",
+  "deck": "Language & Thought",
+  "type": "evidence",
+  "q": "Kanzi the chimpanzee recognised about 150 words and followed some complex instructions. What does the lecture conclude about animal language?",
+  "opts": [
+   "There is no conclusive evidence animals can master syntax",
+   "Chimpanzees can use grammar exactly as humans do",
+   "Animal communication is voluntary and symbolic like ours",
+   "Kanzi's case proves linguistic relativity is correct"
+  ],
+  "a": 0,
+  "why": "Animal communication is mostly instinctive; there's no conclusive evidence that animals can master syntax."
+ },
+ {
+  "id": "xf-123",
+  "deck": "Language & Thought",
+  "type": "false",
+  "q": "Which statement about linguistic relativity is FALSE?",
+  "opts": [
+   "The Inuit 'many words for snow' claim strongly supports it",
+   "It is also known as the Sapir-Whorf hypothesis of language",
+   "It says the language we speak controls thought and concepts",
+   "Overall, research findings on it are mixed and inconclusive"
+  ],
+  "a": 0,
+  "why": "The Inuit snow claim turned out to be false, and the Dani findings support cognitive universalism."
+ },
+ {
+  "id": "xf-124",
+  "deck": "Language & Thought",
+  "type": "assertion",
+  "q": "Statement: Functional fixedness can stop people from solving problems.\nReason: People think of objects only in terms of their typical functions.",
+  "opts": [
+   "Both are true, and the reason explains the statement",
+   "Both are true, but the reason does not explain the statement",
+   "The statement is true, but the reason is false",
+   "The statement is false, but the reason is true"
+  ],
+  "a": 0,
+  "why": "That's the definition of functional fixedness, and it explains why it blocks creative solutions."
+ },
+ {
+  "id": "xf-125",
+  "deck": "Language & Thought",
+  "type": "cross",
+  "q": "Puan Siti won't let her son take the bus after seeing several bus crash reports on the news, even though buses are statistically safe. Which concept best explains her judgement? (Language & Thought + Memory)",
+  "opts": [
+   "Availability heuristic: vivid examples come to mind easily",
+   "Representativeness heuristic: buses look like dangerous vehicles",
+   "Functional fixedness: she sees buses only as transport",
+   "Algorithm: she followed a step-by-step safety rule"
+  ],
+  "a": 0,
+  "why": "The availability heuristic judges likelihood by how easily examples come to mind; emotional news events are easy to retrieve."
+ },
+ {
+  "id": "xf-126",
+  "deck": "Language & Thought",
+  "type": "evidence",
+  "q": "How are problem-solving and decision-making related, according to the lecture?",
+  "opts": [
+   "Problem-solving is part of decision-making",
+   "Decision-making is part of problem-solving",
+   "They are unrelated thinking processes",
+   "Decision-making only uses algorithms"
+  ],
+  "a": 0,
+  "why": "Decision-making = identifying, evaluating and choosing alternatives; problem-solving is part of it."
  }
 ]
