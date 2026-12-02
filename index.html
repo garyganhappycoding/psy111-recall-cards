@@ -397,6 +397,14 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .mbcard textarea{min-height:84px}
 .mbcard .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .mbcard .saved{font-size:12px;color:var(--muted)}
+.mbform{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.mbform h3{margin:0;font-size:17px}
+.mbform .opt-row{display:flex;gap:8px;align-items:center}
+.mbform .opt-row input[type=radio]{width:auto;flex:none;accent-color:var(--ok)}
+.mbform .opt-row .k{font-family:var(--mono);font-size:13px;color:var(--muted);width:14px}
+.mbform .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mbform .err{color:var(--bad);font-size:14px}
+.mbcard .own{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.04em;border:1px solid var(--line);border-radius:999px;padding:1px 8px}
 .mbempty{background:var(--paper);border:1px dashed var(--line);border-radius:14px;padding:22px;text-align:center;color:var(--muted);margin-top:12px}
 #tab-mistakes .n{font-family:var(--mono);font-size:11px;margin-left:5px;padding:1px 6px;border-radius:999px;background:var(--bad);color:var(--paper)}
 .x-rev .yours{color:var(--bad)}.x-rev .right{color:var(--ok);font-weight:600}.x-rev .why{color:var(--muted);font-size:14px}
@@ -487,7 +495,27 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-mistakes" hidden>
-    <div class="mbhead"><p class="note" style="margin:0">MCQs you saved from Exam mode. Write your own notes on why the answer is right, then practise them again until you can mark them as mastered.</p></div>
+    <div class="mbhead"><p class="note" style="margin:0">MCQs you saved from Exam mode, plus mistakes you add yourself (from tutorials, past papers or class quizzes). Write your own notes on why the answer is right, then practise them until you can mark them as mastered.</p><button class="btn primary" id="mb-addbtn">＋ Add my own mistake</button></div>
+    <form class="mbform" id="mb-form" hidden novalidate>
+      <h3 id="mbf-title">Add a mistake</h3>
+      <div class="field"><label class="label" for="mbf-deck">Chapter</label><select id="mbf-deck"></select></div>
+      <div class="field"><label class="label" for="mbf-q">Question</label><textarea id="mbf-q" rows="3" placeholder="Type or paste the question, e.g. from a tutorial sheet or past paper"></textarea></div>
+      <div class="field"><span class="label">Answer type</span><div class="seg" role="group" aria-label="Answer type" id="mbf-type"><button type="button" data-t="mcq">Multiple choice</button><button type="button" data-t="written">Written answer</button></div></div>
+      <div class="field" id="mbf-mcq"><span class="label">Options (tick the correct one)</span>
+        <div class="opt-row"><span class="k">A</span><input type="radio" name="mbf-right" value="0" aria-label="A is correct"><input type="text" id="mbf-o0" aria-label="Option A"></div>
+        <div class="opt-row"><span class="k">B</span><input type="radio" name="mbf-right" value="1" aria-label="B is correct"><input type="text" id="mbf-o1" aria-label="Option B"></div>
+        <div class="opt-row"><span class="k">C</span><input type="radio" name="mbf-right" value="2" aria-label="C is correct"><input type="text" id="mbf-o2" aria-label="Option C (optional)" placeholder="Optional"></div>
+        <div class="opt-row"><span class="k">D</span><input type="radio" name="mbf-right" value="3" aria-label="D is correct"><input type="text" id="mbf-o3" aria-label="Option D (optional)" placeholder="Optional"></div>
+        <div class="field"><label class="label" for="mbf-pick">The option I chose</label><select id="mbf-pick"></select></div>
+      </div>
+      <div id="mbf-written">
+        <div class="field"><label class="label" for="mbf-ans">Correct answer</label><textarea id="mbf-ans" rows="3" placeholder="The model answer or key points"></textarea></div>
+        <div class="field" style="margin-top:10px"><label class="label" for="mbf-mine">What I wrote (optional)</label><textarea id="mbf-mine" rows="2" placeholder="Your original answer, so you can see what went wrong"></textarea></div>
+      </div>
+      <div class="field"><label class="label" for="mbf-why">Explanation (optional)</label><textarea id="mbf-why" rows="2" placeholder="Why the correct answer is right, e.g. from the lecturer or the slides"></textarea></div>
+      <div class="err" id="mbf-err" hidden></div>
+      <div class="acts"><button class="btn primary" type="submit" id="mbf-save">Save to mistake book</button><button class="btn" type="button" id="mbf-cancel">Cancel</button></div>
+    </form>
     <div class="toolbar" id="mb-state"></div>
     <div class="toolbar sub2" id="mb-decks"></div>
     <div class="mbbar"><button class="btn primary" id="mb-practise">Practise these</button><label class="hint"><input type="checkbox" id="mb-hide"> Hide answers (test yourself first)</label></div>
@@ -1477,7 +1505,7 @@ function reviewExam(rec){
   $("#xscrim").hidden=false;$("#x-timer").hidden=true;clearInterval(xTick);renderX();$("#xsheet").focus({preventScroll:true});
 }
 function startRedo(ids){
-  const mcq=shuffleArr(ids.filter(id=>XM(id)).map(id=>({id,opts:shuffleArr(XM(id).opts.slice()),pick:null,flag:false})));if(!mcq.length)return;
+  const mcq=shuffleArr(ids.filter(id=>XM(id)&&XM(id).opts.length>=2).map(id=>({id,opts:shuffleArr(XM(id).opts.slice()),pick:null,flag:false})));if(!mcq.length)return;
   X={mcq,ess:[],i:0,started:Date.now(),limit:0,submitted:false,confirm:false,ticks:{},redo:true};
   $("#xscrim").hidden=false;$("#x-timer").hidden=true;clearInterval(xTick);renderX();$("#xsheet").focus({preventScroll:true});
 }
@@ -1500,7 +1528,10 @@ function pickEssays(n){
   for(const e of pool){if(out.length>=n)break;if(!out.includes(e))out.push(e)}
   return out.map(e=>({id:e.id,ans:{}}));
 }
-const XM=id=>XMCQ.find(m=>m.id===id),XE=id=>ESSAYS.find(e=>e.id===id);
+const XM=id=>{if(id&&id.startsWith("u-")){const v=mistakes[id];return v&&v.custom?customQ(v.custom):undefined}return XMCQ.find(m=>m.id===id)},XE=id=>ESSAYS.find(e=>e.id===id);
+// a mistake the user typed in themselves: {deck,q,kind:"mcq"|"written",opts,a,answer,mine,why}
+function customQ(c){const mcq=c.kind==="mcq";return {id:"",deck:c.deck||"Other",q:c.q||"",type:"custom",custom:true,kind:c.kind,
+  opts:mcq?(c.opts||[]):[],a:mcq?c.a:-1,answer:mcq?(c.opts||[])[c.a]:c.answer||"",mine:c.mine||"",why:c.why||""}}
 $("#xx-go").onclick=()=>{
   const mcq=xFmt==="essay"?[]:pickXMCQ(50),ess=xFmt==="mcq"?[]:pickEssays(2);
   if(!mcq.length&&!ess.length)return;
@@ -1604,6 +1635,38 @@ function renderXResults(){
 function closeX(){clearInterval(xTick);$("#xscrim").hidden=true;X=null;if(!$("#view-xexam").hidden)renderXSetup();if(!$("#view-essays").hidden)renderEssayList();if(!$("#view-mistakes").hidden)renderMistakes()}
 
 /* ---------- Mistake book view ---------- */
+/* ---- add / edit your own mistake ---- */
+let mbfEdit=null,mbfType="mcq";
+function mbfSetType(t){mbfType=t;segSet("#mbf-type","t",t,v=>mbfSetType(v));$("#mbf-mcq").hidden=t!=="mcq";$("#mbf-written").hidden=t!=="written"}
+function mbfPickOpts(keep){const s=$("#mbf-pick"),cur=keep!=null?keep:s.value;s.innerHTML="";const o0=document.createElement("option");o0.value="";o0.textContent="I didn't answer / not sure";s.appendChild(o0);
+  [0,1,2,3].forEach(i=>{const t=$("#mbf-o"+i).value.trim();if(!t)return;const o=document.createElement("option");o.value=t;o.textContent=`${"ABCD"[i]}. ${t}`;s.appendChild(o)});s.value=[...s.options].some(o=>o.value===cur)?cur:""}
+function mbfOpen(id){mbfEdit=id||null;const c=id&&mistakes[id]&&mistakes[id].custom||{};
+  const dk=$("#mbf-deck");dk.innerHTML="";[...decks(),"Other"].forEach(d=>{const o=document.createElement("option");o.value=d;o.textContent=d;dk.appendChild(o)});
+  dk.value=c.deck||store.get("pr-mbfdeck",typeof FINAL_DECKS!=="undefined"?FINAL_DECKS[0]:decks()[0]);
+  $("#mbf-q").value=c.q||"";[0,1,2,3].forEach(i=>{$("#mbf-o"+i).value=(c.opts||[])[i]||""});
+  document.querySelectorAll('input[name="mbf-right"]').forEach(r=>{r.checked=c.kind==="mcq"&&+r.value===c.a});
+  $("#mbf-ans").value=c.answer||"";$("#mbf-mine").value=c.mine||"";$("#mbf-why").value=c.why||"";
+  mbfPickOpts(id?(mistakes[id].pick||""):"");mbfSetType(c.kind||"mcq");
+  $("#mbf-title").textContent=id?"Edit this mistake":"Add a mistake";$("#mbf-save").textContent=id?"Save changes":"Save to mistake book";$("#mbf-err").hidden=true;
+  $("#mb-form").hidden=false;$("#mb-addbtn").hidden=true;$("#mb-form").scrollIntoView({block:"start",behavior:"smooth"});setTimeout(()=>$("#mbf-q").focus({preventScroll:true}),250)}
+function mbfClose(){$("#mb-form").hidden=true;$("#mb-addbtn").hidden=false;mbfEdit=null}
+$("#mb-addbtn").onclick=()=>mbfOpen();$("#mbf-cancel").onclick=mbfClose;
+[0,1,2,3].forEach(i=>$("#mbf-o"+i).addEventListener("input",()=>mbfPickOpts()));
+$("#mb-form").addEventListener("submit",e=>{e.preventDefault();const err=t=>{const x=$("#mbf-err");x.textContent=t;x.hidden=false};
+  const q=$("#mbf-q").value.trim();if(!q){err("Type the question first.");return}
+  const c={deck:$("#mbf-deck").value,q,kind:mbfType,why:$("#mbf-why").value.trim()};let pick=null;
+  if(mbfType==="mcq"){const raw=[0,1,2,3].map(i=>$("#mbf-o"+i).value.trim());const r=document.querySelector('input[name="mbf-right"]:checked');
+    if(raw.filter(Boolean).length<2){err("Add at least two options (A and B).");return}
+    if(!r||!raw[+r.value]){err("Tick the circle next to the correct option.");return}
+    const opts=raw.filter(Boolean);c.opts=opts;c.a=opts.indexOf(raw[+r.value]);
+    if(new Set(opts).size!==opts.length){err("Two options are the same. Make each option different.");return}
+    pick=$("#mbf-pick").value||null}
+  else{const a=$("#mbf-ans").value.trim();if(!a){err("Type the correct answer.");return}c.answer=a;c.mine=$("#mbf-mine").value.trim()}
+  const now=new Date().toISOString();store.set("pr-mbfdeck",c.deck);
+  if(mbfEdit){mistakes[mbfEdit]={...mistakes[mbfEdit],custom:c,pick,at:now}}
+  else{const id="u-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);mistakes[id]={custom:c,added:now,at:now,pick,note:"",wrong:1,right:0,mastered:false}}
+  mbSave();mbfClose();mbState="learning";renderMistakes()});
+
 function mbItems(){return Object.entries(mistakes).filter(([id,v])=>!v.removed&&XM(id)).map(([id,v])=>({id,v,m:XM(id)})).sort((a,b)=>(a.v.added<b.v.added?1:-1))}
 function renderMistakes(){
   const all=mbItems(),learning=all.filter(x=>!x.v.mastered),mastered=all.filter(x=>x.v.mastered);
@@ -1614,22 +1677,25 @@ function renderMistakes(){
   const dk=$("#mb-decks");dk.innerHTML="";dk.hidden=decksIn.length<2;
   [["all","All chapters",pool.length],...decksIn.map(d=>[d,d,pool.filter(x=>x.m.deck===d).length])].forEach(([k,t,n])=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<span></span><span class="n">${n}</span>`;b.firstChild.textContent=t;b.setAttribute("aria-pressed",mbDeck===k);b.onclick=()=>{mbDeck=k;renderMistakes()};dk.appendChild(b)});
   const list=pool.filter(x=>mbDeck==="all"||x.m.deck===mbDeck);
-  const pr=$("#mb-practise");pr.hidden=!list.length;pr.textContent=`Practise these ${list.length} as a quiz`;pr.onclick=()=>startRedo(shuffleArr(list.map(x=>x.id)));
+  const qz=list.filter(x=>x.m.opts.length>=2);
+  const pr=$("#mb-practise");pr.hidden=!qz.length;pr.textContent=`Practise these ${qz.length} as a quiz`+(qz.length<list.length?` (written ones are practised on their cards)`:"");pr.onclick=()=>startRedo(shuffleArr(qz.map(x=>x.id)));
   const hd=$("#mb-hide");hd.checked=mbHide;hd.onchange=()=>{mbHide=hd.checked;store.set("pr-mbhide",mbHide);renderMistakes()};hd.closest("label").hidden=!list.length;
   const L=$("#mb-list");L.innerHTML="";
   if(!list.length){const e=document.createElement("div");e.className="mbempty";
-    e.textContent=!all.length?"Your mistake book is empty. After an exam, tap \"＋ Add to mistake book\" on any question you got wrong and it will be saved here.":mbState==="learning"?"Nothing left to learn here. Every saved question is marked as mastered.":"No questions here yet.";
+    e.textContent=!all.length?"Your mistake book is empty. After an exam, tap \"＋ Add to mistake book\" on any question you got wrong, or add your own mistake with the button above.":mbState==="learning"?"Nothing left to learn here. Every saved question is marked as mastered.":"No questions here yet.";
     L.appendChild(e);if(!all.length){const b=document.createElement("button");b.className="btn primary";b.textContent="Go to Exam mode";b.style.marginTop="12px";b.onclick=()=>view("xexam");e.appendChild(document.createElement("br"));e.appendChild(b)}return}
   list.forEach(({id,v,m})=>{
     const c=document.createElement("article");c.className="mbcard"+(v.mastered?" done":"");
     const top=document.createElement("div");top.className="top";const dd=document.createElement("span");dd.className="deck";dd.textContent=m.deck;
+    if(m.custom){const own=document.createElement("span");own.className="own";own.textContent="Added by me";top.appendChild(own)}
     const meta=document.createElement("span");meta.textContent=`Saved ${fmtWhen(v.added)} · wrong ${v.wrong||1}×`+(v.right?` · right ${v.right}× since`:"")+(v.mastered?" · mastered ✓":"");top.append(dd,meta);
     const q=document.createElement("div");q.className="q";q.textContent=m.q;
     const ol=document.createElement("ol");ol.type="A";m.opts.forEach((o,k)=>{const li=document.createElement("li");li.textContent=o;if(!mbHide||c.dataset.shown){if(k===m.a)li.className="right";else if(o===v.pick)li.className="yours"}ol.appendChild(li)});
     const ans=document.createElement("div");ans.className="ans";
-    const y=document.createElement("span");y.className="yours";y.textContent=v.pick==null?"You didn't answer it.":`Your answer: ${v.pick}`;
-    const r=document.createElement("span");r.className="right";r.textContent=`Answer: ${m.opts[m.a]}`;
-    const w=document.createElement("span");w.className="why";w.textContent=m.why;ans.append(y,r,w);
+    const y=document.createElement("span");y.className="yours";
+    y.textContent=m.custom&&m.kind==="written"?(m.mine?`What I wrote: ${m.mine}`:""):v.pick==null?"You didn't answer it.":`Your answer: ${v.pick}`;
+    const r=document.createElement("span");r.className="right";r.textContent=`Answer: ${m.custom?m.answer:m.opts[m.a]}`;r.style.whiteSpace="pre-line";
+    const w=document.createElement("span");w.className="why";w.textContent=m.why;ans.append(...[y,r,w].filter(x=>x.textContent));
     const show=document.createElement("button");show.className="btn";show.textContent="Show answer";
     const reveal=()=>{ans.hidden=false;show.hidden=true;[...ol.children].forEach((li,k)=>{if(k===m.a)li.className="right";else if(m.opts[k]===v.pick)li.className="yours"})};
     show.onclick=reveal;ans.hidden=mbHide;show.hidden=!mbHide;
@@ -1640,7 +1706,8 @@ function renderMistakes(){
     const acts=document.createElement("div");acts.className="acts";
     const mk=(tx,fn,cls)=>{const b=document.createElement("button");b.className="btn"+(cls?" "+cls:"");b.textContent=tx;b.onclick=fn;acts.appendChild(b);return b};
     acts.appendChild(show);
-    mk("Retry this one",()=>startRedo([id]));
+    if(m.opts.length>=2)mk("Retry this one",()=>startRedo([id]));
+    if(m.custom)mk("Edit",()=>mbfOpen(id));
     mk(v.mastered?"Move back to still learning":"✓ I've mastered this",()=>{mistakes[id]={...mistakes[id],mastered:!v.mastered,at:new Date().toISOString()};mbSave();renderMistakes()},v.mastered?"":"primary");
     const rm=mk("Remove",()=>{if(rm.dataset.arm){mbRemove(id);mbSave();renderMistakes()}else{rm.dataset.arm=1;rm.textContent="Tap again to remove";setTimeout(()=>{rm.textContent="Remove";delete rm.dataset.arm},3000)}});
     acts.appendChild(saved);
