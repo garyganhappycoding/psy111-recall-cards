@@ -4198,5 +4198,856 @@
   ],
   "a": 0,
   "why": "Decision-making = identifying, evaluating and choosing alternatives; problem-solving is part of it."
+ },
+ {
+  "id": "xg-1",
+  "deck": "Nerve Cells",
+  "type": "twocase",
+  "q": "Neuron P has a thick myelin sheath; Neuron Q is unmyelinated but otherwise identical. Both receive the same stimulus, strong enough to pass threshold. What should happen?",
+  "opts": [
+   "Both fire same-sized action potentials, but P's reaches the axon terminal sooner",
+   "P fires a larger action potential than Q, because myelin amplifies the signal",
+   "Q conducts faster, because its signal does not have to jump between nodes",
+   "Only P fires, because an unmyelinated axon cannot reach threshold"
+  ],
+  "oexp": [
+   "All-or-none: size is the same; myelin only changes speed (saltatory conduction).",
+   "Myelin insulates and speeds conduction; it never changes the size of an action potential.",
+   "Reversed: jumping from node to node is exactly what makes myelinated axons faster.",
+   "Unmyelinated axons still fire; they just conduct more slowly."
+  ],
+  "why": "Myelin changes conduction speed, not action-potential size. That separates the all-or-none law from saltatory conduction.",
+  "a": 0
+ },
+ {
+  "id": "xg-2",
+  "deck": "Nerve Cells",
+  "type": "manipulate",
+  "q": "A toxin stops the sodium-potassium pump but leaves the voltage-gated channels working. Over the next hours, what happens to the neuron?",
+  "opts": [
+   "The gradients run down, so it can't restore its resting potential and firing fades",
+   "It instantly loses the ability to fire even a single action potential",
+   "Its action potentials become larger, because sodium can't be pumped back out",
+   "Nothing changes, because the pump plays no part once the neuron is at rest"
+  ],
+  "oexp": [
+   "The pump (3 Na⁺ out, 2 K⁺ in) is what restores and maintains the gradient after firing.",
+   "Firing uses the existing gradient and gated channels, so a few action potentials are still possible at first.",
+   "All-or-none: the size doesn't grow; the gradient only weakens over time.",
+   "The pump is needed to keep the resting potential at about −70 mV."
+  ],
+  "why": "Channels make the action potential; the pump restores the resting state. Knock out the pump and the neuron fails slowly, not instantly.",
+  "a": 0
+ },
+ {
+  "id": "xg-3",
+  "deck": "Nerve Cells",
+  "type": "multi",
+  "q": "Which statements about refractory periods are correct?\n(Select ALL that apply.)",
+  "opts": [
+   "In the absolute refractory period, no stimulus can trigger another action potential",
+   "In the relative refractory period, a stronger-than-usual stimulus can trigger firing",
+   "Refractory periods make each following action potential larger",
+   "In the relative refractory period the neuron fires on its own without a stimulus"
+  ],
+  "oexp": [
+   "Correct: firing is impossible regardless of stimulation.",
+   "Correct: firing is possible but needs extra stimulation.",
+   "Wrong: action potentials stay the same size (all-or-none).",
+   "Wrong: it still needs a stimulus, and a stronger one than usual."
+  ],
+  "why": "Absolute = impossible; relative = possible only with a stronger stimulus.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-4",
+  "deck": "Nerve Cells",
+  "type": "multi",
+  "q": "Which are jobs done by glial cells?\n(Select ALL that apply.)",
+  "opts": [
+   "Building myelin sheaths (oligodendrocytes in the CNS, Schwann cells in the PNS)",
+   "Guiding neurons to their place during early development (radial glia)",
+   "Removing waste when neurons die",
+   "Firing action potentials to carry messages to muscles"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct: radial glia guide migration and growth.",
+   "Correct: glia clean up after neuron death.",
+   "Wrong: that's the job of motor neurons, not glia."
+  ],
+  "why": "Glia support, insulate, guide and clean up; neurons carry the signals.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-5",
+  "deck": "Synapses",
+  "type": "twocase",
+  "q": "Synapse A's receptor opens an ion channel directly when the transmitter binds. Synapse B's receptor activates a G-protein. Which comparison is correct?",
+  "opts": [
+   "A: fast and brief; B: slower and longer-lasting via second messengers",
+   "A: slow, long-lasting effects; B: fast effects under 1 ms",
+   "Both give identical fast effects; only the neurotransmitter differs",
+   "A works through cyclic AMP; B opens a ligand-gated channel directly"
+  ],
+  "oexp": [
+   "Ionotropic = direct channel, fast; metabotropic = G-protein and second messenger, slow and long-lasting.",
+   "The pair is swapped.",
+   "Receptor type changes the speed and duration of the effect.",
+   "Swapped mechanisms: cyclic AMP is the metabotropic second messenger."
+  ],
+  "why": "Ionotropic vs metabotropic: same transmitter, different receptor, different timing.",
+  "a": 0
+ },
+ {
+  "id": "xg-6",
+  "deck": "Synapses",
+  "type": "manipulate",
+  "q": "A drug stops calcium from entering the presynaptic terminal. What happens when an action potential arrives there?",
+  "opts": [
+   "Little or no transmitter is released, so the next cell barely responds",
+   "Transmitter is released normally but can't be taken back by reuptake",
+   "Release is normal, but the postsynaptic receptors are blocked",
+   "The action potential can't travel down the axon to the terminal"
+  ],
+  "oexp": [
+   "Calcium entry is the trigger for exocytosis.",
+   "That would be a reuptake blocker (like an SSRI), not a calcium blocker.",
+   "That describes an antagonist at the receptor.",
+   "Calcium entry happens at the terminal; conduction along the axon uses sodium and potassium."
+  ],
+  "why": "Action potential → calcium in → exocytosis. Remove the calcium step and the chain stops at release.",
+  "a": 0
+ },
+ {
+  "id": "xg-7",
+  "deck": "Synapses",
+  "type": "manipulate",
+  "q": "A drug keeps chloride channels on the postsynaptic membrane open longer after GABA binds. What is the effect?",
+  "opts": [
+   "Stronger, longer IPSPs, so the neuron is less likely to fire",
+   "Stronger, longer EPSPs, so the neuron is more likely to fire",
+   "More GABA is released from the presynaptic terminal into the cleft",
+   "GABA is broken down faster by enzymes in the synaptic cleft"
+  ],
+  "oexp": [
+   "Chloride entering hyperpolarises the cell: an IPSP, the active brake.",
+   "Chloride entry makes the inside more negative, which is inhibitory, not excitatory.",
+   "The drug acts on postsynaptic channels, not on release.",
+   "Nothing here changes enzymatic degradation."
+  ],
+  "why": "IPSP = potassium out or chloride in → hyperpolarisation → firing less likely.",
+  "a": 0
+ },
+ {
+  "id": "xg-8",
+  "deck": "Synapses",
+  "type": "multi",
+  "q": "Which of these END the action of a neurotransmitter in the synapse?\n(Select ALL that apply.)",
+  "opts": [
+   "Reuptake into the presynaptic terminal",
+   "Breakdown by enzymes such as monoamine oxidase",
+   "Exocytosis of more synaptic vesicles",
+   "Binding to postsynaptic receptor sites"
+  ],
+  "oexp": [
+   "Correct: transporters take the transmitter back.",
+   "Correct: enzymatic degradation.",
+   "Wrong: exocytosis RELEASES transmitter.",
+   "Wrong: binding is how the transmitter acts, not how it is cleared."
+  ],
+  "why": "Release (exocytosis) → binding → clearance (reuptake or enzymatic degradation).",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-9",
+  "deck": "Synapses",
+  "type": "multi",
+  "q": "Which statements describe how a postsynaptic neuron decides whether to fire?\n(Select ALL that apply.)",
+  "opts": [
+   "It adds up EPSPs and IPSPs arriving over time and from different places",
+   "It fires if the summed input reaches the threshold of excitement",
+   "One IPSP is enough to trigger an action potential",
+   "EPSPs hyperpolarise the membrane"
+  ],
+  "oexp": [
+   "Correct: temporal and spatial summation.",
+   "Correct.",
+   "Wrong: IPSPs make firing less likely.",
+   "Wrong: EPSPs depolarise; IPSPs hyperpolarise."
+  ],
+  "why": "Firing depends on the balance of excitation and inhibition summed to threshold.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-10",
+  "deck": "Nervous System",
+  "type": "lesion",
+  "q": "A stroke damages only a patient's occipital lobe. Which abilities are impaired and which are preserved?",
+  "opts": [
+   "Vision impaired; hearing, touch and speech preserved",
+   "Hearing impaired; vision and touch preserved",
+   "Speech production impaired; vision and hearing preserved",
+   "Balance and coordination impaired; vision preserved"
+  ],
+  "oexp": [
+   "The occipital lobe is the visual centre; other lobes are untouched.",
+   "Hearing is temporal lobe.",
+   "Fluent speech is Broca's area in the frontal lobe.",
+   "Balance is the cerebellum."
+  ],
+  "why": "Map the damaged structure to its function, and everything else is preserved.",
+  "a": 0
+ },
+ {
+  "id": "xg-11",
+  "deck": "Nervous System",
+  "type": "twocase",
+  "q": "Patient A speaks fluently but makes no sense and struggles to understand others. Patient B understands everything but speaks slowly and with great effort. Where are their lesions?",
+  "opts": [
+   "A: Wernicke's area (left temporal); B: Broca's area (left frontal)",
+   "A: Broca's area (left frontal); B: Wernicke's area (left temporal)",
+   "Both: Broca's area, with different severity",
+   "A: cerebellum; B: medulla"
+  ],
+  "oexp": [
+   "Wernicke's = meaning and comprehension; Broca's = production.",
+   "Swapped.",
+   "Their problems are qualitatively different (comprehension vs production).",
+   "Neither structure is a language area."
+  ],
+  "why": "Comprehension vs production splits Wernicke's from Broca's.",
+  "a": 0
+ },
+ {
+  "id": "xg-12",
+  "deck": "Nervous System",
+  "type": "groups",
+  "q": "Study 1 must show WHICH brain area becomes active during a task, with good spatial detail and no injection. Study 2 must show WHEN the brain responds, to the millisecond. Which pairing of methods fits?",
+  "opts": [
+   "Study 1: fMRI; Study 2: EEG",
+   "Study 1: EEG; Study 2: fMRI",
+   "Study 1: PET; Study 2: CT",
+   "Study 1: CT; Study 2: MRI"
+  ],
+  "oexp": [
+   "fMRI has good spatial detail without injection; EEG has excellent timing.",
+   "Swapped: EEG has poor spatial resolution.",
+   "PET needs a radioactive injection, and CT shows structure, not timing.",
+   "Both are structural scans, so neither shows activity."
+  ],
+  "why": "Choose the method by what the question needs: location (spatial) or timing (temporal).",
+  "a": 0
+ },
+ {
+  "id": "xg-13",
+  "deck": "Nervous System",
+  "type": "multi",
+  "q": "Which are functions of the hypothalamus?\n(Select ALL that apply.)",
+  "opts": [
+   "Regulating body temperature",
+   "Controlling eating and drinking",
+   "Signalling the pituitary gland to change hormone release",
+   "Relaying visual information to the cortex"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct.",
+   "Correct.",
+   "Wrong: that's the thalamus, the sensory relay station."
+  ],
+  "why": "Hypothalamus = temperature, eating, drinking, sleep-wake, sexual behaviour, emotion, pituitary control.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-14",
+  "deck": "Nervous System",
+  "type": "multi",
+  "q": "Which methods show brain ACTIVITY rather than only brain structure?\n(Select ALL that apply.)",
+  "opts": [
+   "EEG",
+   "PET",
+   "fMRI",
+   "CT"
+  ],
+  "oexp": [
+   "Correct: it records electrical activity.",
+   "Correct: it shows which cells use radioactive glucose.",
+   "Correct: it tracks oxygenation in active areas.",
+   "Wrong: CT uses X-rays to show structure."
+  ],
+  "why": "Structure: CT, MRI. Activity: EEG, PET, fMRI.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-15",
+  "deck": "Sensation & Perception",
+  "type": "twocase",
+  "q": "You stop feeling your watch on your wrist because the touch receptors stop responding. Separately, you stop noticing the classroom aircon although your ear's receptors are still responding. Which pairing is correct?",
+  "opts": [
+   "Watch: sensory adaptation; aircon: habituation",
+   "Watch: habituation; aircon: sensory adaptation",
+   "Both are sensory adaptation",
+   "Both are habituation"
+  ],
+  "oexp": [
+   "Adaptation happens at the receptors; habituation happens in the brain's attention.",
+   "Swapped.",
+   "For the aircon the receptors still respond, so it isn't adaptation.",
+   "For the watch the receptors themselves stopped responding."
+  ],
+  "why": "Ask where the 'switching off' happens: receptors (adaptation) or brain attention (habituation).",
+  "a": 0
+ },
+ {
+  "id": "xg-16",
+  "deck": "Sensation & Perception",
+  "type": "twocase",
+  "q": "Light A and Light B have the same main wavelength. A has a much larger amplitude; B is mixed with many other wavelengths. What will a viewer notice?",
+  "opts": [
+   "A looks brighter; B looks less saturated (less pure)",
+   "A looks a different hue; B looks brighter",
+   "A looks less saturated; B looks brighter",
+   "No difference, because the wavelength is the same"
+  ],
+  "oexp": [
+   "Amplitude → brightness; mixing wavelengths → lower saturation.",
+   "Same wavelength means the same hue.",
+   "Swapped properties.",
+   "Amplitude and purity also change what we see."
+  ],
+  "why": "Hue = wavelength; brightness = amplitude; saturation = purity.",
+  "a": 0
+ },
+ {
+  "id": "xg-17",
+  "deck": "Sensation & Perception",
+  "type": "multi",
+  "q": "Which are MONOCULAR depth cues (they work with one eye)?\n(Select ALL that apply.)",
+  "opts": [
+   "Linear perspective",
+   "Texture gradient",
+   "Overlap (interposition)",
+   "Binocular disparity"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct.",
+   "Correct.",
+   "Wrong: it needs both eyes."
+  ],
+  "why": "Binocular cues: disparity and convergence. Most pictorial cues are monocular.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-18",
+  "deck": "Sensation & Perception",
+  "type": "multi",
+  "q": "Which statements about the two theories of colour vision are correct?\n(Select ALL that apply.)",
+  "opts": [
+   "Trichromatic theory explains colour through three types of cones",
+   "Opponent-process theory explains colour afterimages",
+   "Trichromatic theory explains why staring at red leaves a green afterimage",
+   "Opponent-process theory says there are exactly three cone types"
+  ],
+  "oexp": [
+   "Correct (Young–Helmholtz).",
+   "Correct (Hering).",
+   "Wrong: afterimages are opponent-process.",
+   "Wrong: that's the trichromatic claim."
+  ],
+  "why": "Trichromatic works at the cones; opponent-process at later neurons.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-19",
+  "deck": "Sensation & Perception",
+  "type": "groups",
+  "q": "Group 1 is told an ambiguous drawing shows a rat; Group 2 is told it shows a man's face. Both then look at the same drawing. What will they report, and why?",
+  "opts": [
+   "Different things, because expectations shape perception (top-down)",
+   "The same thing, because bottom-up input from the drawing is identical",
+   "Nothing, because the drawing is below the absolute threshold",
+   "Different things, because their retinas transduce the image differently"
+  ],
+  "oexp": [
+   "Expectation is top-down processing.",
+   "Identical input doesn't guarantee identical perception.",
+   "The drawing is clearly visible.",
+   "Transduction is the same; the difference is interpretation."
+  ],
+  "why": "Same sensation, different perception: that's top-down processing and perceptual set.",
+  "a": 0
+ },
+ {
+  "id": "xg-20",
+  "deck": "Memory",
+  "type": "lesion",
+  "q": "A patient has both hippocampi removed; the cerebellum, motor cortex and prefrontal cortex are intact. Which outcome is expected?",
+  "opts": [
+   "No new declarative memories; new motor skills and STM still work",
+   "Loses memories from before surgery; forms new ones normally",
+   "Can't learn new motor skills; forms new facts and events normally",
+   "Loses short-term memory; new long-term memories form normally"
+  ],
+  "oexp": [
+   "Hippocampus = new declarative memories; skills (cerebellum) and STM (prefrontal) are spared, as with H.M.",
+   "That's retrograde amnesia, the opposite pattern.",
+   "Skills depend on the cerebellum, which is intact.",
+   "STM is linked to the prefrontal cortex, which is intact."
+  ],
+  "why": "Match each memory system to its brain area, then ask which areas were damaged.",
+  "a": 0
+ },
+ {
+  "id": "xg-21",
+  "deck": "Memory",
+  "type": "twocase",
+  "q": "Student A learned Spanish first, then French; in a Spanish test she keeps writing French words. Student B learned the old syllabus definitions and keeps writing them in a test on the new syllabus. Which pairing is correct?",
+  "opts": [
+   "A: retroactive interference; B: proactive interference",
+   "A: proactive interference; B: retroactive interference",
+   "Both are retroactive interference",
+   "Both are proactive interference"
+  ],
+  "oexp": [
+   "A: new (French) disrupts old (Spanish). B: old disrupts new.",
+   "Swapped.",
+   "For B, the old material is doing the interfering.",
+   "For A, the newer material is doing the interfering."
+  ],
+  "why": "Ask which came first and which one is being disrupted.",
+  "a": 0
+ },
+ {
+  "id": "xg-22",
+  "deck": "Memory",
+  "type": "multi",
+  "q": "Which statements correctly compare Broadbent's and Treisman's models of attention?\n(Select ALL that apply.)",
+  "opts": [
+   "Broadbent: an all-or-none filter blocks unattended messages",
+   "Treisman: unattended messages are weakened, not fully blocked",
+   "Broadbent: unattended messages are analysed for meaning before the filter",
+   "Treisman: unattended messages go straight into long-term memory"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct: attenuation.",
+   "Wrong: in Broadbent's model the filter acts early, before meaning.",
+   "Wrong: they are weakened; they don't bypass processing."
+  ],
+  "why": "Filter (blocked) vs attenuation (weakened) is the whole difference, and it explains hearing your name at a party.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-23",
+  "deck": "Memory",
+  "type": "groups",
+  "q": "Group 1 learns a word list by repeating it aloud. Group 2 thinks about how each word relates to their own life. Tested a week later, what is expected?",
+  "opts": [
+   "Group 2 recalls more: meaning-based processing adds retrieval cues",
+   "Group 1 recalls more, because repetition is the strongest way to encode",
+   "No difference, because both groups rehearsed for the same time",
+   "Group 2 recalls less, because thinking about meaning overloads STM"
+  ],
+  "oexp": [
+   "Elaborative rehearsal and the levels-of-processing model.",
+   "Rote (maintenance) rehearsal is shallow.",
+   "Depth of processing matters, not just time.",
+   "Meaningful links help LTM rather than overloading STM."
+  ],
+  "why": "Depth beats repetition for long-term memory.",
+  "a": 0
+ },
+ {
+  "id": "xg-24",
+  "deck": "Memory",
+  "type": "multi",
+  "q": "In the exam, a student can't recall a definition she studied. Which could explain this?\n(Select ALL that apply.)",
+  "opts": [
+   "Encoding failure: it was never properly encoded in the first place",
+   "Retrieval cues in the exam don't match those present when she learned it",
+   "Interference from similar material she learned later",
+   "Sensory adaptation to the exam paper"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct: encoding specificity.",
+   "Correct: retroactive interference.",
+   "Wrong: adaptation is about receptors, not memory retrieval."
+  ],
+  "why": "Forgetting can happen at encoding, storage or retrieval.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-25",
+  "deck": "Learning 1",
+  "type": "theory",
+  "q": "According to Rescorla's cognitive perspective on classical conditioning, why does a neutral stimulus become a conditioned stimulus?",
+  "opts": [
+   "Because it reliably predicts the UCS, so the animal comes to expect it",
+   "Simply because the two occur close together, whether or not one predicts the other",
+   "Because the animal is reinforced after it responds",
+   "Because the UCS comes just before the neutral stimulus"
+  ],
+  "oexp": [
+   "Conditioning works because the CS gives information (an expectancy) that the UCS is coming.",
+   "Rescorla showed pairing alone isn't enough; prediction is what matters.",
+   "That describes operant conditioning.",
+   "Backward pairing makes conditioning weak or absent."
+  ],
+  "why": "The cognitive view: the CS is a signal the animal learns to expect the UCS from.",
+  "a": 0
+ },
+ {
+  "id": "xg-26",
+  "deck": "Learning 1",
+  "type": "twocase",
+  "q": "Rat A presses a lever to receive food. Rat B presses a lever to switch off a loud noise. Which pairing is correct?",
+  "opts": [
+   "A: positive reinforcement; B: negative reinforcement",
+   "A: positive reinforcement; B: negative punishment",
+   "A: negative reinforcement; B: positive punishment of pressing",
+   "Both are positive reinforcement of lever-pressing"
+  ],
+  "oexp": [
+   "Both increase lever-pressing: A by adding something pleasant, B by removing something unpleasant.",
+   "Punishment decreases behaviour, but B's pressing increases.",
+   "Food is added, so A is positive, and B's pressing increases.",
+   "B removes something, so it's negative."
+  ],
+  "why": "Reinforcement increases behaviour; positive adds, negative removes.",
+  "a": 0
+ },
+ {
+  "id": "xg-27",
+  "deck": "Learning 1",
+  "type": "manipulate",
+  "q": "After extinction, a dog no longer salivates to the bell. Two days later the bell rings and the dog salivates weakly. What does this show?",
+  "opts": [
+   "Spontaneous recovery: the learning was suppressed, not erased",
+   "Stimulus generalisation to a similar-sounding bell",
+   "Higher-order conditioning with a new stimulus",
+   "Extinction never really happened in the first place"
+  ],
+  "oexp": [
+   "It shows learning is a relatively permanent change.",
+   "It's the same bell, not a similar one.",
+   "No new stimulus was paired with the CS.",
+   "It did happen; the response returns after a rest."
+  ],
+  "why": "Spontaneous recovery is evidence that extinction doesn't delete the original learning.",
+  "a": 0
+ },
+ {
+  "id": "xg-28",
+  "deck": "Learning 1",
+  "type": "multi",
+  "q": "Which are examples of NEGATIVE reinforcement?\n(Select ALL that apply.)",
+  "opts": [
+   "Taking paracetamol makes a headache go away, so you take it again next time",
+   "Buckling your seat belt stops the car's beeping, so you buckle up sooner",
+   "Losing phone time after shouting at your sister",
+   "Getting a fine for speeding"
+  ],
+  "oexp": [
+   "Correct: removing pain increases the behaviour.",
+   "Correct: removing the noise increases the behaviour.",
+   "Wrong: that's negative punishment (removal decreases the behaviour).",
+   "Wrong: that's positive punishment."
+  ],
+  "why": "Negative reinforcement removes something unpleasant, and the behaviour INCREASES.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-29",
+  "deck": "Learning 1",
+  "type": "multi",
+  "q": "Which schedules of reinforcement produce steady responding with no pause after each reinforcement?\n(Select ALL that apply.)",
+  "opts": [
+   "Variable ratio",
+   "Variable interval",
+   "Fixed interval",
+   "Fixed ratio"
+  ],
+  "oexp": [
+   "Correct: unpredictable number of responses, so no pause.",
+   "Correct: unpredictable timing, so steady responding.",
+   "Wrong: it gives a scalloped pattern with a pause after reinforcement.",
+   "Wrong: it gives a stair-step pattern with a short pause after each reward."
+  ],
+  "why": "Variable schedules = no pause; fixed schedules = pause after reinforcement.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-30",
+  "deck": "Learning 2",
+  "type": "twocase",
+  "q": "In Tolman's maze study, Group 1 was rewarded every day; Group 2 only from Day 11. After Day 11, Group 2's errors dropped almost at once to Group 1's level. What explains this?",
+  "opts": [
+   "Group 2 had learned the maze unrewarded; reward made them show it",
+   "Group 2 learned the maze in one day because their reward was larger",
+   "Group 2 gained insight on Day 11 without any earlier learning",
+   "Group 2 was shaped through successive approximations"
+  ],
+  "oexp": [
+   "Latent learning: hidden until there was a reason to use it.",
+   "One day isn't enough to learn the whole maze from scratch.",
+   "Their earlier exploration is what made the quick drop possible.",
+   "No step-by-step reinforcement was used."
+  ],
+  "why": "Latent learning separates learning from performance.",
+  "a": 0
+ },
+ {
+  "id": "xg-31",
+  "deck": "Learning 2",
+  "type": "multi",
+  "q": "Which findings came from Bandura's Bobo doll studies?\n(Select ALL that apply.)",
+  "opts": [
+   "Children copied aggressive acts they had only watched",
+   "Children who saw the model punished imitated less at first",
+   "Offered a reward later, children who saw the model punished could still imitate",
+   "Children imitated only when they themselves had been rewarded for it"
+  ],
+  "oexp": [
+   "Correct: observational learning.",
+   "Correct.",
+   "Correct: the learning/performance distinction.",
+   "Wrong: they imitated without being rewarded themselves."
+  ],
+  "why": "Watching is enough to learn; consequences to the model affect performance.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-32",
+  "deck": "Learning 2",
+  "type": "twocase",
+  "q": "A cat in a puzzle box escapes a little faster on each trial. A chimpanzee sits for a while, then suddenly stacks boxes to reach a banana. Which pairing is correct?",
+  "opts": [
+   "Cat: trial and error (law of effect); chimp: insight",
+   "Cat: insight; chimp: trial and error (law of effect)",
+   "Both are insight learning, shown at different speeds",
+   "Both are latent learning, shown once it was useful"
+  ],
+  "oexp": [
+   "Gradual improvement vs a sudden 'aha'.",
+   "Swapped.",
+   "The cat's gradual improvement isn't sudden.",
+   "Neither learning was hidden and then shown."
+  ],
+  "why": "Gradual = trial and error (Thorndike); sudden = insight (Köhler).",
+  "a": 0
+ },
+ {
+  "id": "xg-33",
+  "deck": "Learning 2",
+  "type": "manipulate",
+  "q": "Dogs that first had shocks they couldn't escape are later put in a box where jumping a low barrier ends the shock. What is predicted?",
+  "opts": [
+   "They don't try, having learned their actions don't matter",
+   "They escape faster than dogs with no earlier shocks",
+   "They escape normally, because the new box is different",
+   "They escape only after being shaped step by step"
+  ],
+  "oexp": [
+   "Learned helplessness: an expectation of no control.",
+   "Earlier inescapable shock makes escaping less likely.",
+   "The learned expectation carries over.",
+   "Seligman's dogs simply stopped trying."
+  ],
+  "why": "Learned helplessness is a learned expectation, not a lack of ability.",
+  "a": 0
+ },
+ {
+  "id": "xg-34",
+  "deck": "Learning 2",
+  "type": "multi",
+  "q": "According to Bandura, which are needed for observational learning to show in behaviour?\n(Select ALL that apply.)",
+  "opts": [
+   "Attention to the model",
+   "Memory (retention) of what the model did",
+   "Being able to imitate (reproduce) the behaviour",
+   "Being directly reinforced each time you try it"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct.",
+   "Correct.",
+   "Wrong: motivation matters, but direct reinforcement of each attempt isn't required."
+  ],
+  "why": "Attention, memory, imitation and motivation are Bandura's four elements.",
+  "ans": [
+   0,
+   1,
+   2
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-35",
+  "deck": "Language & Thought",
+  "type": "groups",
+  "q": "Group 1 looks at real objects; Group 2 imagines the same objects with eyes closed. What will brain imaging show?",
+  "opts": [
+   "Both use the visual cortex: Group 1 stronger and bottom-up, Group 2 weaker and top-down",
+   "Only Group 1 activates the visual cortex; imagery uses only the frontal lobes",
+   "Group 2 shows stronger visual cortex activity, because imagining takes more effort",
+   "Both show identical visual cortex activity and the same direction of processing"
+  ],
+  "oexp": [
+   "Perception and imagery share areas, but perception is stronger and bottom-up.",
+   "Imagery also activates the visual cortex.",
+   "Perception gives the stronger visual cortex activity.",
+   "Imagery is top-down; perception is bottom-up."
+  ],
+  "why": "Imagery borrows the perceptual system but runs it top-down and more weakly.",
+  "a": 0
+ },
+ {
+  "id": "xg-36",
+  "deck": "Language & Thought",
+  "type": "multi",
+  "q": "Which are examples of the availability heuristic?\n(Select ALL that apply.)",
+  "opts": [
+   "Thinking plane crashes are common after a week of crash news",
+   "Believing shark attacks are frequent after watching a shark film",
+   "Assuming a man in a lab coat must be a doctor",
+   "Using the quadratic formula to solve an equation"
+  ],
+  "oexp": [
+   "Correct: easy-to-recall examples feel more likely.",
+   "Correct.",
+   "Wrong: that's the representativeness heuristic.",
+   "Wrong: that's an algorithm."
+  ],
+  "why": "Availability = how easily examples come to mind; representativeness = how well something fits a category.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
+ },
+ {
+  "id": "xg-37",
+  "deck": "Language & Thought",
+  "type": "twocase",
+  "q": "Student A keeps using a method that worked last time, even though this problem needs a different one. Student B can't think of using a coin to turn a screw. Which pairing is correct?",
+  "opts": [
+   "A: mental set; B: functional fixedness",
+   "A: functional fixedness; B: mental set",
+   "A: confirmation bias; B: mental set",
+   "Both are confirmation bias"
+  ],
+  "oexp": [
+   "A sticks to an old strategy; B sees the coin only as money.",
+   "Swapped.",
+   "A isn't seeking evidence for a belief.",
+   "Neither student is filtering evidence to fit a belief."
+  ],
+  "why": "Mental set = old strategies; functional fixedness = typical uses of objects.",
+  "a": 0
+ },
+ {
+  "id": "xg-38",
+  "deck": "Language & Thought",
+  "type": "theory",
+  "q": "Dani speakers, who have only two colour words, still perceive and remember colours like English speakers. Which view does this support?",
+  "opts": [
+   "Cognitive universalism: concepts are shared across languages",
+   "Linguistic relativity: language controls thought",
+   "Vygotsky's view that language comes first, then the concepts",
+   "Language and thought are exactly the same thing"
+  ],
+  "oexp": [
+   "Language didn't limit their colour concepts.",
+   "The finding goes against the strong Sapir-Whorf claim.",
+   "The Dani had the concepts without the words.",
+   "The finding shows thought can go beyond vocabulary."
+  ],
+  "why": "The Dani and the Inuit 'snow' myth both count against strong linguistic relativity.",
+  "a": 0
+ },
+ {
+  "id": "xg-39",
+  "deck": "Language & Thought",
+  "type": "multi",
+  "q": "Which describe telegraphic speech?\n(Select ALL that apply.)",
+  "opts": [
+   "Short sentences with only the essential words, e.g. 'Mummy go'",
+   "Appears at around one and a half years",
+   "Uses full grammar, including small words like 'the' and 'is'",
+   "Uses only single words such as 'Milk!'"
+  ],
+  "oexp": [
+   "Correct.",
+   "Correct.",
+   "Wrong: those are left out.",
+   "Wrong: that's the earlier one-word (holophrase) stage."
+  ],
+  "why": "Telegraphic speech sits between one-word speech and whole sentences.",
+  "ans": [
+   0,
+   1
+  ],
+  "a": 0
  }
 ]
