@@ -1185,11 +1185,22 @@ let token=store.get("pr-token",null), acctEmail="", authMode="in";
 function queueSync(){if(!user)return;clearTimeout(syncTimer);syncTimer=setTimeout(syncNow,1500)}
 async function syncNow(){
   if(!user||!sb)return;clearTimeout(syncTimer);
-  const {error}=await sb.rpc("recall_save_state_v5",{p_token:token,p_done:[...done],p_drafts:drafts,p_cards:customCards?C:null,p_status:status,p_attempts:attempts,p_exams:xExams,p_essays:esState,p_mistakes:mistakes});
+  // the server MERGES mistakes, essays and exams with what's already saved (newest change wins per item),
+  // so a device that was out of date can't wipe things added on another device; it returns the merged lists
+  const {data:merged,error}=await sb.rpc("recall_save_state_v6",{p_token:token,p_done:[...done],p_drafts:drafts,p_cards:customCards?C:null,p_status:status,p_attempts:attempts,p_exams:xExams,p_essays:esState,p_mistakes:mistakes});
   if(error&&/not_signed_in/.test(error.message)){signedOut("Your session ended. Sign in again to keep saving.");return}
+  if(!error&&merged)applyMerged(merged);
   setStatus(error?"Couldn't save to your account. Your work is still on this device.":"Saved to your account");
 }
-async function loadAccount(){
+function applyMerged(d){let ch=false;
+  const sm=d.mistakes||{};Object.keys(sm).forEach(k=>{const a=mistakes[k],b=sm[k];if(!a||(b.at||"")>(a.at||"")){mistakes[k]=b;ch=true}});
+  if(ch){store.set("pr-mistakes",mistakes);mbTab();if(!$("#view-mistakes").hidden&&!document.activeElement?.matches("textarea,input"))renderMistakes()}
+  const se=d.essays||{};Object.keys(se).forEach(k=>{const a=esState[k],b=se[k];if(!a||(b.at||"")>(a.at||"")){esState[k]={...b,best:Math.max((a&&a.best)||0,b.best||0)}}});store.set("pr-essays",esState);
+  const seen=new Set(xExams.map(x=>x.at));(d.exams||[]).forEach(x=>{if(!seen.has(x.at))xExams.push(x)});xExams.sort((a,b)=>a.at<b.at?1:-1);xExams=xExams.slice(0,30);store.set("pr-xexams",xExams)}
+// coming back to a tab that was left open (e.g. on the iPad): pull the latest before doing anything else
+let lastPull=0;function pullIfStale(){if(!user||!sb||document.hidden||X)return;if(Date.now()-lastPull<20000)return;lastPull=Date.now();loadAccount()}
+document.addEventListener("visibilitychange",pullIfStale);addEventListener("focus",pullIfStale);
+async function loadAccount(){lastPull=Date.now();
   const {data,error}=await sb.rpc("recall_get_state_v3",{p_token:token});
   if(error){if(/not_signed_in/.test(error.message)){signedOut("");}else{setStatus("Couldn't load your saved progress. Try refreshing.")}return false}
   user={email:data.email,hasRecovery:data.has_recovery!==false};
