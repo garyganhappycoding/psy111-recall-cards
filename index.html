@@ -492,7 +492,9 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-essays" hidden>
-    <p class="note">Essay questions for the final exam (Modules 2 &amp; 3). To see the other chapters too, choose "All chapters" in Exam mode. Each one is a scenario worth 20 marks: write your answer, then reveal the model answer and tick the checklist to mark yourself.</p>
+    <p class="note">Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.</p>
+    <div class="field"><span class="label">Chapters</span><div class="seg" role="group" aria-label="Essay chapters" id="es-scope"><button data-s="final">Final exam: Modules 2 &amp; 3</button><button data-s="all">All chapters</button></div></div>
+    <div class="toolbar" id="es-deck"></div>
     <div class="toolbar" id="es-filter"></div>
     <div class="artgrid" id="es-grid"></div>
   </section>
@@ -1761,11 +1763,16 @@ function renderEssayInto(box,es,ans,opt){
 
 /* essay practice page */
 let esType="all";
+let esDeck="all";
 function renderEssayList(){
+  segSet("#es-scope","s",xScope,v=>{xScope=v;store.set("pr-xscope",v);esDeck="all";renderEssayList()});
+  const inS=ESSAYS.filter(e=>e.decks.every(inScope));const dks=[...new Set(inS.flatMap(e=>e.decks))];const order=xScope==="all"?decks():FINAL_DECKS;dks.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+  if(esDeck!=="all"&&!dks.includes(esDeck))esDeck="all";
+  const fd=$("#es-deck");fd.innerHTML="";[["all",`All chapters (${inS.length})`],...dks.map(d=>[d,`${d} (${inS.filter(e=>e.decks.includes(d)).length})`])].forEach(([k,t])=>{const b=document.createElement("button");b.className="chip";b.textContent=t;b.setAttribute("aria-pressed",esDeck===k);b.onclick=()=>{esDeck=k;renderEssayList()};fd.appendChild(b)});
   const f=$("#es-filter");f.innerHTML="";
   [["all","All types"],...Object.entries(ETYPE).map(([k,v])=>[k,`${k} · ${v}`])].forEach(([k,t])=>{const b=document.createElement("button");b.className="chip";b.textContent=t;b.setAttribute("aria-pressed",esType===k);b.onclick=()=>{esType=k;renderEssayList()};f.appendChild(b)});
   const g=$("#es-grid");g.innerHTML="";
-  ESSAYS.filter(e=>(esType==="all"||e.type===esType)&&e.decks.every(inScope)).forEach(e=>{const b=document.createElement("button");b.className="artcard";b.style.setProperty("--lv",{A:"var(--accent)",B:"var(--warn)",C:"var(--ok)",D:"var(--bad)"}[e.type]||"var(--accent)");
+  inS.filter(e=>(esType==="all"||e.type===esType)&&(esDeck==="all"||e.decks.includes(esDeck))).forEach(e=>{const b=document.createElement("button");b.className="artcard";b.style.setProperty("--lv",{A:"var(--accent)",B:"var(--warn)",C:"var(--ok)",D:"var(--bad)"}[e.type]||"var(--accent)");
     const st=esState[e.id];b.innerHTML='<span class="lvl"></span><h4></h4><span class="meta"></span><span class="best"></span>';
     b.querySelector(".lvl").textContent=`Type ${e.type} · ${ETYPE[e.type]||""}`;b.querySelector("h4").textContent=e.title;b.querySelector(".meta").textContent=e.decks.join(" · ");
     b.querySelector(".best").textContent=st&&st.best!=null?`Best: ${st.best}/${e.total}`:(st&&st.ans&&Object.values(st.ans).some(t=>t&&t.trim())?"Draft saved":"Not tried yet");
