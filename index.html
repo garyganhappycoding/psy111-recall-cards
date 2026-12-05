@@ -151,6 +151,7 @@ td.concept select{margin-top:8px;font-size:12px;padding:5px 8px}
 .src-imgs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .src-imgs img{display:block;width:100%;height:auto}
 .src-msg{font-size:13px;color:var(--muted);padding:10px}
+.mbslide{display:flex;flex-direction:column;gap:8px;margin:8px 0}.mbslide .src{display:flex;flex-direction:column;gap:8px}.mbslide .src-imgs img{max-height:70vh;object-fit:contain}
 .src-small{display:block;margin-top:6px;font-family:var(--mono);font-size:10px;letter-spacing:.04em;color:var(--muted)}
 #lbox{z-index:30;cursor:zoom-out}
 #lbox img{max-width:min(1400px,100%);max-height:100%;border-radius:8px;background:#fff;box-shadow:var(--shadow)}
@@ -500,7 +501,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-mistakes" hidden>
-    <div class="mbhead"><p class="note" style="margin:0">MCQs you saved from Exam mode, plus mistakes you add yourself (from tutorials, past papers or class quizzes). Write your own notes on why the answer is right, then practise them until you can mark them as mastered.</p><button class="btn primary" id="mb-addbtn">＋ Add my own mistake</button></div>
+    <div class="mbhead"><p class="note" style="margin:0">MCQs you saved from Exam mode, plus mistakes you add yourself (from tutorials, past papers or class quizzes). Write your own notes on why the answer is right and check the lecture slide it comes from. <b>Mastered</b> questions stay in your exam review list; <b>Remove</b> deletes the ones you don't need for the exam.</p><button class="btn primary" id="mb-addbtn">＋ Add my own mistake</button></div>
     <form class="mbform" id="mb-form" hidden novalidate>
       <h3 id="mbf-title">Add a mistake</h3>
       <div class="field"><label class="label" for="mbf-deck">Chapter</label><select id="mbf-deck"></select></div>
@@ -1694,11 +1695,31 @@ $("#mb-form").addEventListener("submit",e=>{e.preventDefault();const err=t=>{con
   else{const id="u-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);mistakes[id]={custom:c,added:now,at:now,pick,note:"",wrong:1,right:0,mastered:false}}
   mbSave();mbfClose();mbState="learning";renderMistakes()});
 
+/* which lecture slide a mistake-book question comes from: best-matching card in the same chapter */
+const MB_STOP=new Set("a an the of to in on and or is are was were be been being it its this that these those as at by for from with which what who whom how why when where not no does do did can could would should will may might has have had than then so such into about their they them he she his her you your we our i my me also only more most less very e g eg ie one two".split(" "));
+function mbToks(s){return String(s||"").toLowerCase().replace(/[^a-z0-9\s-]/g," ").split(/[\s-]+/).filter(w=>w.length>2&&!MB_STOP.has(w)).map(w=>w.replace(/(ies)$/,"y").replace(/([^s])s$/,"$1"))}
+const mbSrcCache=new Map();
+function mbSrc(m){
+  if(!m)return null;if(m.src)return m.src;
+  const key=m.deck+"|"+m.q;if(mbSrcCache.has(key))return mbSrcCache.get(key);
+  const cards=defaults.filter(c=>c.deck===m.deck&&c.src&&c.src.p&&c.src.p.length);
+  let best=null;
+  if(cards.length){
+    const docs=cards.map(c=>{const name=mbToks(c.name);return {c,name:new Set(name),all:new Set([...name,...mbToks(c.q),...mbToks(c.ans),...mbToks((c.clues||[]).join(" "))])}});
+    const df={};docs.forEach(d=>d.all.forEach(w=>{df[w]=(df[w]||0)+1}));
+    const idf=w=>Math.log((cards.length+1)/((df[w]||0)+.5));
+    const right=(m.opts||[]).filter(o=>rightSet(m).includes(o)).join(" ");
+    const qw=new Set([...mbToks(m.q),...mbToks(right),...mbToks(m.answer),...mbToks(m.why)]);
+    let bs=0;docs.forEach(d=>{let s=0;qw.forEach(w=>{if(d.all.has(w))s+=idf(w)*(d.name.has(w)?2:1)});if(s>bs){bs=s;best=d.c}});
+    if(bs<2)best=null;
+  }
+  const r=best?{f:best.src.f,p:best.src.p,via:best.name}:null;mbSrcCache.set(key,r);return r;
+}
 function mbItems(){return Object.entries(mistakes).filter(([id,v])=>!v.removed&&XM(id)).map(([id,v])=>({id,v,m:XM(id)})).sort((a,b)=>(a.v.added<b.v.added?1:-1))}
 function renderMistakes(){
   const all=mbItems(),learning=all.filter(x=>!x.v.mastered),mastered=all.filter(x=>x.v.mastered);
   const st=$("#mb-state");st.innerHTML="";
-  [["learning","Still learning",learning.length],["mastered","Mastered",mastered.length],["all","All",all.length]].forEach(([k,t,n])=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<span></span><span class="n">${n}</span>`;b.firstChild.textContent=t;b.setAttribute("aria-pressed",mbState===k);b.onclick=()=>{mbState=k;store.set("pr-mbstate",k);renderMistakes()};st.appendChild(b)});
+  [["learning","Still learning",learning.length],["mastered","Mastered",mastered.length],["all","Exam review (all kept)",all.length]].forEach(([k,t,n])=>{const b=document.createElement("button");b.className="chip";b.innerHTML=`<span></span><span class="n">${n}</span>`;b.firstChild.textContent=t;b.setAttribute("aria-pressed",mbState===k);b.onclick=()=>{mbState=k;store.set("pr-mbstate",k);renderMistakes()};st.appendChild(b)});
   const pool=mbState==="all"?all:mbState==="mastered"?mastered:learning;
   const decksIn=[...new Set(pool.map(x=>x.m.deck))];if(mbDeck!=="all"&&!decksIn.includes(mbDeck))mbDeck="all";
   const dk=$("#mb-decks");dk.innerHTML="";dk.hidden=decksIn.length<2;
@@ -1735,10 +1756,15 @@ function renderMistakes(){
     acts.appendChild(show);
     if(m.opts.length>=2)mk("Retry this one",()=>startRedo([id]));
     if(m.custom)mk("Edit",()=>mbfOpen(id));
-    mk(v.mastered?"Move back to still learning":"✓ I've mastered this",()=>{mistakes[id]={...mistakes[id],mastered:!v.mastered,at:new Date().toISOString()};mbSave();renderMistakes()},v.mastered?"":"primary");
-    const rm=mk("Remove",()=>{if(rm.dataset.arm){mbRemove(id);mbSave();renderMistakes()}else{rm.dataset.arm=1;rm.textContent="Tap again to remove";setTimeout(()=>{rm.textContent="Remove";delete rm.dataset.arm},3000)}});
+    mk(v.mastered?"Move back to still learning":"✓ Mastered (keep for exam review)",()=>{mistakes[id]={...mistakes[id],mastered:!v.mastered,at:new Date().toISOString()};mbSave();renderMistakes()},v.mastered?"":"primary");
+    const rm=mk("Remove (not needed for exam)",()=>{if(rm.dataset.arm){mbRemove(id);mbSave();renderMistakes()}else{rm.dataset.arm=1;rm.textContent="Tap again: delete it for good";setTimeout(()=>{rm.textContent="Remove (not needed for exam)";delete rm.dataset.arm},3000)}});
     acts.appendChild(saved);
-    c.append(top,q,ol,ans,nl,ta,acts);L.appendChild(c)});
+    const ms=mbSrc(m),sl=document.createElement("div");sl.className="mbslide";
+    if(ms){const sb2=document.createElement("button");sb2.className="btn";sb2.textContent=`📑 Show the slide (${DECKNAME[ms.f]||ms.f}, slide${ms.p.length>1?"s":""} ${ms.p.join(", ")})`;
+      const box=document.createElement("div");box.className="src";box.hidden=true;
+      sb2.onclick=()=>{if(box.hidden){renderSrc(box,{src:ms});const n=document.createElement("div");n.className="src-msg";n.textContent=`Matched to the concept card "${ms.via}".`;box.appendChild(n);sb2.textContent="Hide the slide"}else{box.hidden=true;box.innerHTML="";sb2.textContent=`📑 Show the slide (${DECKNAME[ms.f]||ms.f}, slide${ms.p.length>1?"s":""} ${ms.p.join(", ")})`}};
+      sl.append(sb2,box)}
+    c.append(top,q,ol,ans,sl,nl,ta,acts);L.appendChild(c)});
 }
 
 /* shared essay renderer: write mode, or mark mode (model answer + checklist) */
