@@ -432,6 +432,14 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .es-check .m{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
 .es-tot{font-weight:600}
 .es-mist{font-size:14px;color:var(--muted)}.es-mist b{color:var(--ink)}
+.rv-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.6;white-space:pre-line}
+.rv-box .lab{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;white-space:normal;display:flex;gap:8px;align-items:center}
+.rv-box.prev{border-left:4px solid var(--warn)}.rv-box.model{border-left:4px solid var(--ok)}
+.rv-box ul{margin:6px 0 0;padding-left:20px;white-space:normal}
+.rv-row{display:flex;flex-wrap:wrap;gap:8px}
+.es-part textarea.rv-mn{min-height:70px;background:#fffbea;border-color:#e8d48a}
+.rv-saved{font-size:12px;color:var(--muted)}
+.es-part label.nl{font-size:14px;font-weight:600;margin-top:4px}
 @media (max-width:820px){.es-mark{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:699px){
   .xsheet>.sheet-in{padding:12px 14px calc(10px + env(safe-area-inset-bottom));gap:8px}
@@ -493,7 +501,8 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-essays" hidden>
-    <p class="note">Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.</p>
+    <div class="field"><span class="label">Mode</span><div class="seg" role="group" aria-label="Essay mode" id="es-mode"><button data-m="practise">Practise (write &amp; mark)</button><button data-m="revise">Revise (my answers, retype, memory tricks)</button></div></div>
+    <p class="note" id="es-note">Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.</p>
     <div class="field"><span class="label">Chapters</span><div class="seg" role="group" aria-label="Essay chapters" id="es-scope"><button data-s="final">Final exam: Modules 2 &amp; 3</button><button data-s="all">All chapters</button></div></div>
     <div class="toolbar" id="es-deck"></div>
     <div class="toolbar" id="es-filter"></div>
@@ -1801,7 +1810,10 @@ function renderEssayInto(box,es,ans,opt){
 /* essay practice page */
 let esType="all";
 let esDeck="all";
+let esMode=store.get("pr-esmode","practise");
 function renderEssayList(){
+  segSet("#es-mode","m",esMode,v=>{esMode=v;store.set("pr-esmode",v);renderEssayList()});
+  $("#es-note").textContent=esMode==="revise"?"Revision. Open any essay to see your previous answer next to the model answer, retype each part from memory, and write your own memory tricks (mnemonics) for it. Everything saves to your account.":"Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.";
   segSet("#es-scope","s",xScope,v=>{xScope=v;store.set("pr-xscope",v);esDeck="all";renderEssayList()});
   const inS=ESSAYS.filter(e=>e.decks.every(inScope));const dks=[...new Set(inS.flatMap(e=>e.decks))];const order=xScope==="all"?decks():FINAL_DECKS;dks.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
   if(esDeck!=="all"&&!dks.includes(esDeck))esDeck="all";
@@ -1812,8 +1824,55 @@ function renderEssayList(){
   inS.filter(e=>(esType==="all"||e.type===esType)&&(esDeck==="all"||e.decks.includes(esDeck))).forEach(e=>{const b=document.createElement("button");b.className="artcard";b.style.setProperty("--lv",{A:"var(--accent)",B:"var(--warn)",C:"var(--ok)",D:"var(--bad)"}[e.type]||"var(--accent)");
     const st=esState[e.id];b.innerHTML='<span class="lvl"></span><h4></h4><span class="meta"></span><span class="best"></span>';
     b.querySelector(".lvl").textContent=`Type ${e.type} · ${ETYPE[e.type]||""}`;b.querySelector("h4").textContent=e.title;b.querySelector(".meta").textContent=e.decks.join(" · ");
-    b.querySelector(".best").textContent=st&&st.best!=null?`Best: ${st.best}/${e.total}`:(st&&st.ans&&Object.values(st.ans).some(t=>t&&t.trim())?"Draft saved":"Not tried yet");
-    b.onclick=()=>openEssay(e.id);g.appendChild(b)});
+    const hasAns=st&&st.ans&&Object.values(st.ans).some(t=>t&&t.trim()),rv=st&&st.rev||{},nMn=Object.values(rv).filter(r=>r&&r.mn&&r.mn.trim()).length,nRt=Object.values(rv).filter(r=>r&&r.text&&r.text.trim()).length;
+    b.querySelector(".best").textContent=esMode==="revise"?[hasAns?"✓ My answer saved":"No answer yet",nRt?`${nRt} part${nRt>1?"s":""} retyped`:"",nMn?`${nMn} memory trick${nMn>1?"s":""}`:""].filter(Boolean).join(" · "):st&&st.best!=null?`Best: ${st.best}/${e.total}`:(hasAns?"Draft saved":"Not tried yet");
+    b.onclick=()=>esMode==="revise"?openRevise(e.id):openEssay(e.id);g.appendChild(b)});
+}
+/* essay revision: previous answer + model answer + retype + memory tricks, per part. Saved in esState[id].rev = {partIndex:{text,mn}} */
+let RV=null;
+function revList(){const inS=ESSAYS.filter(e=>e.decks.every(inScope));return inS.filter(e=>(esType==="all"||e.type===esType)&&(esDeck==="all"||e.decks.includes(esDeck))).map(e=>e.id)}
+function openRevise(id){const es=XE(id);if(!es)return;RV={es,list:revList(),shown:{}};X=null;EP=null;$("#xscrim").hidden=false;$("#x-timer").hidden=true;$("#x-nav").innerHTML="";renderRV();$("#xsheet").focus({preventScroll:true})}
+function saveRV(pi,field,val){const id=RV.es.id,prev=esState[id]||{},rev={...(prev.rev||{})};rev[pi]={...(rev[pi]||{}),[field]:val};esState[id]={...prev,rev,at:new Date().toISOString()};store.set("pr-essays",esState);queueSync()}
+function renderRV(){
+  const es=RV.es,st=esState[es.id]||{},ans=st.ans||{},rev=st.rev||{},ticks=st.ticks||{};
+  $("#x-tag").textContent="Essay revision";$("#x-title").textContent=es.title;
+  const i=RV.list.indexOf(es.id);$("#x-prog").textContent=(i>=0?`${i+1} of ${RV.list.length}`:"")+(st.best!=null?` · best ${st.best}/${es.total}`:"");
+  const body=$("#x-body");body.innerHTML="";const foot=$("#x-foot");foot.innerHTML="";
+  const h=document.createElement("div");h.className="lvl";h.style.setProperty("--lv","var(--accent)");h.textContent=`Type ${es.type} · ${ETYPE[es.type]||""} · ${es.decks.join(", ")}`;body.appendChild(h);
+  const sc=document.createElement("div");sc.className="es-scn";sc.textContent=es.scenario;body.appendChild(sc);
+  es.parts.forEach((p,pi)=>{
+    const d=document.createElement("div");d.className="es-part";
+    const q=document.createElement("div");q.className="pq";q.textContent=`${p.label} ${p.q}`;const mkk=document.createElement("small");mkk.textContent=`[${p.marks} marks]`;q.appendChild(mkk);d.appendChild(q);
+    const box=(cls,lab,txt)=>{const b=document.createElement("div");b.className="rv-box "+cls;const l=document.createElement("div");l.className="lab";l.textContent=lab;b.append(l);if(txt!=null)b.append(txt);return b};
+    // previous answer
+    const mine=(ans[pi]||"").trim(),tk=ticks[pi]||[],got=p.points.reduce((s,x,j)=>s+(tk.includes(j)?x.m:0),0);
+    d.appendChild(box("prev",`My previous answer${st.ticks&&mine?` · I ticked ${got}/${p.marks}`:""}`,mine||"(You haven't written this part yet. Write it in Practise mode or Exam mode, or retype it below.)"));
+    // retype
+    const l1=document.createElement("label");l1.className="nl";l1.textContent="Retype it from memory (cover the answers first)";const ta=document.createElement("textarea");ta.placeholder="Write the full answer again without looking: concept → explanation → link to the scenario.";ta.value=(rev[pi]&&rev[pi].text)||"";
+    const w=document.createElement("span");w.className="es-wc";w.textContent=`${wc(ta.value)} words`;let t1=null;ta.oninput=()=>{w.textContent=`${wc(ta.value)} words`;clearTimeout(t1);t1=setTimeout(()=>saveRV(pi,"text",ta.value),600)};
+    d.append(l1,ta,w);
+    // model answer (hidden until asked)
+    const row=document.createElement("div");row.className="rv-row";
+    const sb2=document.createElement("button");sb2.className="btn";const model=box("model","Model answer",p.model);
+    const ul=document.createElement("ul");p.points.forEach((pt,k)=>{const li=document.createElement("li");li.textContent=`${pt.t} (+${pt.m})`+(tk.includes(k)?" ✓ I had this":"");ul.appendChild(li)});
+    const ml=document.createElement("div");ml.className="lab";ml.style.marginTop="10px";ml.textContent="Marking points";model.append(ml,ul);
+    const paint=()=>{model.hidden=!RV.shown[pi];sb2.textContent=RV.shown[pi]?"Hide model answer":"Show model answer & marking points"};
+    sb2.onclick=()=>{RV.shown[pi]=!RV.shown[pi];paint()};paint();row.appendChild(sb2);d.append(row,model);
+    // memory trick
+    const l2=document.createElement("label");l2.className="nl";l2.textContent="💡 My memory trick / mnemonic for this part";const mn=document.createElement("textarea");mn.className="rv-mn";
+    mn.placeholder="e.g. an acronym of the key terms (S-P-A: sympathetic, parasympathetic, amygdala), a rhyme, or a picture from the scenario that reminds you of each concept";mn.value=(rev[pi]&&rev[pi].mn)||"";
+    const sv=document.createElement("span");sv.className="rv-saved";let t2=null;mn.oninput=()=>{sv.textContent="Saving…";clearTimeout(t2);t2=setTimeout(()=>{saveRV(pi,"mn",mn.value);sv.textContent=user?"Saved to your account":"Saved on this device"},600)};
+    d.append(l2,mn,sv);
+    body.appendChild(d);
+  });
+  if(es.mistakes&&es.mistakes.length){const m=document.createElement("div");m.className="es-mist";const b=document.createElement("b");b.textContent="Common mistakes: ";m.append(b,es.mistakes.join(" · "));body.appendChild(m)}
+  const mk=(tx,fn,cls)=>{const b=document.createElement("button");b.className="btn"+(cls?" "+cls:"");b.textContent=tx;b.onclick=fn;foot.appendChild(b);return b};
+  const go=d=>{const n=RV.list[i+d];if(n){RV.es=XE(n);RV.shown={};renderRV();body.scrollTop=0}};
+  if(i>0)mk("← Previous essay",()=>go(-1));
+  const allShown=es.parts.every((_,pi)=>RV.shown[pi]);mk(allShown?"Hide all answers":"Show all answers",()=>{es.parts.forEach((_,pi)=>RV.shown[pi]=!allShown);renderRV()});
+  const sp=document.createElement("span");sp.className="spacer";foot.appendChild(sp);
+  if(i>=0&&i<RV.list.length-1)mk("Next essay →",()=>go(1),"primary");
+  mk("Close",()=>{RV=null;$("#x-tag").textContent="PSY 111 exam";closeX()});
 }
 let EP=null;
 function openEssay(id){
