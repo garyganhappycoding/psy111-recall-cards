@@ -432,6 +432,17 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .es-check .m{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
 .es-tot{font-weight:600}
 .es-mist{font-size:14px;color:var(--muted)}.es-mist b{color:var(--ink)}
+.qb-bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:4px 0 12px}
+.qb-bar input[type=search]{flex:1;min-width:200px;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+.qb-ch{font-family:var(--display);font-weight:400;font-size:28px;margin:26px 0 4px}
+.qb-ty{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:18px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.qb-ty h3{margin:0;font-size:17px}.qb-ty .d{font-size:13px;color:var(--muted);flex:1;min-width:200px}
+.qb-q{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.qb-q .q{font-weight:600;white-space:pre-line}.qb-q .num{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.qb-q ol{margin:0;padding-left:24px;display:flex;flex-direction:column;gap:4px}
+.qb-q li.right{color:var(--ok);font-weight:600}.qb-q li .ow{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.qb-q .why{font-size:14px;color:var(--muted)}
+.qb-q .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .rv-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.6;white-space:pre-line}
 .rv-box .lab{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;white-space:normal;display:flex;gap:8px;align-items:center}
 .rv-box.prev{border-left:4px solid var(--warn)}.rv-box.model{border-left:4px solid var(--ok)}
@@ -467,6 +478,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
     <button role="tab" id="tab-table" aria-selected="false">Paraphrase table</button>
     <button role="tab" id="tab-spin" aria-selected="false">Spin wheel</button>
     <button role="tab" id="tab-xexam" aria-selected="false">Exam mode</button>
+    <button role="tab" id="tab-bank" aria-selected="false">Question bank</button>
     <button role="tab" id="tab-essays" aria-selected="false">Essay practice</button>
     <button role="tab" id="tab-mistakes" aria-selected="false">Mistake book</button>
   </div>
@@ -500,6 +512,14 @@ td.orig .btn{font-size:12px;padding:5px 10px}
     </div>
   </section>
 
+  <section id="view-bank" hidden>
+    <p class="note">Every exam question, arranged by chapter and then by question type. Try each one in your head, tap "Show answer" to check, and save any you got wrong to your mistake book.</p>
+    <div class="field"><span class="label">Chapters</span><div class="seg" role="group" aria-label="Bank chapters" id="qb-scope"><button data-s="final">Final exam: Modules 2 &amp; 3</button><button data-s="all">All chapters</button></div></div>
+    <div class="toolbar" id="qb-decks"></div>
+    <div class="toolbar" id="qb-types"></div>
+    <div class="qb-bar"><input type="search" id="qb-search" placeholder="Search questions, e.g. amygdala" aria-label="Search questions"><label class="mbhide"><input type="checkbox" id="qb-show"> Show all answers</label></div>
+    <div id="qb-list"></div>
+  </section>
   <section id="view-essays" hidden>
     <div class="field"><span class="label">Mode</span><div class="seg" role="group" aria-label="Essay mode" id="es-mode"><button data-m="practise">Practise (write &amp; mark)</button><button data-m="revise">Revise (my answers, retype, memory tricks)</button></div></div>
     <p class="note" id="es-note">Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.</p>
@@ -1384,8 +1404,8 @@ document.addEventListener("keydown",e=>{
   if((e.key==="c"||e.key==="C")&&!$("#s-cluebtn").hidden)$("#s-cluebtn").click();
   if(!$("#s-rate").hidden&&["1","2","3"].includes(e.key))document.querySelectorAll("#s-rate button")[+e.key-1].click()});
 
-function view(v){["cards","table","spin","xexam","essays","mistakes"].forEach(k=>{$("#view-"+k).hidden=k!==v;$("#tab-"+k).setAttribute("aria-selected",k===v)});$("#topics").hidden=v==="xexam"||v==="essays"||v==="mistakes";render();if(v==="xexam")renderXSetup();if(v==="essays")renderEssayList();if(v==="mistakes")renderMistakes()}
-$("#tab-cards").onclick=()=>view("cards");$("#tab-table").onclick=()=>view("table");$("#tab-spin").onclick=()=>view("spin");$("#tab-xexam").onclick=()=>view("xexam");$("#tab-essays").onclick=()=>view("essays");$("#tab-mistakes").onclick=()=>view("mistakes");
+function view(v){["cards","table","spin","xexam","bank","essays","mistakes"].forEach(k=>{$("#view-"+k).hidden=k!==v;$("#tab-"+k).setAttribute("aria-selected",k===v)});$("#topics").hidden=v==="xexam"||v==="bank"||v==="essays"||v==="mistakes";render();if(v==="xexam")renderXSetup();if(v==="bank")renderBank();if(v==="essays")renderEssayList();if(v==="mistakes")renderMistakes()}
+$("#tab-cards").onclick=()=>view("cards");$("#tab-table").onclick=()=>view("table");$("#tab-spin").onclick=()=>view("spin");$("#tab-xexam").onclick=()=>view("xexam");$("#tab-essays").onclick=()=>view("essays");$("#tab-bank").onclick=()=>view("bank");$("#tab-mistakes").onclick=()=>view("mistakes");
 
 /* spin wheel: lands on a concept from the current topic (respects section + status filters) */
 let wheelRot=0,spinning=false,spinPick=null,wheelKey="";
@@ -1669,7 +1689,7 @@ function renderXResults(){
   {const wr=X.mcq.filter(it=>!isRight(XM(it.id),it.pick));if(wr.length)mk(`Redo the ${wr.length} I got wrong`,()=>startRedo(wr.map(it=>it.id)),X.ess.length?"":"primary")}
   const sp=document.createElement("span");sp.className="spacer";foot.appendChild(sp);mk("Close",closeX);
 }
-function closeX(){clearInterval(xTick);$("#xscrim").hidden=true;X=null;if(!$("#view-xexam").hidden)renderXSetup();if(!$("#view-essays").hidden)renderEssayList();if(!$("#view-mistakes").hidden)renderMistakes()}
+function closeX(){clearInterval(xTick);$("#xscrim").hidden=true;X=null;if(!$("#view-xexam").hidden)renderXSetup();if(!$("#view-bank").hidden)renderBank();if(!$("#view-essays").hidden)renderEssayList();if(!$("#view-mistakes").hidden)renderMistakes()}
 
 /* ---------- Mistake book view ---------- */
 /* ---- add / edit your own mistake ---- */
@@ -1807,6 +1827,92 @@ function renderEssayInto(box,es,ans,opt){
   if(opt.mark&&es.mistakes&&es.mistakes.length){const m=document.createElement("div");m.className="es-mist";const b=document.createElement("b");b.textContent="Common mistakes: ";m.append(b,es.mistakes.join(" · "));box.appendChild(m)}
 }
 
+
+/* ---------- Question bank: every MCQ + essay, by chapter then question type ---------- */
+const QTYPE=[
+ ["scenario","Scenario","Apply a concept to a real-life situation."],
+ ["nearmiss","Near-miss scenario","Two concepts look alike; pick the one that fits exactly."],
+ ["twocase","Two cases compared","Two people, neurons or studies side by side."],
+ ["predict","Predict the outcome","What will happen, or what should the researcher do?"],
+ ["evidence","Evidence & studies","Which study or finding shows this?"],
+ ["data","Read the data","Interpret a recording, graph or result."],
+ ["groups","Study design","Choose the right method or group set-up."],
+ ["manipulate","What if… (change one thing)","A drug, toxin or change blocks one step."],
+ ["lesion","Brain damage","Which abilities are lost and which are kept?"],
+ ["brain","Brain & body mechanism","How the biology works."],
+ ["theory","Theory explanation","Why a theory says what it says."],
+ ["definition","Definition","Name the term or concept."],
+ ["match","Correct pairing","Match terms with descriptions."],
+ ["sequence","Put in order","The correct order of steps."],
+ ["analogy","Analogy","A is to B as C is to ___."],
+ ["false","Which is FALSE?","Spot the wrong statement."],
+ ["oddone","Odd one out","Three fit, one doesn't."],
+ ["multi","Select all that apply","More than one answer is correct."],
+ ["roman","Roman numerals (I, II, III)","Decide which statements are true."],
+ ["assertion","Statement & reason","Is each true, and does the reason explain it?"],
+ ["cross","Cross-chapter","Links two chapters together."],
+ ["essay","Essay (20 marks)","Scenario essays. Opens in essay revision."]];
+const QTN=Object.fromEntries(QTYPE.map(t=>[t[0],t]));
+let qbDeck=store.get("pr-qbdeck",""),qbType="all",qbQuery="",qbShowAll=false;
+function qbOrder(){const o=decks();return [...new Set([...XMCQ.map(m=>m.deck),...ESSAYS.flatMap(e=>e.decks)])].filter(inScope).sort((a,b)=>(o.indexOf(a)<0?99:o.indexOf(a))-(o.indexOf(b)<0?99:o.indexOf(b)))}
+function qbItems(){const out=[];XMCQ.forEach(m=>{if(inScope(m.deck))out.push({deck:m.deck,type:QTN[m.type]?m.type:"scenario",m})});
+  ESSAYS.forEach(e=>{if(e.decks.every(inScope))e.decks.forEach(d=>out.push({deck:d,type:"essay",e}))});return out}
+function renderBank(){
+  segSet("#qb-scope","s",xScope,v=>{xScope=v;store.set("pr-xscope",v);renderBank()});
+  const order=qbOrder();if(qbDeck!=="all"&&!order.includes(qbDeck))qbDeck=order[0]||"all";
+  const all=qbItems(),q=qbQuery.trim().toLowerCase();
+  const match=it=>!q||(it.m?[it.m.q,...it.m.opts,it.m.why||""].join(" "):[it.e.title,it.e.scenario,...it.e.parts.map(p=>p.q)].join(" ")).toLowerCase().includes(q);
+  const inDeck=all.filter(it=>(qbDeck==="all"||it.deck===qbDeck)&&match(it));
+  const dk=$("#qb-decks");dk.innerHTML="";[["all","All chapters",all.filter(match).length],...order.map(d=>[d,d,all.filter(it=>it.deck===d&&match(it)).length])].forEach(([k,t,n])=>{const b=document.createElement("button");b.className="chip";b.innerHTML='<span></span><span class="n"></span>';b.firstChild.textContent=t;b.lastChild.textContent=n;b.setAttribute("aria-pressed",qbDeck===k);b.onclick=()=>{qbDeck=k;store.set("pr-qbdeck",k);qbType="all";renderBank()};dk.appendChild(b)});
+  const tys=QTYPE.filter(t=>inDeck.some(it=>it.type===t[0]));if(qbType!=="all"&&!tys.some(t=>t[0]===qbType))qbType="all";
+  const tb=$("#qb-types");tb.innerHTML="";[["all","All types",inDeck.length],...tys.map(t=>[t[0],t[1],inDeck.filter(it=>it.type===t[0]).length])].forEach(([k,t,n])=>{const b=document.createElement("button");b.className="chip";b.innerHTML='<span></span><span class="n"></span>';b.firstChild.textContent=t;b.lastChild.textContent=n;b.setAttribute("aria-pressed",qbType===k);b.onclick=()=>{qbType=k;renderBank()};tb.appendChild(b)});
+  const sh=$("#qb-show");sh.checked=qbShowAll;sh.onchange=()=>{qbShowAll=sh.checked;renderBank()};
+  const se=$("#qb-search");if(se.value!==qbQuery)se.value=qbQuery;se.oninput=()=>{qbQuery=se.value;clearTimeout(se._t);se._t=setTimeout(()=>{renderBank();se.focus()},250)};
+  const L=$("#qb-list");L.innerHTML="";
+  const list=inDeck.filter(it=>qbType==="all"||it.type===qbType);
+  if(!list.length){const e=document.createElement("div");e.className="mbempty";e.textContent=q?"No questions match your search.":"No questions here yet.";L.appendChild(e);return}
+  (qbDeck==="all"?order:[qbDeck]).forEach(d=>{
+    const inD=list.filter(it=>it.deck===d);if(!inD.length)return;
+    if(qbDeck==="all"){const h=document.createElement("h2");h.className="qb-ch";h.textContent=d;L.appendChild(h)}
+    QTYPE.forEach(([tk,tn,td])=>{const g=inD.filter(it=>it.type===tk);if(!g.length)return;
+      const hd=document.createElement("div");hd.className="qb-ty";const h3=document.createElement("h3");h3.textContent=`${tn} (${g.length})`;const dd=document.createElement("span");dd.className="d";dd.textContent=td;hd.append(h3,dd);
+      if(tk!=="essay"){const pb=document.createElement("button");pb.className="btn";pb.textContent=`Practise these ${g.length} as a quiz`;pb.onclick=()=>startRedo(shuffleArr(g.map(it=>it.m.id)));hd.appendChild(pb)}
+      L.appendChild(hd);
+      g.forEach((it,n)=>L.appendChild(tk==="essay"?qbEssay(it.e,n+1):qbCard(it.m,n+1)));
+    });
+  });
+}
+function qbCard(m,n){
+  const c=document.createElement("article");c.className="qb-q";
+  const num=document.createElement("span");num.className="num";num.textContent=`Q${n}`+(isMulti(m)?" · select all that apply":"");
+  const q=document.createElement("div");q.className="q";q.textContent=m.q;
+  const ol=document.createElement("ol");ol.type="A";const rs=rightSet(m);
+  // fixed shuffle per question (the stored order often puts the answer first)
+  let h=2166136261;for(const ch of m.id+"qb")h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;const rnd=()=>{h=(h+0x6D2B79F5)>>>0;let t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296};
+  const ord=m.opts.slice();for(let i=ord.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[ord[i],ord[j]]=[ord[j],ord[i]]}
+  ord.forEach(o=>{const li=document.createElement("li");li.append(o);li._o=o;ol.appendChild(li)});
+  const why=document.createElement("div");why.className="why";
+  const acts=document.createElement("div");acts.className="acts";
+  const sb2=document.createElement("button");sb2.className="btn";let open=false;
+  const paint=()=>{sb2.textContent=open?"Hide answer":"Show answer";[...ol.children].forEach(li=>{li.className=open&&rs.includes(li._o)?"right":"";const old=li.querySelector(".ow");if(old)old.remove();const w=optWhy(m,li._o);if(open&&w){const s=document.createElement("span");s.className="ow";s.textContent=w;li.appendChild(s)}});why.hidden=!open||!m.why;why.textContent=m.why?`Why: ${m.why}`:""};
+  sb2.onclick=()=>{open=!open;paint()};open=qbShowAll;paint();
+  acts.append(sb2,mbBtn(m.id,null));
+  const ms=typeof mbSrc==="function"&&mbSrc(m),sl=document.createElement("div");sl.className="mbslide";
+  if(ms){const b=document.createElement("button");b.className="btn";const lab=`📑 Slide${ms.p.length>1?"s":""} ${ms.p.join(", ")}`;b.textContent=lab;const box=document.createElement("div");box.className="src";box.hidden=true;
+    b.onclick=()=>{if(box.hidden){renderSrc(box,{src:ms});b.textContent="Hide the slide"}else{box.hidden=true;box.innerHTML="";b.textContent=lab}};acts.appendChild(b);sl.appendChild(box)}
+  c.append(num,q,ol,why,acts,sl);return c;
+}
+function qbEssay(e,n){
+  const c=document.createElement("article");c.className="qb-q";
+  const num=document.createElement("span");num.className="num";num.textContent=`Essay ${n} · Type ${e.type} · ${ETYPE[e.type]||""} · ${e.decks.join(" + ")}`;
+  const q=document.createElement("div");q.className="q";q.textContent=e.title;
+  const sc=document.createElement("div");sc.className="why";sc.textContent=e.scenario.length>260?e.scenario.slice(0,260)+"…":e.scenario;
+  const ps=document.createElement("ol");ps.style.listStyle="none";ps.style.paddingLeft="0";e.parts.forEach(p=>{const li=document.createElement("li");li.textContent=`${p.label} ${p.q} [${p.marks}]`;ps.appendChild(li)});
+  const acts=document.createElement("div");acts.className="acts";
+  const r=document.createElement("button");r.className="btn primary";r.textContent="Revise it (my answer, model answer, memory tricks)";r.onclick=()=>{esType="all";esDeck="all";openRevise(e.id)};
+  const w=document.createElement("button");w.className="btn";w.textContent="Write it (practise & mark)";w.onclick=()=>openEssay(e.id);
+  acts.append(r,w);c.append(num,q,sc,ps,acts);return c;
+}
 /* essay practice page */
 let esType="all";
 let esDeck="all";
