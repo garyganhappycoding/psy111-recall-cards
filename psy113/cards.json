@@ -7944,5 +7944,984 @@
     16
    ]
   }
+ },
+ {
+  "id": "t14-1",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Research as a conversation",
+  "q": "What does it mean that research is a scientific conversation, and how do you add to it?",
+  "clues": [
+   "Think of a reply that builds on a claim",
+   "Where does the conversation happen?"
+  ],
+  "ans": "An exchange of thoughts, information and arguments in which each person adds something new AND relevant\nHappens when researchers publish work in scientific journals and others respond to it\nYou join by reading recent research, critiquing weak arguments or findings, and building on/extending findings",
+  "src": {
+   "lec": 1,
+   "p": [
+    18,
+    19
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-2",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Good vs irrelevant questions to a researcher",
+  "q": "When talking to a researcher about their findings, what kind of question adds to the conversation, and what is less relevant?",
+  "clues": [
+   "Builds on what she studies",
+   "Not personal or untestable"
+  ],
+  "ans": "Adds to it: questions that build on the claim, e.g. the mechanism behind a finding, the design or measures used, other variables or groups\nLess relevant: personal questions, moral judgements, untestable claims (e.g. asking about the secret organisations themselves) or topics far from her research focus\nE.g. a conspiracy-belief researcher would welcome questions about the cognitive biases behind such beliefs",
+  "src": {
+   "lec": 1,
+   "p": [
+    20,
+    21
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-3",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Academic vs non-academic writing",
+  "q": "How is scientific/academic writing different from other forms of writing?",
+  "clues": [
+   "Who writes it and for whom",
+   "Is it checked?"
+  ],
+  "ans": "Academic writing is critical, informed, intellectual and objective: the formal, logical expression of research\nIt relies on evidence and citations, is precise and succinct, and is usually peer-reviewed\nNot academic: blogs, newspaper/magazine articles, Wikipedia, social media, opinion pieces",
+  "src": {
+   "lec": 4,
+   "p": [
+    2,
+    4
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-4",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Causation vs correlation",
+  "q": "What is the difference between a causal relationship and a correlation (relationship)?",
+  "clues": [
+   "Which design allows each one?",
+   "Words to use"
+  ],
+  "ans": "Causal: a change in one variable causes the change in another; only experiments (manipulation + random assignment) can show this\nCorrelation/non-causal: the variables are related but one cannot be said to cause the other\nCorrelational language: 'related to', 'associated with', 'positive/negative relationship'",
+  "src": {
+   "lec": 1,
+   "p": [
+    22
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-5",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Research question vs hypothesis",
+  "q": "What is a research question, and how is a hypothesis different?",
+  "clues": [
+   "One is a question, one is a prediction",
+   "Both must be testable"
+  ],
+  "ans": "Research question: asks about a specific relationship between variables (e.g. Are right-handers more creative than left-handers?)\nHypothesis: a prediction about the expected relationship between the variables, based on logical and relevant evidence\nBoth must be testable (measurable)",
+  "src": {
+   "lec": 1,
+   "p": [
+    22,
+    24,
+    25
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-6",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Extracting the variables",
+  "q": "How do you identify the variables in a study?",
+  "clues": [
+   "Something that changes",
+   "Predictor vs outcome"
+  ],
+  "ans": "A variable is any measurable phenomenon that can change in degree, amount or intensity\nLook for what is manipulated or used to predict (IV/predictor) and what is measured as the result (DV/outcome)\nE.g. 'Plants in the office increased mood, productivity and engagement': plants = IV; mood, productivity, engagement = three outcome variables",
+  "src": {
+   "lec": 2,
+   "p": [
+    29
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-7",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "What makes a research question new",
+  "q": "What makes a research question new?",
+  "clues": [
+   "Fills a gap",
+   "Not just 'never done'"
+  ],
+  "ans": "It addresses a research gap: something not yet studied that SHOULD be studied\nE.g. a new population or context, new variables, or a new/better method or design\nIt should contribute meaningfully to knowledge, not just be unusual",
+  "src": {
+   "lec": 2,
+   "p": [
+    19,
+    23
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-8",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "The scientific method",
+  "q": "What is the scientific method, and what is the sequence of steps?",
+  "clues": [
+   "Starts with a question",
+   "Ends with conclusions"
+  ],
+  "ans": "A set of principles and procedures for observing, testing and falsifying claims\n1 Ask a question → 2 Do background research → 3 Construct hypotheses → 4 Test with an experiment/collect data → 5 Analyse data and draw conclusions → 6 Report/communicate results",
+  "src": {
+   "lec": 1,
+   "p": [
+    15,
+    17
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-9",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "1 · Research as a conversation (L1–2)",
+  "name": "Testable (measurable)",
+  "q": "Why must research questions and hypotheses be testable, and what is a non-scientific question?",
+  "clues": [
+   "Can data answer it?",
+   "Example of untestable"
+  ],
+  "ans": "Scientific questions can be answered by collecting data with the scientific method (e.g. Does sleep deprivation affect cognitive performance?)\nNon-scientific questions can't be tested: moral, philosophical or supernatural ones (e.g. What is the meaning of life? Is life a dream?)",
+  "src": {
+   "lec": 1,
+   "p": [
+    15,
+    16
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-10",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Types of journal articles",
+  "q": "What are the main types of journal articles?",
+  "clues": [
+   "Four types",
+   "One has two kinds of review"
+  ],
+  "ans": "Empirical: new (primary) data analysed to test hypotheses\nTheoretical/conceptual: a model or theory built from existing findings; no new data\nReview: summarises a field; a systematic review (systematic search, inclusion criteria) or a meta-analysis ('study of studies' that statistically combines effect sizes)\nConference proceedings: papers accepted at a conference (empirical, theoretical or review)",
+  "src": {
+   "lec": 2,
+   "p": [
+    8
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-11",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Systematic review vs meta-analysis",
+  "q": "How does a systematic review differ from a meta-analysis?",
+  "clues": [
+   "Both search systematically",
+   "Statistics"
+  ],
+  "ans": "Systematic review: systematic search with inclusion/exclusion criteria, findings summarised in words\nMeta-analysis: also systematic, but statistically combines results of many studies into an overall effect size (e.g. weighted r)\nKey word: 'study of studies' with pooled statistics = meta-analysis",
+  "src": {
+   "lec": 2,
+   "p": [
+    8
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-12",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Peer review",
+  "q": "What is peer review, and what are its stages?",
+  "clues": [
+   "Experts",
+   "Editor first"
+  ],
+  "ans": "Review of a manuscript by other experts in the field before it can be published: quality control for rigour and validity\nStages: submission → editor screens fit/basic criteria → reviewers evaluate → reject, revise-and-resubmit, or accept\nReviewers judge the value/novelty, methods, consistency of results, arguments, language",
+  "src": {
+   "lec": 2,
+   "p": [
+    9,
+    11,
+    12
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-13",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Peer-reviewed or not? Credibility",
+  "q": "When is writing considered peer-reviewed and credible, and what is grey literature?",
+  "clues": [
+   "Professional gate-keeping",
+   "White papers"
+  ],
+  "ans": "Peer-reviewed: published in a scientific journal after review by subject-matter experts\nNot scientific literature: blogs, news and magazine articles, Wikipedia, interviews, forwarded messages, even if written by experts\nWhite/policy papers and organisational reports are grey literature: may contain research but are not peer-reviewed",
+  "src": {
+   "lec": 2,
+   "p": [
+    13,
+    14
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-14",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Structure of a scientific report",
+  "q": "What do you expect to find in each section of an empirical article?",
+  "clues": [
+   "Abstract to Discussion",
+   "Where does the TF go?"
+  ],
+  "ans": "Abstract: brief summary of the whole study\nIntroduction/literature review: background, definitions, past research, theoretical framework, research gap, RQ and hypotheses\nMethod: design, participants, measures, procedure\nResults: statistics testing the hypotheses\nDiscussion: summary of findings (no statistics), links to literature, implications, limitations, future research",
+  "src": {
+   "lec": 2,
+   "p": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-15",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Operational vs conceptual definitions",
+  "q": "What is the difference between a conceptual and an operational definition?",
+  "clues": [
+   "Meaning vs measurement",
+   "Creativity example"
+  ],
+  "ans": "Conceptual: what the variable means (its characteristics), e.g. creativity = the production of novel, useful products\nOperational: how the variable is measured, e.g. creativity = total score on the Torrance Tests of Creative Thinking\nMemory hook: operational = measurement, conceptual = explanation",
+  "src": {
+   "lec": 2,
+   "p": [
+    24
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-16",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Theoretical framework",
+  "q": "What is a theoretical framework?",
+  "clues": [
+   "How and why",
+   "Where is it?"
+  ],
+  "ans": "An evidence-based explanation of HOW and WHY the variables are connected\nIt justifies and informs the hypotheses; found in the introduction/literature review\nNot always labelled 'framework'; may need to be inferred",
+  "src": {
+   "lec": 3,
+   "p": [
+    3,
+    5
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-17",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Strong vs weak theoretical framework",
+  "q": "What makes a theoretical framework strong or weak?",
+  "clues": [
+   "Listing findings ≠ framework",
+   "Three ways to present one"
+  ],
+  "ans": "Strong: explains the mechanism linking the variables and is supported by existing findings\nWeak: merely lists consistent findings ('A is related to B') without explaining why\nCan be a formally named model (e.g. General Aggression Model), a theory/concept (e.g. availability heuristic) or an explanatory mechanism (e.g. social comparison)",
+  "src": {
+   "lec": 3,
+   "p": [
+    5,
+    7
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-18",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "p-values (p < .05 vs p > .05)",
+  "q": "What does a p-value below or above .05 mean?",
+  "clues": [
+   "Significant or not",
+   "Marginal?"
+  ],
+  "ans": "p < .05: statistically significant; the effect is unlikely to be due to chance (reject the null)\np > .05: not significant; no reliable evidence of an effect (it doesn't prove there is no effect)\n'Marginally significant' results (e.g. p = .08) are still not significant",
+  "src": {
+   "lec": 3,
+   "p": [
+    15,
+    18
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-19",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "2 · Scientific reports (L2–3)",
+  "name": "Reliability vs validity",
+  "q": "What is the difference between reliability and validity?",
+  "clues": [
+   "Consistency",
+   "Accuracy"
+  ],
+  "ans": "Reliability: the measure gives consistent scores (e.g. across time or items, Cronbach's α)\nValidity: the measure/procedure accurately measures what it claims to (appropriate for the research question)\nA measure can be reliable but not valid",
+  "src": {
+   "lec": 5,
+   "p": [
+    6
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-20",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Lexical density",
+  "q": "What is lexical density?",
+  "clues": [
+   "Compactness",
+   "Formula"
+  ],
+  "ans": "The compactness of language: how much information is packed into few words\nFormula: content words (nouns, verbs, adjectives, adverbs) ÷ total words × 100\nAcademic writing aims for moderate–high density, as long as specialist terms are defined",
+  "src": {
+   "lec": 4,
+   "p": [
+    9,
+    10
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-21",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Nominalisation",
+  "q": "What is nominalisation?",
+  "clues": [
+   "Verbs → nouns",
+   "Example"
+  ],
+  "ans": "Greater use of nouns than verbs: turning actions into concepts\nE.g. 'being unfaithful to your spouse' → 'infidelity'; 'getting involved in promiscuous behaviour' → 'promiscuity'\nCreates a more concise, confident tone",
+  "src": {
+   "lec": 4,
+   "p": [
+    17,
+    18
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-22",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Impersonal construction",
+  "q": "What is impersonal construction?",
+  "clues": [
+   "Distance and objectivity",
+   "Pronouns"
+  ],
+  "ans": "Backgrounding the researcher and participants (passive or third-person voice) to create distance and objectivity\nE.g. 'The data were analysed…' instead of 'I analysed…'\nLimit personal pronouns; acceptable only if they improve clarity",
+  "src": {
+   "lec": 4,
+   "p": [
+    21,
+    22
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-23",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Hedging",
+  "q": "What is hedging, and which words should you avoid?",
+  "clues": [
+   "Tentativeness and caution",
+   "Certainty words"
+  ],
+  "ans": "Cautious language showing the tentativeness of claims: suggest, may, likely, appears to\nShows the writer is open to revising conclusions\nAvoid certainty words: prove, must, fact, definitely, always",
+  "src": {
+   "lec": 4,
+   "p": [
+    25,
+    26
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-24",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Telegraphing and weasel words",
+  "q": "What are telegraphing and weasel words?",
+  "clues": [
+   "Announcing",
+   "Vague sources"
+  ],
+  "ans": "Telegraphing: announcing what the text will do instead of doing it ('This review will show…'): show, don't tell\nWeasel words: vague, misleading claims ('Many people believe…', 'Researchers generally believe…') with no specific citation",
+  "src": {
+   "lec": 4,
+   "p": [
+    14
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-25",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Drafting process",
+  "q": "What is the drafting process?",
+  "clues": [
+   "Starts with free writing",
+   "Ends with polishing"
+  ],
+  "ans": "Free writing → outlining → drafting → editing → polishing (the slides list 6 steps: free writing, outline, first draft, redrafting/revising, editing, polishing)\nEditing: sentence/paragraph changes to content and wording\nPolishing: formatting, spelling, punctuation, final proofread",
+  "src": {
+   "lec": 5,
+   "p": [
+    9,
+    12,
+    13
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-26",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "3 · Academic writing (L4–5)",
+  "name": "Professional correspondence",
+  "q": "How should you phrase messages or requests to professionals?",
+  "clues": [
+   "Formality, culture, tone, goals",
+   "Structure of the email"
+  ],
+  "ans": "Consider formality, culture, tone and goals; stay formal until told otherwise\nUse the correct title and salutation (Dear Dr./Prof. …), introduce yourself (name, university, department, country if overseas)\nState the purpose concisely (75–100 words), clear subject line, formal sign-off (Yours sincerely / Best regards) with contact details\nLeave out irrelevant details, e.g. your student ID when writing to another university",
+  "src": {
+   "lec": 5,
+   "p": [
+    26,
+    30,
+    35,
+    36,
+    37
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-27",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Characteristics of a good literature review",
+  "q": "What are the characteristics of a good literature review?",
+  "clues": [
+   "Definitions",
+   "Logical connections",
+   "Argument"
+  ],
+  "ans": "Clear conceptual definitions of the terms/variables\nLogical connections between variables (a strong theoretical framework)\nRelevant past evidence supporting each claim\nAn argument for why the proposed research area is important (research gap)",
+  "src": {
+   "lec": 6,
+   "p": [
+    7
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-28",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Process of a literature review",
+  "q": "What is the process of writing a literature review?",
+  "clues": [
+   "Five stages",
+   "Not always linear"
+  ],
+  "ans": "1 Search (define scope) → 2 Quick read → 3 Assess relevance → 4 Critical reading → 5 Extraction and organisation\nThe process need not be linear: new articles may make you go back and revise your question",
+  "src": {
+   "lec": 6,
+   "p": [
+    8,
+    30
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-29",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Keywords",
+  "q": "Why are keywords important?",
+  "clues": [
+   "Searching",
+   "Deciding quickly"
+  ],
+  "ans": "Commonly used terms for frequently studied variables, usually placed after the abstract\nThey help you search databases and narrow your search quickly\nThey help you judge quickly whether an article fits your topic",
+  "src": {
+   "lec": 6,
+   "p": [
+    12,
+    14
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-30",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Assessing relevance",
+  "q": "What do you consider when deciding which articles to cite and which to set aside?",
+  "clues": [
+   "Same variables?",
+   "Closely vs broadly related"
+  ],
+  "ans": "Are the variables defined similarly (conceptually and operationally)?\nDoes it include at least two relevant or closely related variables?\nIs it the right population/context?\nCite closely related studies; set aside broadly related or unrelated ones (e.g. blue light and sleep is too distant for a review on chronotype and cognition)",
+  "src": {
+   "lec": 6,
+   "p": [
+    20,
+    21,
+    22
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-31",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Author- vs concept-centric",
+  "q": "What is the difference between author-centric and concept-centric organisation of articles?",
+  "clues": [
+   "Study by study",
+   "By theme"
+  ],
+  "ans": "Author-centric: organised study by study (what each author found); deep but can read like a list\nConcept-centric: organised by themes/general findings across several studies; better for synthesis and argument",
+  "src": {
+   "lec": 6,
+   "p": [
+    27,
+    29
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-32",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Research gap",
+  "q": "What is a research gap, and what makes a strong one?",
+  "clues": [
+   "Not yet addressed, but should be",
+   "Strong vs weak"
+  ],
+  "ans": "An area not yet addressed but that SHOULD be, derived after reviewing the literature\nStrong: novel and important; filling it meaningfully improves knowledge (may help build a new framework)\nWeak: just 'never been done', or naming limitations of past studies and doing nothing about them",
+  "src": {
+   "lec": 7,
+   "p": [
+    24,
+    25,
+    27
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-33",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Theoretical vs practical implications",
+  "q": "How does a theoretical implication differ from a practical implication?",
+  "clues": [
+   "The so-what",
+   "For whom?"
+  ],
+  "ans": "Theoretical: the 'so-what' for researchers and theory: supports, refines or extends a theory/model\nPractical: the 'so-what' for the real world: what practitioners, policy-makers or society can do with the findings\nNot implications: limitations or suggestions for future research",
+  "src": {
+   "lec": 7,
+   "p": [
+    29,
+    31
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-34",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "4 · Literature review (L6–7)",
+  "name": "Broad-narrow-broad",
+  "q": "What is the broad-narrow-broad approach?",
+  "clues": [
+   "Opening, middle, end"
+  ],
+  "ans": "Broad opening: introduce the topic, define key terms, give context and importance\nNarrow middle: the specific research gap, RQ, hypotheses (and method/results in a paper)\nBroad ending: the wider implications and significance",
+  "src": {
+   "lec": 7,
+   "p": [
+    5,
+    6
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-35",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "5 · Integrity & APA (L8)",
+  "name": "Paraphrasing and plagiarism",
+  "q": "What is paraphrasing, what is plagiarism, and why is paraphrasing important?",
+  "clues": [
+   "Own words AND structure",
+   "Credit"
+  ],
+  "ans": "Paraphrasing: expressing another's ideas in your own words and sentence structure, still with a citation\nPlagiarism: using another's words or ideas without due credit (e.g. 3+ words in a row uncited; only swapping synonyms); can be accidental\nParaphrasing shows comprehension and acknowledgement and avoids plagiarism (RAP: Read, Ask, Put)",
+  "src": {
+   "lec": 8,
+   "p": [
+    4,
+    5,
+    11,
+    12
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-36",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "5 · Integrity & APA (L8)",
+  "name": "Primary vs secondary citation",
+  "q": "What is the difference between a primary and a secondary citation, and how do you format it?",
+  "clues": [
+   "As cited in",
+   "Reference list"
+  ],
+  "ans": "Primary: citing the source you read first-hand\nSecondary: citing a work described in another source, e.g. (Henderlong & Lepper, 2002, as cited in Brummelman et al., 2004)\nOnly the source you actually read goes in the reference list",
+  "src": {
+   "lec": 8,
+   "p": [
+    32,
+    33,
+    34
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-37",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "5 · Integrity & APA (L8)",
+  "name": "In-text citation formats",
+  "q": "How do you cite direct quotes, 2 authors, 3+ authors and the same author in the same year?",
+  "clues": [
+   "Page number",
+   "et al.",
+   "a, b"
+  ],
+  "ans": "Direct quote: quotation marks + author, year, page, e.g. (Ng, 2017, p. 57)\nTwo authors: always both, e.g. (Christian & Griffiths, 2016) / Christian and Griffiths (2016)\nThree or more: first author + et al. from the first citation\nSame author, same year: add a, b, e.g. Fredrickson (2013a, 2013b)",
+  "src": {
+   "lec": 8,
+   "p": [
+    29,
+    30,
+    31,
+    37,
+    38
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-38",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "5 · Integrity & APA (L8)",
+  "name": "Reference list formats",
+  "q": "What are the APA 7 reference formats for a journal article, book, book chapter and conference proceedings?",
+  "clues": [
+   "Italics: journal + volume",
+   "In … (Ed.)"
+  ],
+  "ans": "Journal: Author, A. A. (Year). Title of article. Journal Name, Volume(Issue), pages. https://doi.org/… (journal name and volume in italics)\nBook: Author, A. A. (Year). Title of book (italics, sentence case). Publisher.\nChapter: Author, A. A. (Year). Title of chapter. In B. Editor (Ed.), Title of book (pp. x–y). Publisher.\nConference proceedings: published in a journal → journal format; in an edited book → chapter format",
+  "src": {
+   "lec": 8,
+   "p": [
+    46,
+    47,
+    51,
+    52
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-39",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Arguments and why we have them",
+  "q": "What is an argument, and why do we argue?",
+  "clues": [
+   "Reasons for a claim",
+   "Three purposes"
+  ],
+  "ans": "A statement giving reasons to believe a claim: what is true and why (not a fight)\nWe argue to persuade, to convince/explain, or to reach a compromise\nNot an argument: refusing to change your mind, or simply stating a preference (e.g. ordering food)",
+  "src": {
+   "lec": 10,
+   "p": [
+    5,
+    6
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-40",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Propositions",
+  "q": "What is a proposition, and what two requirements must it meet?",
+  "clues": [
+   "True or false",
+   "Role in the argument"
+  ],
+  "ans": "A sentence that can be either true or false\nWithin an argument it is either a premise or a conclusion\nQuestions, commands and exclamations are not propositions",
+  "src": {
+   "lec": 10,
+   "p": [
+    8,
+    9
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-41",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Standard form",
+  "q": "What is the standard form of an argument?",
+  "clues": [
+   "Premises above the line"
+  ],
+  "ans": "Premise 1, Premise 2 (add as needed), a line, then the Conclusion\nShows clearly how the premises support the conclusion",
+  "src": {
+   "lec": 10,
+   "p": [
+    10,
+    11
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-42",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Deductive: validity and soundness",
+  "q": "What are validity and soundness in deductive arguments?",
+  "clues": [
+   "Structure vs truth",
+   "Can it be sound but invalid?"
+  ],
+  "ans": "Deductive arguments aim for a guaranteed (logically certain) conclusion\nValid: impossible for all premises to be true and the conclusion false (structure)\nSound: valid AND all premises are true\nArguments can be valid but unsound, but never sound but invalid; affirming the consequent is invalid",
+  "src": {
+   "lec": 10,
+   "p": [
+    16,
+    17,
+    24,
+    25,
+    29
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-43",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Inductive arguments",
+  "q": "What are the features of inductive arguments?",
+  "clues": [
+   "Invalid, defeasible, vary in strength",
+   "Context and stakes"
+  ],
+  "ans": "Reason to a probable conclusion; judged by strength, not validity (all are technically invalid)\nDefeasible: open to revision; adding premises can strengthen or weaken them\nHow important an argument is depends on its context and stakes",
+  "src": {
+   "lec": 11,
+   "p": [
+    5,
+    7,
+    12
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-44",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Generalising",
+  "q": "How can inductive generalisations be made stronger?",
+  "clues": [
+   "Three criteria"
+  ],
+  "ans": "Logic/structural soundness: premises are true, justified and relevant\nA large sample size\nObjectivity: an unbiased sample and an unbiased research question/data collection",
+  "src": {
+   "lec": 11,
+   "p": [
+    16,
+    18
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-45",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Falsifiability",
+  "q": "What is falsifiability, and why is it important for scientific progress?",
+  "clues": [
+   "Can it be proven wrong?",
+   "Popper"
+  ],
+  "ans": "A claim is falsifiable if some observation could prove it wrong\nScience progresses by eliminating flawed ideas through attempts to falsify them; what survives is closer to the truth\nUnfalsifiable claims (e.g. an invisible, undetectable dragon) are not reasonable to accept",
+  "src": {
+   "lec": 11,
+   "p": [
+    21,
+    23,
+    24
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-46",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "6 · Logic & arguments (L10–12)",
+  "name": "Logical fallacies (list)",
+  "q": "Name the logical fallacies on the exam list, with one line each.",
+  "clues": [
+   "8 types",
+   "Relevance has sub-types"
+  ],
+  "ans": "Slippery slope: allowing x will lead to disaster\nFalse dichotomy: only two options are presented\nAmbiguity: a word or phrase with more than one meaning\nFallacies of relevance: ad hominem, appeal to authority, appeal to popular assent (also emotion, tradition)\nCircular: the conclusion is in the premises\nStraw man: misrepresents the opponent's argument\nRed herring: changes the subject\nFalse equivalence: treats two different things as the same",
+  "src": {
+   "lec": 12,
+   "p": [
+    5,
+    6,
+    7,
+    8,
+    11,
+    19,
+    20,
+    21,
+    22
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-47",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "7 · Critiquing research (L14)",
+  "name": "Critiquing scientific research",
+  "q": "Why should published articles still be critiqued?",
+  "clues": [
+   "Published ≠ perfect"
+  ],
+  "ans": "Even 'scientific' articles vary in quality; publication doesn't mean the work is perfect\nUse what you learned: article components, academic writing and argumentative logic\nThe more articles you read, the better you can judge quality and merit",
+  "src": {
+   "lec": 14,
+   "p": [
+    11,
+    15
+   ]
+  },
+  "sim": []
+ },
+ {
+  "id": "t14-48",
+  "deck": "L14 · Final exam topic tips",
+  "sec": "7 · Critiquing research (L14)",
+  "name": "Guiding questions for a critique",
+  "q": "What are the guiding questions for critiquing an article?",
+  "clues": [
+   "Seven questions",
+   "Then suggest improvements"
+  ],
+  "ans": "Are concepts and terms accurately defined?\nDoes the author reference relevant, informative research?\nDoes the author critique past research and identify an interesting gap?\nIs the theoretical framework logically connected to the RQ, aim and hypotheses?\nIs there enough detail in the method to know how the study was done?\nAre the results sufficiently detailed?\nDoes the discussion give the theoretical and practical significance? Then suggest 1–2 improvements",
+  "src": {
+   "lec": 14,
+   "p": [
+    14
+   ]
+  },
+  "sim": []
  }
 ]

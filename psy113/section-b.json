@@ -1374,5 +1374,183 @@
 }
 ]
 }
+],
+"trial-trifiro": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “active Instagram (SNS) use”.",
+"marks": 3,
+"model": "Active SNS use is using a social networking site to connect and engage directly with other users (e.g. uploading a picture, ‘liking’ or commenting on someone else's post), as opposed to passive use, which is monitoring other people's lives without directly engaging with them.",
+"points": [
+{
+"t": "Using SNS to connect/engage directly with others",
+"m": 1
+},
+{
+"t": "Gives an example (uploading, liking, commenting)",
+"m": 1
+},
+{
+"t": "Contrasts it with passive use (monitoring without engaging)",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. Note: state only THREE variables and their role.",
+"marks": 3,
+"model": "Predictor (IV): active Instagram use. Mediator: intensity of Instagram use (strength of emotional connection to Instagram). Outcomes (DVs): self-esteem and well-being (either one counts as the third variable).",
+"points": [
+{
+"t": "Active Instagram use as predictor",
+"m": 1
+},
+{
+"t": "Intensity of use as mediator",
+"m": 1
+},
+{
+"t": "Self-esteem or well-being as outcome",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework.",
+"marks": 10,
+"model": "The study draws on social capital theory. Social capital is the benefit people get from their relationships or social network, such as a sense of belonging and social connectedness. Active SNS use (posting, liking, commenting) generates social capital and connectedness, which leads to positive outcomes like higher self-esteem and well-being (Verduyn et al., 2017; Grieve et al., 2013); passive use (just monitoring others) is linked to negative outcomes. Intensity of use, the strength of emotional connection to the platform, also generates social capital: Ellison et al. (2007) found intense Facebook use predicted maintained social capital. Therefore, intensity is proposed to MEDIATE the link: more active users use Instagram more intensely, feel more connected to their online community, and so report higher self-esteem and well-being.",
+"points": [
+{
+"t": "Names social capital theory",
+"m": 2
+},
+{
+"t": "Defines social capital (benefits of relationships: belonging, connectedness)",
+"m": 2
+},
+{
+"t": "Active use → social capital/connectedness → better self-esteem & well-being (passive use → worse)",
+"m": 2
+},
+{
+"t": "Intensity (emotional connection) generates social capital (Ellison et al., 2007)",
+"m": 2
+},
+{
+"t": "Explains intensity as the mediator linking active use to outcomes",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Hypotheses.",
+"marks": 6,
+"model": "H1: Higher levels of active Instagram use will be associated with increased levels of self-esteem, with intensity as a mediating variable. H2: Higher levels of active Instagram use will be associated with increased levels of well-being, with intensity as a mediating variable.",
+"points": [
+{
+"t": "H1: active use positively associated with self-esteem",
+"m": 2
+},
+{
+"t": "H2: active use positively associated with well-being",
+"m": 2
+},
+{
+"t": "Both state intensity as the mediator",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: cross-sectional, correlational survey; mediation analysis (Hayes' PROCESS macro, bootstrapped indirect effects); no manipulation. Participants: 359 usable responses (of 411 submitted; incomplete ones excluded) from US undergraduate college students; 34% male, 65.7% female, mean age 20.06. The only inclusion criterion was being a current undergraduate. Recruited by snowball/convenience sampling through Facebook and Instagram posts, plus New England university students for extra credit. Measures: active use = Passive and Active Use Measure (Gerson et al., 2017) adapted for Instagram, 5 active items summed (5–25, α = .73); intensity = Intensity Scale adapted from Ellison et al. (2007) (e.g. ‘Instagram is part of my everyday activity’, plus followers and time spent; α = .83); self-esteem = Rosenberg Self-Esteem Scale, 10 items, 5-point Likert (α = .89); well-being = Satisfaction With Life Scale, 5 items (α = .86). Procedure: an online questionnaire completed in the first 6 months of 2018, approved by the university's IRB; data cleaned in SPSS.",
+"points": [
+{
+"t": "Design: cross-sectional / correlational survey",
+"m": 2
+},
+{
+"t": "Design: mediation analysis (PROCESS)",
+"m": 1
+},
+{
+"t": "Participants: 359 usable US undergraduates (of 411)",
+"m": 2
+},
+{
+"t": "Participants: recruitment via FB/IG posts + extra credit; demographics",
+"m": 1
+},
+{
+"t": "Measures: active use (adapted PAUM) and intensity scale",
+"m": 2
+},
+{
+"t": "Measures: Rosenberg Self-Esteem Scale and SWLS",
+"m": 2
+},
+{
+"t": "Procedure: online survey, 2018, IRB approval",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 10,
+"model": "Active use and intensity were strongly correlated (r = .55, p < .001). H1 was supported: active use was weakly but positively correlated with self-esteem (r = .13, p = .017); more active users used Instagram more intensely (a = 1.07, p < .001) and more intense users had higher self-esteem (b = 0.10, p = .033); the indirect effect was significant (ab = 0.11, 95% CI did not include zero) while the direct effect was not (c' = 0.08, p = .401), so intensity mediated the relationship. H2 was supported: active use was weakly correlated with well-being (r = .15, p = .004); more intense users reported higher well-being (b = 0.16, p < .001); the indirect effect was significant (ab = 0.17) and the direct effect was not (c' = 0.06, p = .54), so intensity mediated this relationship too. Effects were small.",
+"points": [
+{
+"t": "Active use related to intensity (r = .55)",
+"m": 1
+},
+{
+"t": "H1 supported: active use ↔ self-esteem (weak, r = .13)",
+"m": 2
+},
+{
+"t": "Intensity mediates active use → self-esteem (indirect sig., direct n.s.)",
+"m": 2
+},
+{
+"t": "H2 supported: active use ↔ well-being (weak, r = .15)",
+"m": 2
+},
+{
+"t": "Intensity mediates active use → well-being (indirect sig., direct n.s.)",
+"m": 2
+},
+{
+"t": "Notes the effects are small/weak",
+"m": 1
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation of the study and suggest ONE improvement.",
+"marks": 6,
+"model": "Limitations: (1) the cross-sectional survey cannot establish causality, yet the abstract and discussion use causal language (usage patterns ‘impact’ outcomes); (2) effect sizes are weak; (3) the sample is a convenience/snowball sample of US undergraduates, two-thirds female, limiting generalisability; (4) active and passive use are not mutually exclusive; (5) reporting problems: the Rosenberg scale is cited as Diener et al. (1985), which is actually the SWLS paper, and the SWLS is described as measuring both affect and life satisfaction although it only measures life satisfaction. Improvements: a longitudinal or experimental design (e.g. manipulating active posting), a larger probability sample from several countries, behavioural/observational measures of use, and a measure that captures the frequency of both patterns.",
+"points": [
+{
+"t": "Valid limitation identified",
+"m": 2
+},
+{
+"t": "Explains why it matters for the conclusions",
+"m": 2
+},
+{
+"t": "Specific improvement that addresses it",
+"m": 2
+}
+]
+}
 ]
 }

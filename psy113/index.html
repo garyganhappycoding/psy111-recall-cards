@@ -338,7 +338,8 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .fp-nav button.ok{background:var(--ok-bg);border-color:var(--ok)}.fp-nav button.no{background:var(--bad-bg);border-color:var(--bad)}
 .fp-foot{flex-shrink:0;padding-top:10px;border-top:1px solid var(--line)}
 .fp-art h5{margin:14px 0 4px;font-size:14px}.fp-art p{margin:0;font-size:14px;line-height:1.65}
-.fp-art .cite{font-size:12px;color:var(--muted)}
+.fp-art .cite{font-size:12px;color:var(--muted)}.fp-art .cite a{color:var(--accent)}
+.fp-pdf{flex:1;min-height:70vh;width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
 .fp-part{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .fp-part .pq{font-weight:600}.fp-part .pq small{font-family:var(--mono);font-weight:500;color:var(--muted);margin-left:6px}
 .fp-part textarea{font:inherit;font-size:14px;line-height:1.55;min-height:120px;resize:vertical;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
@@ -460,6 +461,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
     <div class="exambox fpbox">
       <div><h2 class="xh">Final exam paper</h2><p class="note">A full mock of the real PSY113 final, built from the Lecture 14 topic tips, the August 2023 paper and the practice questions. <b>Section A:</b> 50 MCQs, 1 mark each, arranged by topic like the real paper. <b>Section B:</b> one real journal article with 7 short-answer questions (50 marks). You see no answers until you submit; then Section A is marked for you and you mark Section B against the model answers.</p></div>
       <div class="field"><span class="label">Paper</span><div class="seg" role="group" aria-label="Paper sections" id="fp-part"><button data-p="full">Full paper (A + B)</button><button data-p="A">Section A only</button><button data-p="B">Section B only</button></div></div>
+      <div class="field"><span class="label">Section B article</span><div class="seg" role="group" aria-label="Section B article" id="fp-art"><button data-a="trial">Trial paper: Trifiro &amp; Prena (2021)</button><button data-a="random">A random practice article</button></div></div>
       <div class="field"><span class="label">Timer</span><div class="seg" role="group" aria-label="Timer" id="fp-time"><button data-t="1">Real time limit</button><button data-t="0">No timer</button></div><span class="hint" id="fp-timehint"></span></div>
       <div class="sheet-foot"><button class="btn primary" id="fp-go">Start the paper</button><button class="btn" id="fp-resume" hidden>Resume my unfinished paper</button></div>
       <div class="field" id="fp-histbox" hidden><span class="label">Your past papers</span><ol class="exhist" id="fp-hist"></ol></div>
@@ -685,7 +687,8 @@ const esc=s=>String(s).replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const byId=id=>C.find(c=>c.id===id);
 function points(el,text){const ul=document.createElement("ul");ul.className="pts";String(text).split("\n").map(s=>s.replace(/^\s*[-•*]\s*/,"").trim()).filter(Boolean).forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.appendChild(li)});el.replaceChildren(ul)}
 function setStatus(t){$("#status").textContent=t}
-function decks(){const seen=[...new Set(C.map(c=>c.deck))];const n=d=>{const c=C.find(x=>x.deck===d);const m=/^L(\d+)/.exec(d);return c&&c.src&&c.src.lec||(m?+m[1]:999)};return seen.sort((a,b)=>n(a)-n(b))}
+const SHOW_DECKS=["Summary of 113 by Gary","L14 · Final exam topic tips"];
+function decks(){const seen=[...new Set(C.map(c=>c.deck))];const keep=SHOW_DECKS.filter(d=>seen.includes(d));if(keep.length)return keep;const n=d=>{const c=C.find(x=>x.deck===d);const m=/^L(\d+)/.exec(d);return c&&c.src&&c.src.lec||(m?+m[1]:999)};return seen.sort((a,b)=>n(a)-n(b))}
 function sections(d){return [...new Set(C.filter(c=>c.deck===d).map(c=>c.sec))]}
 function colorFor(d,sec){const i=Math.max(0,sections(d).indexOf(sec));const v=SLOTS[i%SLOTS.length];return `--c:var(${v});--cbg:var(${v}-bg)`}
 const colorVars=c=>colorFor(c.deck,c.sec);
@@ -1433,7 +1436,11 @@ $("#ex-go").onclick=()=>{const items=pickExam(exN);if(items.length)startQuiz(ite
 
 /* ===== Final exam paper (mock): Section A 50 MCQ by topic blueprint + Section B article components ===== */
 let SECB={},FP=null,fpTick=null;
-let fpPart=store.get("p113-fppart","full"),fpTimed=store.get("p113-fptimed",1);
+let fpPart=store.get("p113-fppart","full"),fpTimed=store.get("p113-fptimed",1),fpArtPick=store.get("p113-fpart","trial");
+// the trial-paper article: shown as the original, unaltered PDF (CC BY-NC-ND 4.0 allows non-commercial redistribution with credit, no changes)
+const TRIAL={id:"trial-trifiro",pdf:"papers/trifiro-prena-2021.pdf",title:"Active Instagram Use and Its Association With Self-Esteem and Well-Being",
+  citation:"Trifiro, B. M., & Prena, K. (2021). Active Instagram use and its association with self-esteem and well-being. Technology, Mind, and Behavior, 2(3), 266–270. https://doi.org/10.1037/tmb0000043",
+  licence:"Licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Reproduced unchanged for non-commercial study."};
 const TIPNAME={1:"Research as a scientific conversation",2:"Understanding & evaluating scientific reports",3:"Academic writing style",4:"Conducting & writing a literature review",5:"Academic integrity & APA",6:"Logical reasoning & arguments",7:"Critiquing scientific research"};
 const LEC2TIP={1:1,2:2,3:2,4:3,5:3,6:4,7:4,8:5,10:6,11:6,12:6,14:7};
 const FP_BLUEPRINT=[[1,5],[2,9],[3,6],[4,7],[5,4],[6,14],[7,2]]; // + one 3-question abstract set = 50
@@ -1442,6 +1449,7 @@ function fpLimit(part){return part==="A"?90*60:part==="B"?90*60:180*60}
 function renderPaperSetup(){
   segSet("#fp-part","p",fpPart,v=>{fpPart=v;store.set("p113-fppart",v);renderPaperSetup()});
   segSet("#fp-time","t",String(fpTimed),v=>{fpTimed=+v;store.set("p113-fptimed",fpTimed);renderPaperSetup()});
+  segSet("#fp-art","a",fpArtPick,v=>{fpArtPick=v;store.set("p113-fpart",v);renderPaperSetup()});$("#fp-art").closest(".field").hidden=fpPart==="A";
   $("#fp-timehint").textContent=fpTimed?`${fpPart==="full"?"3 hours, like the real exam":"1 hour 30 minutes (half the paper)"}. The paper submits itself when time runs out.`:"Take as long as you need. Time used is still recorded.";
   const saved=store.get("p113-paper",null);$("#fp-resume").hidden=!(saved&&!saved.submitted);
   $("#fp-go").onclick=()=>{if(saved&&!saved.submitted&&!confirm("Start a new paper? Your unfinished paper will be discarded."))return;startPaper()};
@@ -1467,9 +1475,9 @@ function pickPaperA(){
 function startPaper(){
   const part=fpPart;const now=Date.now();
   const arts=ARTS.filter(a=>SECB[a.id]);const lastArt=store.get("p113-fplastart","");
-  const art=part==="A"?null:(shuffleArr(arts.filter(a=>a.id!==lastArt))[0]||arts[0]);
+  const art=part==="A"?null:fpArtPick==="trial"&&SECB[TRIAL.id]?TRIAL:(shuffleArr(arts.filter(a=>a.id!==lastArt))[0]||arts[0]);
   FP={part,started:now,limit:fpTimed?fpLimit(part):0,mcq:part==="B"?[]:pickPaperA(),art:art?art.id:null,ans:{},i:0,view:part==="B"?"B":"A",submitted:false,ticks:{}};
-  if(art)store.set("p113-fplastart",art.id);
+  if(art&&art!==TRIAL)store.set("p113-fplastart",art.id);
   store.set("p113-fpseen",[...FP.mcq.map(x=>x.id),...store.get("p113-fpseen",[])].slice(0,200));
   savePaper();openPaper();
 }
@@ -1479,7 +1487,7 @@ function fpLeft(){return Math.max(0,Math.round((FP.started+FP.limit*1000-Date.no
 function fmtClock(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":":"")+String(m).padStart(h?2:1,"0")+":"+String(x).padStart(2,"0")}
 function tickPaper(){if(!FP||FP.submitted){clearInterval(fpTick);return}const t=$("#fp-timer"),l=fpLeft();t.hidden=false;t.textContent="⏱ "+fmtClock(l);t.classList.toggle("low",l<600);if(l<=0){clearInterval(fpTick);submitPaper(true)}}
 function closePaper(){clearInterval(fpTick);$("#fpscrim").hidden=true;savePaper();renderExam()}
-function fpArt(){return FP.art?ARTS.find(a=>a.id===FP.art):null}
+function fpArt(){return !FP.art?null:FP.art===TRIAL.id?TRIAL:ARTS.find(a=>a.id===FP.art)}
 function fpTabs(){
   const tb=$("#fp-tabs");tb.innerHTML="";const tabs=[];
   if(FP.mcq.length)tabs.push(["A","Section A"]);if(FP.art)tabs.push(["B","Section B"]);if(FP.submitted)tabs.unshift(["R","Results"]);
@@ -1512,8 +1520,11 @@ function renderPaper(){
   }else{
     const a=fpArt(),parts=SECB[a.id];body.classList.add("split");
     const left=document.createElement("div");left.className="fp-art";const right=document.createElement("div");
-    const h=document.createElement("h5");h.style.fontSize="17px";h.textContent=a.title;const c=document.createElement("div");c.className="cite";c.textContent=`${a.citation} · CC BY, reproduced with attribution (figures, tables and references omitted).`;left.append(h,c);
-    a.text.forEach(sec=>{const hh=document.createElement("h5");hh.textContent=sec.h;const pp=document.createElement("p");pp.textContent=sec.s.join(" ");left.append(hh,pp)});
+    const h=document.createElement("h5");h.style.fontSize="17px";h.textContent=a.title;const c=document.createElement("div");c.className="cite";left.append(h,c);
+    if(a.pdf){c.textContent=`${a.citation} · ${a.licence} `;const l=document.createElement("a");l.href=a.pdf;l.target="_blank";l.rel="noopener";l.textContent="Open the PDF in a new tab";c.appendChild(l);
+      const fr=document.createElement("iframe");fr.src=a.pdf+"#view=FitH";fr.title=a.title;fr.className="fp-pdf";left.appendChild(fr)}
+    else{c.textContent=`${a.citation} · CC BY, reproduced with attribution (figures, tables and references omitted).`;
+      a.text.forEach(sec=>{const hh=document.createElement("h5");hh.textContent=sec.h;const pp=document.createElement("p");pp.textContent=sec.s.join(" ");left.append(hh,pp)})}
     const intro=document.createElement("div");intro.className="fp-qn";intro.textContent=`Section B · 1 question × 50 marks. Based on the article, identify and describe the following. Point form is fine if you write complete sentences.`;right.appendChild(intro);
     parts.forEach((p,pi)=>{const d=document.createElement("div");d.className="fp-part";const q=document.createElement("div");q.className="pq";q.textContent=`${p.label} ${p.q}`;const mm=document.createElement("small");mm.textContent=`(${p.marks} marks)`;q.appendChild(mm);d.appendChild(q);
       const ta=document.createElement("textarea");ta.value=FP.ans[pi]||"";ta.placeholder="Your answer…";ta.setAttribute("aria-label",`Answer to ${p.label}`);ta.readOnly=FP.submitted;
