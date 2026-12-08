@@ -428,7 +428,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
     <div>
       <div class="eyebrow" id="eyebrow">PSY 113</div>
       <h1>PSY 113 <em>scientific thinking</em> trainer</h1>
-      <p class="sub">Learn the concepts lecture by lecture, sit a 50-question MCQ exam drawn from every lecture, then practise reading journal-style articles based on real studies to find the research question, hypothesis, variables and more.</p>
+      <p class="sub">Learn the concepts lecture by lecture, sit the final exam paper (50 MCQs + a journal-article section), then practise reading journal-style articles based on real studies to find the research question, hypothesis, variables and more.</p>
     </div>
     <div class="progress"><span id="pct">Loading cards…</span><div class="bar"><i id="barfill"></i></div><div class="status" id="status"></div><div class="acct" id="acct"></div></div>
   </header>
@@ -439,7 +439,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
     <button role="tab" id="tab-cards" aria-selected="true">Concept cards</button>
     <button role="tab" id="tab-table" aria-selected="false">Paraphrase table</button>
     <button role="tab" id="tab-spin" aria-selected="false">Spin wheel</button>
-    <button role="tab" id="tab-exam" aria-selected="false">MCQ exam</button>
+    <button role="tab" id="tab-exam" aria-selected="false">Final exam</button>
     <button role="tab" id="tab-art" aria-selected="false">Article practice</button>
   </div>
 
@@ -467,9 +467,8 @@ td.orig .btn{font-size:12px;padding:5px 10px}
       <div class="field" id="fp-histbox" hidden><span class="label">Your past papers</span><ol class="exhist" id="fp-hist"></ol></div>
     </div>
     <div class="exambox">
-      <div><h2 class="xh">MCQ exam</h2><p class="note">Random questions drawn from every lecture, like the real paper. You see the right answer and why after each one.</p></div>
+      <div><h2 class="xh">Exam-style MCQ practice</h2><p class="note">Exam-style questions only (scenarios, passages, "EXCEPT" questions, spot-the-fallacy and more), drawn from the lectures you pick. Unlike the paper above, you see the right answer and why after each one.</p></div>
       <div class="field"><span class="label">How many questions</span><div class="seg" role="group" aria-label="Number of questions" id="ex-n"><button data-n="10">10</button><button data-n="25">25</button><button data-n="50">50</button></div></div>
-      <div class="field"><span class="label">Question style</span><div class="seg" role="group" aria-label="Question style" id="ex-style"><button data-s="all">All questions</button><button data-s="exam">Exam-style only</button><button data-s="concept">Concept checks only</button></div><span class="hint">Exam-style questions copy the final-exam paper: scenarios, passages, "EXCEPT" questions and spot-the-fallacy.</span></div>
       <div class="field"><span class="label">Lectures</span><div class="lecpick" id="ex-lecs"></div><span class="hint" id="ex-pool"></span></div>
       <div><button class="btn primary" id="ex-go">Start exam</button></div>
       <div class="field" id="ex-histbox" hidden><span class="label">Your past exams</span><ol class="exhist" id="ex-hist"></ol></div>
@@ -873,7 +872,7 @@ function showQuestion(){
   const q=buildQuestion(quiz.items[quiz.i]);
   if(!q){quiz.items.splice(quiz.i,1);return quiz.i<quiz.items.length?showQuestion():finishQuiz()}
   const c=byId(q.id);quiz.q=q;quiz.answered=false;
-  $("#q-tag").textContent=quiz.plan==="exam"?`MCQ exam · ${quiz.label}`:`Quiz · ${quiz.label}`;
+  $("#q-tag").textContent=quiz.plan==="exam"?`Exam practice · ${quiz.label}`:`Quiz · ${quiz.label}`;
   $("#q-prog").textContent=`Question ${quiz.i+1} of ${quiz.items.length} · Score ${quiz.score}`;
   $("#q-bar").style.width=(quiz.i/quiz.items.length*100)+"%";
   $("#q-type").textContent=q.type==="mcq"?`Lecture ${q.lec}`+(q.styleName?` · Exam-style: ${q.styleName}`:""):QTLABEL[q.type];
@@ -930,7 +929,7 @@ $("#q-end").onclick=()=>finishQuiz();
 function finishQuiz(){
   const total=Math.min(quiz.items.length,quiz.i+(quiz.answered&&quiz.i<quiz.items.length?1:0));
   $("#q-play").hidden=true;$("#q-done").hidden=false;$("#q-bar").style.width="100%";
-  const pname=quiz.plan==="exam"?"MCQ exam":(PLANS.find(p=>p[0]===quiz.plan)||[,"Quiz"])[1];
+  const pname=quiz.plan==="exam"?"Exam practice":(PLANS.find(p=>p[0]===quiz.plan)||[,"Quiz"])[1];
   $("#q-dtitle").textContent=total<quiz.items.length?`You answered ${total} of ${quiz.items.length} questions`:`${pname} · ${quiz.label}`;
   $("#q-score").textContent=total?`${quiz.score}/${total} · ${Math.round(quiz.score/total*100)}%`:"0 answered";
   const mb=$("#q-miss");mb.innerHTML="";
@@ -1405,7 +1404,7 @@ $("#spin-norep").checked=store.get("p113-spin-norep",true);
 let MCQ={},ARTS=[],artState=store.get("p113-articles",{}),exams=store.get("p113-exams",[]);
 function lecRef(c){const s=c&&c.src;if(!s||!s.lec)return "";const p=s.p||[];return `From Lecture ${s.lec}`+(p.length?` · slide${p.length>1?"s":""} ${p.join(", ")}`:"")}
 let exN=store.get("p113-exn",50),exLecs=null,exStyle=store.get("p113-exstyle","all");
-const styleOk=m=>exStyle==="all"||(exStyle==="exam"?!!m.style:!m.style);
+const styleOk=m=>!!m.style; // exam practice uses exam-style questions only
 function lecturesInBank(){return [...new Set(Object.values(MCQ).map(m=>m.lec))].sort((a,b)=>a-b)}
 function bankFor(l){return Object.values(MCQ).filter(m=>(l==null||m.lec===l)&&styleOk(m))}
 function renderExam(){
@@ -1465,9 +1464,7 @@ function pickPaperA(){
   const fresh=a=>[...shuffleArr(a.filter(m=>!seen.has(m.id))),...shuffleArr(a.filter(m=>seen.has(m.id)))];
   const out=[];
   FP_BLUEPRINT.forEach(([t,n])=>{const pool=all.filter(m=>!m.set&&tipOf(m)===t);
-    const styled=fresh(pool.filter(m=>m.style)),plain=fresh(pool.filter(m=>!m.style));
-    const nS=Math.min(styled.length,Math.round(n*.7)),pick=[...styled.slice(0,nS),...plain.slice(0,n-nS)];
-    if(pick.length<n)pick.push(...styled.slice(nS,nS+n-pick.length));out.push(...shuffleArr(pick))});
+    const pick=fresh(pool.filter(m=>m.style)).slice(0,n);out.push(...shuffleArr(pick))}); // exam-style questions only, never plain concept checks
   const sets={};all.filter(m=>m.set).forEach(m=>(sets[m.set]=sets[m.set]||[]).push(m));
   const keys=Object.keys(sets);const k=keys.find(x=>!sets[x].some(m=>seen.has(m.id)))||shuffleArr(keys)[0];if(k)out.push(...sets[k]);
   return out.slice(0,50).map(m=>({id:m.id,opts:m.fixed?m.opts.slice():shuffleArr(m.opts.slice()),pick:null,flag:false}));
@@ -1594,7 +1591,7 @@ function renderArts(){
     b.innerHTML=`<span class="lvl"></span><h4></h4><span class="meta"></span><span class="best"></span>`;
     b.querySelector(".lvl").textContent=(a.lec?`Lecture ${a.lec} article · `:`Article ${i+1-ARTS.filter(x=>x.lec).length} · `)+lv;b.querySelector("h4").textContent=a.short||a.title;
     const wc=a.text.reduce((n,sec)=>n+sec.s.join(" ").split(" ").length,0);
-    b.querySelector(".meta").textContent=`${a.design} · ${a.items.length} things to find`+(a.noText?` · ${a.journal} (${a.year}) · use your lecture PDF`:a.real?` · ${a.journal} (${a.year}) · ~${Math.round(wc/100)*100} words`:a.based_on?` · based on ${(a.based_on.match(/^[^(]*\(\d{4}\)/)||[a.based_on])[0]}`:"");
+    b.querySelector(".meta").textContent=`${a.design} · ${a.items.length} things to find`+(a.noText?` · ${a.journal} (${a.year}) · ${a.pdf?"original PDF":"use your lecture PDF"}`:a.real?` · ${a.journal} (${a.year}) · ~${Math.round(wc/100)*100} words`:a.based_on?` · based on ${(a.based_on.match(/^[^(]*\(\d{4}\)/)||[a.based_on])[0]}`:"");
     b.querySelector(".best").textContent=st&&st.best!=null?`Best score: ${st.best}%`:"Not tried yet";
     b.onclick=()=>openArticle(a.id);g.appendChild(b)});
 }
@@ -1609,6 +1606,8 @@ function openArticle(id){
   const cite=$("#a-cite");cite.textContent=a.licNote?`${a.citation} · ${a.licNote} `:a.real?`${a.citation} · Licence: CC BY (reproduced with attribution; ${a.source}) `:a.based_on?`Practice article written for PSY 113 (details simplified). Adapted from: ${a.based_on} `:`${a.authors} (${a.year}). ${a.journal}. ${a.license}. `;
   if(a.url){const l=document.createElement("a");l.href=a.url;l.target="_blank";l.rel="noopener";l.textContent=a.real?"Open the original (with figures and tables)":a.based_on?"Original study":"Open the full article";cite.appendChild(l)}
   const tx=$("#a-text");tx.innerHTML="";
+  if(a.pdf){const fr=document.createElement("iframe");fr.src=a.pdf+"#view=FitH";fr.title=a.title;fr.className="fp-pdf";fr.style.height="100%";tx.appendChild(fr);
+    const op=document.createElement("a");op.href=a.pdf;op.target="_blank";op.rel="noopener";op.className="btn";op.style.margin="8px 0";op.textContent="Open the PDF in a new tab";tx.prepend(op)}
   a.text.forEach((sec,si)=>{const h=document.createElement("h5");h.textContent=sec.h;tx.appendChild(h);const p=document.createElement("p");
     sec.s.forEach((t,j)=>{const sp=document.createElement("span");sp.className="sent";sp.dataset.id=sentId(si,j);sp.textContent=t;sp.onclick=()=>pickSentence(sp.dataset.id);p.append(sp," ")});tx.appendChild(p)});
   $("#a-tcount").textContent=`(${a.items.length})`;

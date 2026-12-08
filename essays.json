@@ -12,7 +12,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE psychological concepts from the Emotion and Nervous System topics that are illustrated in this scenario.",
-    "marks": 8,
+    "marks": 6,
     "model": "First, emotional responses to threat can reach the amygdala, the almond-shaped limbic structure linked to fear responses and fear memory, through two routes. The low road is a fast, crude, subcortical route that lets us react before we are consciously aware of what the stimulus is. The high road is a slower, cortical route that recognises what the threat actually is and allows conscious control (\"Danger!\" first, then \"It's a shark!\"). Second, the autonomic nervous system has two divisions. The sympathetic division reacts to stress and arousal and prepares the body for rigorous activity (fight-or-flight): heart rate rises, breathing speeds up and the pupils dilate. The parasympathetic division restores the body after arousal and supports day-to-day functioning (eat-drink-and-rest): it lowers heart rate, increases digestion and conserves energy. Third, facial expressions of emotion appear to be universal across cultures, so people from different backgrounds can recognise basic emotions such as fear from the face.",
     "points": [
      {
@@ -52,7 +52,7 @@
    {
     "label": "(b)",
     "q": "Using specific evidence from the scenario, explain WHY Aina's behaviour fits each concept you identified.",
-    "marks": 8,
+    "marks": 6,
     "model": "Aina leapt backwards 'before she had thought anything at all'. This fits the low road: the crude shape was enough for the fast subcortical route to trigger the amygdala's fear response before her cortex had identified the object. About a second later she used the torch and realised it was a root; this is the high road, where slower cortical processing recognises what the stimulus really is and lets her take conscious control, so she laughs instead of running. The fact that she keeps flinching at roots even though she 'knows' they are harmless also suggests the low road reacts to rough features independently of her conscious knowledge. Her pounding heart, fast breathing and 'huge' eyes are classic sympathetic arousal, preparing her body to escape. During the ten-minute rest her heart rate settles and her stomach starts to growl and she wants to eat: the parasympathetic division is restoring her body, lowering heart rate and increasing digestion. Finally, Kavitha read Aina's fear instantly from her wide eyes, raised eyebrows and open mouth, which fits the idea that facial expressions of fear are universal and easily recognised.",
     "points": [
      {
@@ -76,7 +76,7 @@
    {
     "label": "(c)",
     "q": "Suggest ONE real-life application of these concepts and explain how it would help.",
-    "marks": 4,
+    "marks": 3,
     "model": "These concepts could be used in a short safety briefing for first-time hikers or in explaining sudden fear to someone with an animal phobia. The guide would explain that the first jolt of fear is the low road reacting automatically, so it is normal and not a sign of weakness. Hikers would be taught to pause and check (for example, shine a torch) before reacting further, which engages the slower high road and gives conscious control, reducing panicked running on a steep, dark trail. The briefing would also suggest slowing the breath and resting for a few minutes after a scare, because this supports the parasympathetic system in lowering heart rate and restoring the body, so hikers recover before continuing.",
     "points": [
      {
@@ -102,7 +102,7 @@
    "Saying the high road is the fast route, or that the low road passes through the cortex.",
    "Attributing the racing heart to the parasympathetic system, or saying the sympathetic system increases digestion."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-2",
@@ -119,7 +119,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE concepts from the Nerve Cells, Nervous System, Synapses and/or Sensation & Perception topics illustrated in this scenario.",
-    "marks": 9,
+    "marks": 7,
     "model": "The first concept is the spinal reflex involving three types of neurons. Sensory (afferent) neurons carry information from the senses to the central nervous system, for example when touching a hot surface. Interneurons, found in the centre of the spinal cord (grey matter, which is responsible for reflexes), receive this information and send commands out through motor (efferent) neurons, which carry messages from the CNS to the muscles. The second concept is how neurons code stimulus strength. An action potential only fires if stimulation passes the threshold of excitement, and under the all-or-none law it fires at full strength or not at all. Because action potentials are equal in size and speed within a neuron, a stronger stimulus is signalled by a higher frequency of firing and by more neurons firing. The third concept is the gate-control theory of pain: pain signals must pass through a 'gate' in the spinal cord, and non-pain signals from the body or brain can close the gate, which is why rubbing a sore spot reduces pain. Endorphins, inhibitory neurotransmitters involved in pain relief, also inhibit pain transmission.",
     "points": [
      {
@@ -163,7 +163,7 @@
    {
     "label": "(b)",
     "q": "Using evidence from the scenario, explain WHY Wei Jie's experience fits each concept. In your answer, explain whether his sister's claim is correct.",
-    "marks": 7,
+    "marks": 5,
     "model": "Wei Jie's hand jerked away before he was aware of pain. This fits a spinal reflex: sensory neurons from his palm sent the signal to interneurons in the spinal cord, which directly activated motor neurons to the arm muscles. The withdrawal did not need to wait for the brain; the message travelling up to the brain, where pain is consciously felt, arrived a moment later, which is why the burning sensation came after the movement. His sister is wrong that the signal was 'bigger'. By the all-or-none law, each action potential is the same size whatever the stimulus. The brief knuckle brush activated relatively few receptors for a very short time, whereas the whole palm resting on the rim activated many more sensory neurons, and the intense, longer contact made each one fire more frequently. Greater frequency and more neurons firing is how the nervous system signalled the stronger pain. Finally, when he shook and rubbed his hand the pain felt less, which fits gate-control theory: the rubbing sends non-pain touch signals that close the spinal 'gate', reducing the pain signals reaching the brain.",
     "points": [
      {
@@ -195,7 +195,7 @@
    {
     "label": "(c)",
     "q": "Suggest ONE real-life application of these concepts and explain how it would help.",
-    "marks": 4,
+    "marks": 3,
     "model": "A practical application is a short pain-management guide for parents and staff at a kindergarten, or for hawker-stall first aid. Based on gate-control theory, adults could gently rub around (not on) a minor bump or bruise, or give gentle touch, to send non-pain signals that close the spinal gate and reduce the child's pain while they comfort them. The guide would also explain that a fast withdrawal reflex is the body's automatic protection and that how much something hurts is coded by how many neurons fire and how often, so a big area of contact can hurt more even at the same temperature. However, the guide must stress a limitation: rubbing only changes the pain signal; it does not treat the injury, so a burn still needs proper first aid such as cooling, and serious injuries need medical care.",
     "points": [
      {
@@ -221,7 +221,7 @@
    "Agreeing with the sister that stronger stimuli produce bigger or faster action potentials (violates the all-or-none law).",
    "Saying the brain decided to pull the hand away first, or mixing up afferent (sensory) and efferent (motor) neurons."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-3",
@@ -235,7 +235,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE concepts from Sensation & Perception that are illustrated in this scenario.",
-    "marks": 9,
+    "marks": 7,
     "model": "The first concept is the difference between the two photoreceptors in the retina. Rods give non-colour vision, work well in dim light and are concentrated in the periphery of the retina. Cones give colour vision and sharpness, work best in bright light and are concentrated in the fovea, the central part of the retina with the sharpest focus. The second concept is monocular (pictorial) depth cues, which work with only one eye. Relative size means that an object that looks smaller than expected is assumed to be farther away. Linear perspective means parallel lines appear to converge in the distance. The third concept is perceptual set: the tendency to perceive things in a certain way because of previous experiences or expectations, so what we see depends on what we expect to see. This relates to top-down processing, where pre-existing knowledge is used to organise features into a whole, as opposed to bottom-up processing, which analyses small features to build a perception.",
     "points": [
      {
@@ -271,7 +271,7 @@
    {
     "label": "(b)",
     "q": "Using specific evidence from the scenario, explain WHY Farah's experiences fit each concept.",
-    "marks": 7,
+    "marks": 5,
     "model": "Farah can hardly tell the colours of the cars because on a dark highway there is too little light for her cones to work well, so her vision relies mainly on rods, which do not detect colour; everything looks grey. The tail light is easier to see when she looks slightly to the side because that places the image on the periphery of her retina, where rods are concentrated, rather than the fovea, which is packed with cones that work poorly in dim light. She misjudged the van because of relative size: her brain assumed the vehicle was a lorry and, since it looked smaller than a lorry should, it concluded it must be far away. The cue was misleading because her assumption about the object's real size was wrong. The rows of street lamps 'meeting' in the distance is linear perspective, a cue she uses to judge how far the road stretches. Finally, seeing a rubbish bag as a motorcyclist shows perceptual set and top-down processing: her brother's warning created an expectation, and she used that prior knowledge to interpret an ambiguous dark shape rather than building the perception from its actual features.",
     "points": [
      {
@@ -295,7 +295,7 @@
    {
     "label": "(c)",
     "q": "Suggest ONE real-life application of these concepts and explain how it would help reduce night-time accidents.",
-    "marks": 4,
+    "marks": 3,
     "model": "PLUS (the highway operator) or JPJ could add a short night-driving module to driving-school training. Learners would be taught that in dim light colour vision is poor because cones need bright light, so they should not rely on colour (for example, of a car or a sign background) to identify things, and that glancing slightly to the side can help detect faint lights because rods are in the periphery. They would also be warned that relative size can mislead when you are not sure what a vehicle is, so they should keep a longer following distance and slow down rather than speed up when distance is uncertain, and that expectations (perceptual set) can make them 'see' what they expect, so they should check ambiguous shapes before acting. This would reduce accidents caused by misjudging distance or misidentifying objects in the dark.",
     "points": [
      {
@@ -321,7 +321,7 @@
    "Saying rods are responsible for colour vision or are concentrated in the fovea.",
    "Calling relative size or linear perspective a binocular cue."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-4",
@@ -336,7 +336,7 @@
    {
     "label": "(a)",
     "q": "Explain each student's account using a DIFFERENT theory of emotion: James-Lange (Hafiz), Cannon-Bard (Mei) and Lazarus's cognitive-mediational theory (Arjun).",
-    "marks": 9,
+    "marks": 7,
     "model": "Hafiz's account fits the James-Lange theory, proposed by William James and Carl Lange. It states that a stimulus first produces bodily arousal, and the person then interprets and labels this arousal as an emotion. Hafiz's heart pounded and he walked faster first, and only after he noticed his heartbeat did he conclude he was terrified, so his emotion followed his awareness of his body. Mei's account fits the Cannon-Bard theory of Walter Cannon and Philip Bard. They argued that the physiological reaction and the emotion occur at the same time, because the thalamus sends signals to the cortex (producing the feeling) and to the sympathetic nervous system (producing arousal) simultaneously. Mei's statement that the fear and racing heart came 'at exactly the same moment' and that neither caused the other matches this. Arjun's account fits Lazarus's cognitive-mediational theory, which says a stimulus must first be appraised (interpreted), and this appraisal produces the emotion, which is followed by the bodily response. Arjun appraised the footsteps as 'just Encik Ravi', a harmless situation, so no fear arose and his heart stayed calm: the appraisal mediated between the stimulus and the emotion.",
     "points": [
      {
@@ -380,7 +380,7 @@
    {
     "label": "(b)",
     "q": "Use Schachter and Singer's cognitive arousal theory to explain why Hafiz called his pounding heart 'fear' in the car park but 'excitement' at the concert.",
-    "marks": 4,
+    "marks": 3,
     "model": "Schachter and Singer's cognitive arousal (two-factor) theory states that emotion requires two things: physical arousal AND a cognitive label for that arousal, which is based on cues in the environment. Only when both are present is the emotion experienced. In both situations Hafiz experienced similar sympathetic arousal: a pounding heart. In the car park the environmental cues were a dark, empty place late at night and unknown footsteps behind him, so he labelled the arousal as fear. At the K-pop concert the cues were music, lights and a cheering crowd, so the same kind of arousal was labelled excitement. The theory therefore explains how one bodily state can become different emotions depending on how it is labelled.",
     "points": [
      {
@@ -404,7 +404,7 @@
    {
     "label": "(c)",
     "q": "Evaluate the theories. Using evidence and criticisms from the course, which theory best explains the three students' experiences overall? Justify your conclusion.",
-    "marks": 7,
+    "marks": 5,
     "model": "The James-Lange theory fits Hafiz's description, but the evidence against it is strong. People who are paralysed, and therefore receive less feedback from the body, still report feeling emotions as strongly as before, and people with pure autonomic failure experience the same emotions, only less intensely. This suggests bodily arousal may intensify emotion but is not its only cause. Cannon criticised James-Lange by arguing that bodily changes are not distinct enough to tell emotions apart. However, later research weakens this point: sadness, anger and fear raise heart rate more than disgust, and anger differs from fear on vascular measures, so there are some physical differences between emotions. Cannon-Bard is also criticised because the vagus nerve sends feedback from the body to the brain, so the body and the experience of emotion are not completely independent as the theory claims. The case that the other theories cannot explain is Arjun: he heard the same footsteps but felt no fear, because of how he interpreted them. Lazarus's appraisal theory, and Schachter and Singer's labelling, explain this, and also explain Hafiz's different labels at the concert and car park. Overall, a cognitive account in which appraisal or interpretation shapes the emotion fits all three students best, while accepting the James-Lange insight that bodily arousal (and feedback, as in the facial feedback hypothesis) can influence how intense the emotion feels. No single theory explains everything.",
     "points": [
      {
@@ -442,7 +442,7 @@
    "Reversing the James-Lange order (emotion first, then the body) or saying Cannon-Bard claims arousal causes the emotion.",
    "Evaluating with opinions only (e.g. 'this theory makes more sense') instead of citing course evidence such as paralysed patients or pure autonomic failure."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-5",
@@ -456,7 +456,7 @@
    {
     "label": "(a)",
     "q": "Explain Daniel's climbing using (i) the instinct approach and (ii) drive-reduction theory.",
-    "marks": 6,
+    "marks": 5,
     "model": "The instinct approach views instincts as biologically determined, innate patterns of behaviour found in both people and animals, and early theorists such as McDougall (1908) proposed that people are governed by instincts such as curiosity, flight, acquisition and aggression. From this view, Daniel's risk-taking would be an inherited instinct, similar to his mother's claim that boys 'have risk-taking in their blood'. Drive-reduction theory states that behaviour comes from internal drives. A need is a requirement for something essential for survival, and a drive is the tension and arousal caused by that need; the drive motivates action that satisfies the need and reduces tension. Drives can be primary (survival needs such as hunger and thirst) or acquired, learned through experience (such as the need for money or social approval). Applied to Daniel, the theory struggles: he is not reducing a primary drive (he even forgets to eat or drink), and climbing increases rather than reduces his tension and arousal. At most, it could argue that climbing now satisfies an acquired drive for money or approval since the sponsorship.",
     "points": [
      {
@@ -488,7 +488,7 @@
    {
     "label": "(b)",
     "q": "Explain Daniel's climbing using (i) arousal theory and (ii) the incentive approach.",
-    "marks": 6,
+    "marks": 4,
     "model": "Arousal theory proposes that each person has an optimal level of tension or arousal and maintains it by increasing or decreasing stimulation. Sensation seekers need more arousal than others. For example, the free-solo climber Alex Honnold's amygdala responded less to fear images, suggesting he needs stronger stimulation to feel aroused. Daniel feels restless and bored on calm weekdays because his arousal is below his optimal level; climbing harder, more exposed routes raises his arousal, and he feels 'completely alive'. His brother, who finds climbing terrifying, has a lower optimal level. The incentive approach says behaviour is a response to an external stimulus and its rewards: incentives attract or lure people into action, and they work independently of need or arousal. The RM800 monthly sponsorship is an incentive, and the fact that Daniel now climbs on extra days when he has filming to do shows the external reward is pulling him into more climbing.",
     "points": [
      {
@@ -520,7 +520,7 @@
    {
     "label": "(c)",
     "q": "Evaluate the four explanations. Which best explains Daniel's behaviour, and why? Use criticisms and evidence from the course.",
-    "marks": 8,
+    "marks": 6,
     "model": "The instinct approach is weak here. Its main criticism is that it does not explain why instincts exist; saying Daniel climbs because of a 'risk instinct' simply renames the behaviour. It also cannot explain why his brother, raised in the same family, finds climbing terrifying. Its one strength is showing that some behaviour may be hereditary. Drive-reduction theory fits poorly because of its known limits: homeostasis, the body's tendency to maintain a steady state, cannot explain why people eat when not hungry or why some people seek more arousal rather than less. Daniel is a clear case of the second limit, deliberately seeking tension. Arousal theory fits best for the origin and core of his behaviour: it explains his weekday restlessness, his choice of increasingly exposed routes and the difference between him and his brother as individual differences in optimal arousal, which is supported by evidence such as Honnold's reduced amygdala response. The incentive approach explains only the recent increase in climbing frequency, not why he started; he climbed for six years before any money, so his motivation was originally intrinsic (the act itself was rewarding), with extrinsic motivation added later. Overall, arousal theory is the best primary explanation, supplemented by the incentive approach, matching the modern view that behaviour reflects both the 'push' of internal factors and the 'pull' of external rewards.",
     "points": [
      {
@@ -562,7 +562,7 @@
    "Claiming drive-reduction theory explains thrill-seeking because climbing 'reduces boredom'; the theory is about reducing tension from biological or acquired needs, and Daniel increases tension.",
    "Treating incentives and intrinsic motivation as the same thing; the sponsorship is an external (extrinsic) reward."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-6",
@@ -578,7 +578,7 @@
    {
     "label": "(a)",
     "q": "Explain Mei Ling's fear from FOUR modern perspectives: behavioural, psychodynamic, biopsychological and evolutionary. Use evidence from the scenario for each.",
-    "marks": 12,
+    "marks": 9,
     "model": "The behavioural perspective focuses on observable behaviour and how it is learned. Behaviourism, proposed by Watson and based on Pavlov's finding that reflexes can be conditioned, holds that phobias are learned. In the Little Albert case study, a baby was taught to fear a white rat in this way. Similarly, Mei Ling's fear began when dogs were paired with a sudden, frightening event (the loud barking and falling), and her detours are observable avoidance behaviour that has continued since. The psychodynamic perspective, the modern version of Freud's psychoanalysis, stresses the unconscious mind and the importance of early childhood experiences, though modern theorists such as Jung, Anna Freud and Erikson focus on the development of the self and motives behind behaviour rather than sexual motivations. The counsellor's idea that the fear reflects something 'pushed out of your mind' from childhood reflects this view: the fear is a sign of unconscious material. The biopsychological perspective explains behaviour through biological events such as nervous system activity, hormones and genes. Her racing heart reflects sympathetic arousal, and the amygdala, which is involved in fear responses and fear memory, can be triggered through the fast low road before conscious awareness. This explains why she 'knows' dogs are harmless but her body reacts first. Her mother's fear could also suggest a genetic influence. The evolutionary perspective explains universal mental characteristics as having adaptive or survival value; universal fears are one example. Her classmate's comment reflects this: ancestors who feared animals that bite were more likely to survive.",
     "points": [
      {
@@ -634,7 +634,7 @@
    {
     "label": "(b)",
     "q": "Evaluate the four explanations. Which perspective (or combination) explains Mei Ling's case best, and why?",
-    "marks": 8,
+    "marks": 6,
     "model": "The behavioural explanation fits the case strongly because there is a clear learning event: at age 6, dogs were paired with a frightening experience, and the fear spread to all dogs, much like Little Albert's fear. It also explains her mother's role, since watching her mother avoid dogs could teach the same fear, and it deals with observable, measurable behaviour, in line with the scientific approach. The biopsychological explanation adds the mechanism that behaviourism alone does not: why knowing dogs are harmless does not stop the fear. Because the low road to the amygdala is fast and subcortical, her body reacts before the slower high road (her conscious knowledge) can take control. The psychodynamic explanation is the weakest here: a hidden unconscious conflict is difficult to observe or test, and there is a simpler, observable explanation (the dog attack). The evolutionary perspective explains why dogs are an easy target for fear in general, but it cannot explain why Mei Ling in particular is afraid while many people love dogs, or why she fears even small dogs on Instagram. Her mother's fear is also ambiguous: it could be genetic (biopsychological) or learned by observation (behavioural/sociocultural), showing the perspectives overlap. Overall, a combination of the behavioural perspective (how the fear was acquired) and the biopsychological perspective (how it operates in the body) explains the case best, consistent with the course point that no single perspective explains all behaviour.",
     "points": [
      {
@@ -668,7 +668,7 @@
    "Describing the psychodynamic perspective as identical to Freud's original focus on sexual urges, ignoring the modern focus on self and motives.",
    "Explaining every perspective in general terms without tying each one to a specific detail in the scenario (the barking dog, the counsellor, the racing heart, the classmate's comment)."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-7",
@@ -684,7 +684,7 @@
    {
     "label": "(a)",
     "q": "Analyse the students' problem using at least TWO course concepts.",
-    "marks": 6,
+    "marks": 5,
     "model": "The Yerkes-Dodson law states that performance is best at moderate arousal and gets worse when arousal is too low or too high, and that the best level depends on the task: easy tasks are done best at high-moderate arousal, while difficult tasks are done best at low-moderate arousal. The trial Additional Mathematics paper was difficult and high-stakes, and the students' arousal was far too high, so performance collapsed and they 'blanked out'. On the easy quiz the opposite happened: arousal was too low (they were bored), so they rushed and made careless mistakes. Their pounding hearts, sweaty hands and shallow breathing are signs of sympathetic nervous system arousal, the fight-or-flight response. Lazarus's cognitive-mediational theory explains where this arousal came from: a stimulus must be appraised first, and the appraisal produces the emotion and then the bodily response. Thoughts such as 'my whole future is over' are threatening appraisals of the exam, which produce fear and strong arousal.",
     "points": [
      {
@@ -716,7 +716,7 @@
    {
     "label": "(b)",
     "q": "Design an eight-week intervention using the morning homeroom slots. Describe at least THREE steps and justify each with course principles.",
-    "marks": 10,
+    "marks": 7,
     "model": "Step 1, reappraisal training (weeks 1 to 8): students learn to catch catastrophic thoughts and rewrite them, for example changing 'If I fail, my future is over' to 'This is one paper; my racing heart means my body is getting ready to focus.' This is justified by Lazarus's theory, since changing the appraisal changes the emotion and bodily response that follow, and by research showing reappraisal involves the lateral orbitofrontal cortex and lowers amygdala activity. Step 2, slow-breathing practice (daily, five minutes, then before each paper): slow, deep breathing helps the parasympathetic nervous system, which restores the body after arousal by lowering heart rate, to bring arousal down from 'too high' to low-moderate. Step 3, matching arousal to the task: hard past-year papers are practised under timed but supportive conditions so students learn to work at a calmer, low-moderate arousal, while easy quizzes are made more challenging (for example, a speed target or a small team competition) to raise arousal from bored to high-moderate. This applies the Yerkes-Dodson law directly. Step 4, a growth-mindset session: using Dweck's self-theory, students learn that intelligence is changeable, which is linked to an internal locus of control and higher achievement motivation, so mistakes become signals to practise rather than proof they are 'not a maths person', reducing the threat in each wrong answer. Finally, students are taught a quick in-exam distraction strategy: if they freeze, move to another question for a minute. Distraction is a regulation strategy linked to the anterior cingulate cortex, which also lowers amygdala activity.",
     "points": [
      {
@@ -764,7 +764,7 @@
    {
     "label": "(c)",
     "q": "Identify ONE realistic problem with your intervention, explain it using course concepts, and suggest how to deal with it and how Puan Rozita would know whether the programme worked.",
-    "marks": 4,
+    "marks": 3,
     "model": "One problem is that some students may overcorrect and become too relaxed. According to the Yerkes-Dodson law, arousal that is too low also harms performance, so a student who treats SPM like the easy quiz might become careless again. To deal with this, the aim of the programme should be explained as reaching moderate arousal, not zero arousal, and students should practise noticing their own level (for example, rating their arousal from 1 to 10 before a paper) and use breathing only when it is too high. To check whether it worked, Puan Rozita could compare the students' scores and self-rated arousal on timed mock papers before and after the programme, ideally against a class that did not take part, following the scientific approach of testing a hypothesis rather than relying on impressions.",
     "points": [
      {
@@ -790,7 +790,7 @@
    "Aiming to remove all arousal; the Yerkes-Dodson law says moderate arousal is best, and too little arousal also harms performance.",
    "Listing generic tips (sleep well, study harder) without justifying each step with a named course concept."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-8",
@@ -806,7 +806,7 @@
    {
     "label": "(a)",
     "q": "Explain the biological AND social/psychological factors behind the residents' eating pattern.",
-    "marks": 6,
+    "marks": 5,
     "model": "Biologically, hunger is regulated by hormones from the pancreas. Insulin lowers blood glucose and glucagon raises it. When students skip lunch, blood glucose falls over the day. The hypothalamus plays a key role: the lateral hypothalamus influences the start of eating when insulin rises, while the ventromedial hypothalamus may stop eating when glucose levels rise. Leptin, a hormone from fat cells, signals the hypothalamus that there is 'enough food', reducing appetite and increasing fullness. Eating very quickly while distracted may mean students finish a large meal before these fullness signals have a chance to act, leaving them uncomfortably full. Psychologically and socially, hunger is also shaped by social cues and conventions, so students order food when friends do, and food can be used as comfort or escape, which explains stress eating. Simply anticipating food can trigger an insulin response, so sitting next to the vending machine produces cravings. This also fits the incentive approach: the snacks act as external incentives that pull students into eating independently of real need.",
     "points": [
      {
@@ -838,7 +838,7 @@
    {
     "label": "(b)",
     "q": "Design a four-week programme with at least FOUR steps, justifying each step with course concepts.",
-    "marks": 10,
+    "marks": 7,
     "model": "Step 1, regular meals: the committee works with the cafeteria to offer a quick 'grab-and-go' lunch pack between classes. Eating regularly keeps blood glucose more stable through insulin and glucagon, so students do not reach midnight extremely hungry and overeat. Step 2, change the environment: move the vending machine out of the study lounge and replace it with a fruit and water station. Since the anticipation of food can trigger an insulin response and snacks act as incentives that pull people to eat regardless of need, removing the cue should reduce cravings. Step 3, change the social norm: create 'healthy supper' study groups where floor-mates share a lighter supper together at a set time. Because eating is strongly shaped by social cues and conventions, using the group's influence should help. Linking this to self-determination theory, students choose the menu themselves (autonomy) and do it with friends (relatedness), which supports intrinsic motivation. Step 4, alternative stress coping: when assignment stress hits, students are encouraged to take a ten-minute walk or exercise class instead of eating, since food is often used as comfort or escape, and exercise also helps offset increases in the weight set point. Step 5, mindful eating education: a short talk explains that leptin signals fullness to the hypothalamus; students practise eating slowly without phones so they notice fullness before overeating.",
     "points": [
      {
@@ -886,7 +886,7 @@
    {
     "label": "(c)",
     "q": "Identify ONE realistic problem the programme might face, explain it using course concepts, and suggest a solution. Include one ethical consideration for the committee's data collection.",
-    "marks": 4,
+    "marks": 3,
     "model": "A realistic problem is that students may lose motivation after the first week if the programme feels imposed. According to self-determination theory, when people feel controlled rather than autonomous, intrinsic motivation drops, and students may simply walk to the convenience store instead. The solution is to let residents help design the programme, for example voting on the fruit station items and choosing supper-group menus, which supports autonomy and relatedness. Another expected problem is that body weight changes slowly, because the body tries to maintain its weight set point and people differ in metabolism, so the committee should measure energy, concentration and eating habits rather than weight. Ethically, if the committee collects survey data on eating, it must obtain informed consent, allow students to withdraw at any time and keep their data confidential.",
     "points": [
      {
@@ -912,7 +912,7 @@
    "Swapping the roles of the hypothalamus areas (the lateral hypothalamus starts eating; damage to the ventromedial hypothalamus leads to overeating).",
    "Saying insulin raises blood glucose; insulin lowers it and glucagon raises it."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-9",
@@ -929,7 +929,7 @@
    {
     "label": "(a)",
     "q": "Using your knowledge of the brain and the visual pathway, explain which areas are likely to be damaged and why each symptom points to that area.",
-    "marks": 8,
+    "marks": 6,
     "model": "Encik Rahman's symptoms all point to damage in the left hemisphere. First, the weakness in his right arm and leg indicates damage to the left motor cortex in the frontal lobe, because each hemisphere controls the opposite (contralateral) side of the body. Second, his speech is slow, effortful and broken ('Nasi... want... nasi') while his understanding is intact. This is Broca's aphasia, caused by damage to Broca's area in the left frontal lobe, which is responsible for fluent speech production. It is not Wernicke's aphasia, in which a person speaks smoothly but without coherent meaning and has trouble understanding word meaning; since he understands and follows instructions, Wernicke's area in the left temporal lobe appears to be spared. Third, losing the right half of his visual field in both eyes suggests damage to the left occipital lobe (visual cortex), because the visual pathway is contralateral: the right visual field is processed by the left visual cortex. Together, the motor, speech and visual symptoms suggest a stroke affecting the left frontal and occipital regions.",
     "points": [
      {
@@ -969,7 +969,7 @@
    {
     "label": "(b)",
     "q": "Answer his daughter's question. Use your knowledge of nerve cells to explain why his arm nerve recovered but brain damage may not recover in the same way.",
-    "marks": 6,
+    "marks": 5,
     "model": "No, his brain is unlikely to heal in the same way. His forearm nerve is part of the peripheral nervous system, while his brain is part of the central nervous system, and their support cells differ. Many axons are coated in a myelin sheath, a fatty layer that insulates, protects and speeds up neural impulses by allowing saltatory conduction, where the action potential jumps from one node of Ranvier to the next. In the PNS, the myelin is built by Schwann cells, which can help axons reconnect and repair themselves if damaged; this explains why feeling returned to his hand over several months. In the CNS, myelin is built by oligodendrocytes, and damage there is more likely to be permanent. After the stroke, glial cells such as microglia and astrocytes remove waste from dead neurons, but this clean-up does not replace them. Where neurons or myelin are lost, impulses may be slowed or stopped, which is why some of his difficulties may last, although other skills may be relearned with rehabilitation.",
     "points": [
      {
@@ -1001,7 +1001,7 @@
    {
     "label": "(c)",
     "q": "Recommend a suitable brain-imaging method for (i) the urgent hospital scan and (ii) the research study, and explain TWO ethical safeguards the research team must follow with Encik Rahman.",
-    "marks": 6,
+    "marks": 4,
     "model": "For the urgent hospital scan, a CT scan is suitable. CT uses computer-controlled X-rays and is good at detecting tumours, injuries and abnormal structure, such as bleeding, and it can be used even if a patient has metal in the body, which matters when doctors have little time to check. For the research study, fMRI is the best choice because it maps brain function rather than just structure: it tracks blood oxygenation, where more oxygen indicates more activity, and gives clear detail, so researchers can see which areas are active while he tries to name pictures. Ethically, the team needs an institutional review board, such as a university ethics committee, to approve the study, and they must obtain informed consent. Because of his aphasia, they must make sure he truly understands the study, for example using simple written information and yes/no checks, rather than assuming consent from a nod. He must also be told he can withdraw at any time without affecting his treatment, his data must be kept confidential, and he must be debriefed afterwards.",
     "points": [
      {
@@ -1035,7 +1035,7 @@
    "Saying the left hemisphere controls the left side of the body, or that his right visual field loss comes from the right occipital lobe.",
    "Confusing Broca's aphasia (understands but cannot speak fluently) with Wernicke's aphasia (fluent but meaningless speech)."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "ea-10",
@@ -1052,7 +1052,7 @@
    {
     "label": "(a)",
     "q": "Explain why the psychologist referred Priya to a psychiatrist, and how the two professionals could work together.",
-    "marks": 4,
+    "marks": 3,
     "model": "A psychologist holds a doctorate (such as a Ph.D. or Psy.D.), must be licensed, and works on behaviour and mental processes, for example through assessment and therapy, but typically does not prescribe medication. A psychiatrist is a medical doctor who specialises in the diagnosis and treatment of psychological disorders and can prescribe medication. Because the psychologist judged that Priya's symptoms might benefit from medication, she was referred to the psychiatrist, the professional allowed to prescribe it. The two can work together: the psychiatrist manages the medication and its effects, while the psychologist provides therapy, for example helping her change unhelpful thinking patterns. This reflects the idea that no single perspective explains all behaviour, combining biological and psychological approaches.",
     "points": [
      {
@@ -1076,7 +1076,7 @@
    {
     "label": "(b)",
     "q": "Explain how normal neurotransmission works at the synapse, and how SSRIs and MAOIs each change it. Link to Priya's symptoms.",
-    "marks": 7,
+    "marks": 5,
     "model": "In normal neurotransmission, an action potential reaches the axon terminal and causes calcium to enter. This releases neurotransmitter from synaptic vesicles into the synaptic cleft by exocytosis. The neurotransmitter crosses the cleft and binds to receptor sites on the postsynaptic neuron, which are shaped to fit only certain neurotransmitters. It must then separate from the receptors so the next signal can occur. It is removed either by reuptake, when it is taken back into the presynaptic neuron, or by enzymatic degradation, when an enzyme such as monoamine oxidase (MAO) changes its structure so it can no longer act. An SSRI blocks the reuptake of serotonin, so more serotonin stays in the synapse and can keep acting on receptors. An MAOI blocks monoamine oxidase, so less neurotransmitter is broken down. Because MAO breaks down serotonin, dopamine and norepinephrine, MAOIs affect several neurotransmitters, making them broader in action than SSRIs, which target serotonin. Both increase the effect of the neurotransmitter, acting in an agonist-like way. This is relevant to Priya because serotonin is involved in sleep, mood, anxiety and appetite, the exact areas where she has symptoms.",
     "points": [
      {
@@ -1112,7 +1112,7 @@
    {
     "label": "(c)",
     "q": "Explain the uncle's symptoms, and why the cousin's antipsychotic medication might produce movements that 'look like Uncle's'.",
-    "marks": 5,
+    "marks": 4,
     "model": "Dopamine is involved in the control of movement and in pleasure. The substantia nigra, in the midbrain tegmentum, gives rise to the dopamine pathway involved in readiness to move, and the basal ganglia are mainly involved in motor control. Parkinson's disease is linked to too little dopamine in certain areas, which explains the uncle's tremor and slow, stiff movement. Schizophrenia, by contrast, is linked to too much dopamine in other areas, so antipsychotic drugs act as dopamine antagonists: they block or reduce the cell's response to dopamine. However, if the drug also reduces dopamine's effect in the movement pathways, the cousin is left with a shortage of dopamine signalling similar to Parkinson's disease. This is why his stiffness and slowed movements resemble his uncle's, even though the cause is a drug rather than the disease.",
     "points": [
      {
@@ -1140,7 +1140,7 @@
    {
     "label": "(d)",
     "q": "Evaluate the social-media claim that SSRIs 'make neurons fire bigger, stronger signals', and suggest how Priya could approach such claims in future.",
-    "marks": 4,
+    "marks": 3,
     "model": "The claim is incorrect. Under the all-or-none law, an action potential fires at full strength or not at all, and action potentials are equal in size and speed within a neuron, so no drug makes them 'bigger'. Signal strength is coded by the frequency of firing and the number of neurons firing. SSRIs act at the synapse, not on the size of the action potential: by leaving more serotonin in the cleft, they change the postsynaptic effects (the balance of EPSPs and IPSPs), and therefore how likely or how often the next neuron fires. In future, Priya could apply critical thinking, making reasoned judgments about claims, by checking whether a claim fits established knowledge, looking for reliable sources, and asking her psychiatrist rather than trusting social-media posts.",
     "points": [
      {
@@ -1166,7 +1166,7 @@
    "Saying SSRIs increase serotonin production; they block reuptake, so existing serotonin stays longer in the synapse.",
    "Describing antipsychotics as dopamine agonists, or saying Parkinson's is caused by too much dopamine."
   ],
-  "total": 20
+  "total": 15
  },
  {
   "id": "e11",
@@ -1180,7 +1180,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE classical conditioning concepts illustrated in Jia Hui's experience.",
-    "marks": 8,
+    "marks": 6,
     "model": "Conditioned taste aversion: a nausea/aversive response to a particular taste because that taste was followed by nausea; it forms after only ONE pairing, unlike most classical conditioning. Biological preparedness: animals (including humans) are prepared to learn taste-nausea links quickly, even with a long delay, because avoiding poisonous food has survival value. Stimulus generalisation vs discrimination: responding to stimuli similar to the original CS (generalisation), but not to a similar stimulus that has never been paired with the UCS (discrimination). Extinction and spontaneous recovery: the CR weakens when the CS is repeatedly presented without the UCS; after extinction the CR can reappear (spontaneous recovery), showing learning is relatively permanent.",
     "points": [
      {
@@ -1204,7 +1204,7 @@
    {
     "label": "(b)",
     "q": "Analyse why Jia Hui's behaviour fits each concept you identified, labelling the NS, UCS, UCR, CS and CR and using specific evidence from the scenario.",
-    "marks": 7,
+    "marks": 5,
     "model": "Labels: gula melaka taste/smell was the NS (dozens of earlier cendols, no nausea); food poisoning/bacteria = UCS; vomiting/nausea = UCR; after pairing, gula melaka = CS and queasiness at its smell = CR. Taste aversion + preparedness: only ONE pairing was needed, and the nausea came about three hours later, breaking the usual principle that CS and UCS must be only seconds apart; preparedness explains why the brain still linked them. Generalisation/discrimination: queasy at kuih lopes and onde-onde (similar palm-sugar syrup) = generalisation; no reaction to white sugar in coffee = discrimination, as plain sugar was never paired with the poisoning. Extinction: mother's weekly spoonfuls of pudding presented the CS repeatedly with NO UCS (nothing bad happened), so by semester's end she ate a whole bowl with no nausea. Spontaneous recovery: six months later the cendol cart in Melaka brought back queasiness; it was weaker and faded in minutes, typical of a recovered response after extinction.",
     "points": [
      {
@@ -1232,7 +1232,7 @@
    {
     "label": "(c)",
     "q": "Apply ONE of these concepts to a real-life situation outside this scenario, explaining how it could be used or managed.",
-    "marks": 5,
+    "marks": 4,
     "model": "Names a valid application, e.g. patients having chemotherapy (which causes nausea) can develop aversions to foods eaten before treatment; or using extinction in exposure-based treatment of a conditioned fear. Explains the mechanism accurately: e.g. avoid giving a favourite food just before treatment so it does not become a CS for nausea; or present the feared CS repeatedly without the UCS. Anticipates a limit: e.g. spontaneous recovery means the fear/aversion may return, so occasional 'booster' exposure sessions are needed (link to Jia Hui's Melaka episode).",
     "points": [
      {
@@ -1251,7 +1251,7 @@
    }
   ],
   "tips": "Use PEEL for each concept: name the concept, define it, point to the exact scenario detail (one night, three-hour delay, kuih lopes vs coffee sugar, weekly pudding, Melaka cart), then link back to classical conditioning. Label all five elements (NS, UCS, UCR, CS, CR) explicitly; examiners reward correct labelling. Higher marks go to answers that note how taste aversion breaks the normal timing rule.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e12",
@@ -1265,7 +1265,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE memory concepts that help account for Kumar's exam performance.",
-    "marks": 8,
+    "marks": 6,
     "model": "Serial position effect: information at the beginning (primacy) and end (recency) of a list is remembered better than the middle. Massed vs distributed practice: cramming (massed) gives poorer retrieval than spaced sessions; linked to Ebbinghaus's forgetting curve, where forgetting is fastest soon after learning then tapers. Recall vs recognition: recall uses few external cues and is prone to retrieval failure such as the tip-of-the-tongue (TOT) phenomenon; recognition matches information to what is stored and is easier. Encoding specificity (context-dependent memory) OR rote rehearsal vs elaborative rehearsal OR retroactive interference (credit any one, correctly explained, as the third concept if one of the above is not used).",
     "points": [
      {
@@ -1289,7 +1289,7 @@
    {
     "label": "(b)",
     "q": "Analyse why Kumar's experience fits each concept, using specific evidence from the scenario.",
-    "marks": 7,
+    "marks": 5,
     "model": "Serial position: first chapter (Intro) and last chapter (Language & Thought) recalled, middle chapters (Nerve Cells, Synapses, Memory) a blur, because he read all 14 chapters in order in one long list. Massed practice/forgetting curve: one 18-hour session (9 a.m.-3 a.m.) two days before the exam, and almost nothing left two weeks later, matching rapid forgetting without spaced review. Recall vs recognition: 'starts with T' but can't produce it = TOT/retrieval failure in recall; picking 'Tolman' instantly from MCQ options = recognition, showing the memory was stored but lacked retrieval cues. Further evidence: repeating terms 'over and over' is rote/maintenance rehearsal (shallow processing), and/or bedroom + lo-fi music context missing in the exam hall (context-dependent encoding specificity), and/or Sunday's Spanish (newer) interfering with Saturday's psychology (retroactive interference).",
     "points": [
      {
@@ -1313,7 +1313,7 @@
    {
     "label": "(c)",
     "q": "Apply these concepts to recommend how Kumar should prepare for his next exam, justifying each recommendation.",
-    "marks": 5,
+    "marks": 4,
     "model": "Distributed practice: spread study over several weeks with spaced reviews to counter the steep early drop of the forgetting curve. Elaborative rehearsal / deeper (semantic) processing, e.g. linking concepts to own examples, so more retrieval cues are stored and recall (not only recognition) improves. Counter serial position (vary chapter order / give extra time to middle chapters) or reduce interference (avoid learning similar new material just before the exam) or practise in exam-like conditions.",
     "points": [
      {
@@ -1332,7 +1332,7 @@
    }
   ],
   "tips": "Pick the three concepts with the strongest evidence and keep the same three across parts (a) and (b), so your answer reads as one argument. In (b) quote the detail (e.g. 'starts with T' vs picking 'Tolman') and explain the mechanism, not just the label. In (c), tie each tip back to a named concept.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e13",
@@ -1346,7 +1346,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE concepts about neurons and neural transmission illustrated in this scenario.",
-    "marks": 8,
+    "marks": 6,
     "model": "Myelin sheath: fatty coating on the axon that insulates, protects and speeds up neural impulses. Nodes of Ranvier and saltatory conduction: the action potential is regenerated at unmyelinated gaps and 'jumps' from node to node, which makes conduction fast. Oligodendrocytes vs Schwann cells: both form myelin; oligodendrocytes (CNS) are more likely to be permanently damaged, Schwann cells (PNS) can repair and reconnect. All-or-none law and coding of stimulus strength: an action potential fires fully or not at all; intensity is coded by firing frequency and number of neurons firing, not by bigger impulses.",
     "points": [
      {
@@ -1370,7 +1370,7 @@
    {
     "label": "(b)",
     "q": "Analyse how each concept explains Farah's symptoms and the doctor's comments, using evidence from the scenario.",
-    "marks": 7,
+    "marks": 5,
     "model": "Damage to the 'fatty coating' = loss of myelin, so impulses are no longer insulated ('leaking') and saltatory conduction between nodes fails, slowing signals: this is why her hand moves 'a split second late'. Numbness/tingling: poorly conducted signals in sensory (afferent) neurons may fail to reach threshold or arrive distorted; the slow hand involves motor (efferent) neurons from CNS to muscles. Her damage is in the brain and spinal cord (CNS), where myelin is made by oligodendrocytes that are more likely to be permanently damaged; the cousin's forearm nerve is in the PNS, where Schwann cells can repair, explaining his recovery within a year. The firm press did not create a 'bigger electric shock': by the all-or-none law each action potential is the same size; the stronger feeling comes from higher firing frequency ('more often') and more neurons firing ('more cells'), exactly as the doctor said.",
     "points": [
      {
@@ -1394,7 +1394,7 @@
    {
     "label": "(c)",
     "q": "Apply your understanding of neural conduction to ONE practical implication for Farah's daily life or care.",
-    "marks": 5,
+    "marks": 4,
     "model": "Identifies a relevant implication, e.g. slower reaction time when driving (braking), handling hot drinks, or typing at work as an accountant. Explains it through the concept: demyelinated axons conduct slowly, so the delay between deciding and moving (motor) or feeling (sensory) is longer. Suggests a sensible adjustment, e.g. extra following distance, safety checks, regular neurological monitoring, since CNS damage may not self-repair.",
     "points": [
      {
@@ -1413,7 +1413,7 @@
    }
   ],
   "tips": "Structure each paragraph as concept → mechanism → scenario evidence. The strongest answers use the doctor's exact words ('leaking', 'more often, and from more cells') and the CNS/PNS contrast with the cousin. Avoid saying stronger stimuli make 'bigger' action potentials, which is the misconception the question is testing.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e14",
@@ -1428,7 +1428,7 @@
    {
     "label": "(a)",
     "q": "Explain Arif's sudden navigation skill using TWO cognitive learning theories: Tolman's latent learning and Bandura's observational learning. Support each with evidence from the scenario.",
-    "marks": 8,
+    "marks": 6,
     "model": "Latent learning: learning that remains hidden until there is a reason/reward to show it; Arif rode the route for a year without reward or need, then performed perfectly once dinner choice was offered. Link to Tolman & Honzik (1930): like Group 2 rats, whose errors dropped immediately after the first reward on Day 11, Arif must have formed a cognitive map earlier; 'I never needed to show it before'. Observational learning: learning by watching a model; Arif watched his father take the shortcut from the front seat, and the father was rewarded (saved ten minutes, praised himself 'Clever, right?'). Bandura's four elements and the learning/performance distinction: attention (front seat), retention (remembered the route), reproduction (could direct turns), motivation (dinner reward) — learning occurred earlier but was only performed when motivated.",
     "points": [
      {
@@ -1452,7 +1452,7 @@
    {
     "label": "(b)",
     "q": "Explain how a strict operant conditioning (Skinner/Thorndike) account would try to explain Arif's behaviour, and identify its main limitation here.",
-    "marks": 5,
+    "marks": 4,
     "model": "Operant account: behaviour is learned through consequences; reinforced responses are repeated (law of effect, Skinner box). It would point to the dinner choice and the planned RM2 as positive reinforcement that increases navigating in future. Limitation: Arif had NEVER performed or been reinforced for navigating before, yet was correct first time; operant conditioning cannot explain correct performance without prior reinforced responses or shaping, so reinforcement explains performance, not the learning itself.",
     "points": [
      {
@@ -1472,7 +1472,7 @@
    {
     "label": "(c)",
     "q": "Evaluate which theory best explains Arif's case, and predict the effect of the RM2 plan using concepts from both chapters.",
-    "marks": 7,
+    "marks": 5,
     "model": "Judgement: a cognitive account (latent and/or observational learning) fits best, because the knowledge existed before any reward; the reward only triggered performance. Weighs latent vs observational: the general route fits latent learning (passive exposure, cognitive map), while the specific shortcut is better explained by observational learning (copying a rewarded model); a strong answer says both contributed. Uses evidence/criticism: cognitive theorists showed behaviourism ignored mental events (Tolman's maze, Bobo doll model-rewarded studies show consequences to the model affect imitation). Prediction for RM2: as continuous positive reinforcement it will increase navigating, but responses on continuous reinforcement extinguish quickly if payment stops; partial (e.g. variable ratio) reinforcement would be more resistant to extinction.",
     "points": [
      {
@@ -1495,7 +1495,7 @@
    }
   ],
   "tips": "Treat it as a debate: present each theory with its key study and the scenario evidence, then make a clear judgement. Distinguish learning from performance; that is the hinge of the whole case. Top answers recognise that more than one theory can explain different parts (route vs shortcut).",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e15",
@@ -1509,7 +1509,7 @@
    {
     "label": "(a)",
     "q": "Explain how the theory of linguistic relativity (Sapir-Whorf) could account for the father's view, using evidence from the scenario.",
-    "marks": 6,
+    "marks": 5,
     "model": "Linguistic relativity: the language a person speaks controls/shapes their thoughts and concepts. Mandarin forces a distinction between paternal (tanggē, same surname) and maternal (biaogē) cousins, so Mei Xin has built separate concepts and answers the surname question immediately. Sophie's single label 'cousin' gives no such category, so she cannot answer; this parallels Gelman & Markman (1986), where a label ('blackbird') shaped children's inferences more than appearance.",
     "points": [
      {
@@ -1529,7 +1529,7 @@
    {
     "label": "(b)",
     "q": "Explain how cognitive universalism and Piaget's view of language and thought could account for the mother's view, using evidence from the scenario.",
-    "marks": 6,
+    "marks": 4,
     "model": "Cognitive universalism: concepts are universal and shape language, rather than language shaping concepts. Piaget: concepts develop first, then language (contrast Vygotsky: language first, then concepts); the mother's 'understand first, then learn labels' is Piagetian. Evidence: both girls sorted and recognised blue and green shades almost identically despite Hokkien's single blue/green word, like the Dani (two colour words) perceiving colour like English speakers.",
     "points": [
      {
@@ -1549,7 +1549,7 @@
    {
     "label": "(c)",
     "q": "Evaluate which view best explains Mei Xin's case, using research evidence from the chapter. Support the neighbour's claim that it is 'more complicated'.",
-    "marks": 8,
+    "marks": 6,
     "model": "Perception: colour results support cognitive universalism; basic perception does not appear to be controlled by vocabulary (Dani; the Inuit 'many words for snow' claim turned out false). Higher-level concepts: the cousin/surname result supports a weaker relativity; as Gelman & Markman suggest, language may shape higher-level concepts and inferences rather than perception. Balanced judgement: findings are mixed, so neither parent is fully right; the evidence suggests a two-way relationship, with language influencing some categories while universal concepts shape others. Critical point: e.g. Sophie could understand paternal vs maternal cousins if explained, so language makes some distinctions easier/faster rather than impossible; or Vygotsky's view that language helps build concepts adds a developmental angle.",
     "points": [
      {
@@ -1572,7 +1572,7 @@
    }
   ],
   "tips": "Use one paragraph per theory, each with a named study and a scenario detail, then a separate evaluation paragraph. Separate perception (colours) from higher-level concepts (kinship); this distinction earns the evaluation marks. End with a clear, qualified judgement rather than 'both are right'.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e16",
@@ -1586,7 +1586,7 @@
    {
     "label": "(a)",
     "q": "Analyse what is currently maintaining Daniel's off-task behaviour and why the punishment used last month backfired.",
-    "marks": 6,
+    "marks": 5,
     "model": "Tutor attention after wandering/chatting acts as positive reinforcement (adds a pleasant stimulus), increasing off-task behaviour; finishing a worksheet gets no reinforcement, so on-task work is weakened. Escape from hard worksheets may also negatively reinforce wandering off (removing an unpleasant task). Severe punishment problems: shouting + standing outside led to avoidance and lying (hiding worksheets, 'forgot them at home') rather than more work. It also created fear/anxiety (tense when that tutor enters), which can be seen as a conditioned emotional response to the tutor.",
     "points": [
      {
@@ -1610,7 +1610,7 @@
    {
     "label": "(b)",
     "q": "Design a behaviour modification programme for Daniel using at least THREE operant conditioning principles. Justify each step with reference to the scenario.",
-    "marks": 10,
+    "marks": 7,
     "model": "Define a specific, measurable target behaviour (e.g. number of questions completed per page) and remove attention for off-task behaviour (operant extinction), while still giving attention for working. Shaping by successive approximation: start with short pages of 3 questions (he can finish short puzzles), reinforce each step, then gradually increase to a full worksheet; justified by his giving up 'when there are too many questions'. Token economy: stickers/points (secondary reinforcers) for each completed section, exchanged for Pokémon cards or iPad time (backup reinforcers he values). Effectiveness of reinforcement: give tokens immediately after completion and only for the desired behaviour (specificity), and add praise so finishing is never ignored again. Schedules: begin with continuous reinforcement for fast acquisition, then move to a partial schedule (e.g. variable ratio) so the behaviour resists extinction; if needed, use brief time-out (mild negative punishment) instead of shouting, paired with reinforcing the right behaviour.",
     "points": [
      {
@@ -1638,7 +1638,7 @@
    {
     "label": "(c)",
     "q": "Anticipate ONE problem that could arise with your programme and explain how you would deal with it.",
-    "marks": 4,
+    "marks": 3,
     "model": "Identifies a realistic problem, e.g. off-task behaviour briefly increases when attention is withdrawn, spontaneous recovery of chatting after a break, or satiation with Pokémon cards / working only for tokens. Gives a principled solution, e.g. stay consistent with extinction and keep reinforcing work, rotate backup reinforcers, and fade tokens to a partial schedule plus praise so the behaviour is maintained.",
     "points": [
      {
@@ -1653,7 +1653,7 @@
    }
   ],
   "tips": "Start with a functional analysis: what reinforces the problem behaviour now? Then build the programme step by step, naming the principle, the concrete action and why it suits Daniel (short puzzles, Pokémon, iPad). Mentioning schedules for maintenance and avoiding harsh punishment shows evaluation, not just recall.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e17",
@@ -1667,7 +1667,7 @@
    {
     "label": "(a)",
     "q": "Analyse why Siti's account changed between Friday and Monday, using memory concepts and evidence from the scenario.",
-    "marks": 6,
+    "marks": 5,
     "model": "Constructive processing: memories are rebuilt at each retrieval and can be revised by newer information; Siti's vague 'dark car, I think a sedan' became a detailed 'black Honda'. Misinformation effect: misleading post-event information (bystander's 'black Honda... ran the red light'; officer's leading words 'smashed through the red light') was incorporated, even though the light was amber. Recognition false positive with a single photo ('This is the car, right?'), plus emotional/flashbulb-like confidence ('burned into my mind'): vividness and confidence do not guarantee accuracy.",
     "points": [
      {
@@ -1687,7 +1687,7 @@
    {
     "label": "(b)",
     "q": "Design an eyewitness interview procedure with at least FOUR steps. Justify each step using memory principles.",
-    "marks": 10,
+    "marks": 7,
     "model": "Interview immediately and record the first account: Ebbinghaus's forgetting curve shows rapid early loss, and an early record is less contaminated by later information. Separate witnesses and ask them not to discuss the event: prevents misinformation from other witnesses (the bystander's claim). Begin with free recall using open, neutral questions ('Tell me everything you saw'), only then specific non-leading questions: avoids inserting details ('smashed', 'black Honda') that constructive processing would absorb. Context reinstatement: ask the witness to mentally picture the rain, the time, the store lights; encoding specificity says cues present at encoding aid retrieval (context-/state-dependent). Use a fair line-up of several similar cars/photos with a 'may not be present' warning instead of one photo, reducing false-positive recognition; record confidence at that moment.",
     "points": [
      {
@@ -1715,7 +1715,7 @@
    {
     "label": "(c)",
     "q": "Anticipate ONE limitation of your procedure and explain how it could be reduced.",
-    "marks": 4,
+    "marks": 3,
     "model": "Identifies a limitation, e.g. some contamination may happen before police arrive (bystanders, social media), or a stressful 3-second event may have been poorly encoded (encoding failure) so no procedure can recover it. Proposes a reasonable mitigation, e.g. ask witnesses what they heard from others, treat witness evidence as one source alongside CCTV, train officers in neutral wording and audit recorded interviews.",
     "points": [
      {
@@ -1730,7 +1730,7 @@
    }
   ],
   "tips": "In (a), name the concept, quote the exact change in Siti's words, and explain the mechanism. In (b), number your steps and justify each with a named principle; a list of steps with no justification scores low. Show evaluation in (c) by admitting what interviewing cannot fix.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e18",
@@ -1746,7 +1746,7 @@
    {
     "label": "(a)",
     "q": "Memory: Analyse Mdm Lee's pattern of remembering and forgetting using concepts of amnesia and types of long-term memory.",
-    "marks": 6,
+    "marks": 5,
     "model": "The pattern fits Alzheimer's disease: mainly anterograde amnesia first (cannot form new LTM: repeats the day, forgets morning conversations), with retrograde amnesia appearing later (now forgetting grandchildren's names). Declarative memory impaired for new events (episodic: whose turn, what was discarded) while nondeclarative/procedural memory is intact (shuffling and arranging tiles quickly and smoothly). Old emotional events (wedding, where she was during the 1969 riots) are well preserved; the riots memory resembles a flashbulb memory, automatically encoded because of strong emotion, and older consolidated memories are lost last.",
     "points": [
      {
@@ -1766,7 +1766,7 @@
    {
     "label": "(b)",
     "q": "Nervous System: Explain which brain structures are likely involved in what she has lost and what she has kept.",
-    "marks": 6,
+    "marks": 4,
     "model": "The 'structure deep in her temporal lobe' is the hippocampus (medial temporal lobe), which forms new long-term declarative memories; its shrinkage explains failure to form new memories. Comparison with Patient H.M.: removal of hippocampi left him unable to form new declarative memories but with nondeclarative memory intact, the same dissociation as Mdm Lee. Procedural mahjong skills rely on the cerebellum and motor cortex (and basal ganglia for motor learning), which are relatively spared; the amygdala's role in emotional memory relates to her vivid emotional memories.",
     "points": [
      {
@@ -1786,7 +1786,7 @@
    {
     "label": "(c)",
     "q": "Synapses: Explain how the prescribed drug is intended to work at the synapse.",
-    "marks": 4,
+    "marks": 3,
     "model": "The chemical messenger is acetylcholine (ACh), which plays a role in memory in the hippocampus. Normally ACh is cleared by enzymatic degradation; slowing this breakdown keeps more ACh in the synaptic cleft to bind receptor sites, enhancing transmission (agonist-like effect); it can slow but not stop or reverse the disease.",
     "points": [
      {
@@ -1802,7 +1802,7 @@
    {
     "label": "(d)",
     "q": "Apply your analysis to give her son TWO evidence-based suggestions for supporting Mdm Lee.",
-    "marks": 4,
+    "marks": 3,
     "model": "Lifestyle: manage risk factors named in the scenario (high blood pressure, type II diabetes, lack of exercise) by restarting daily walks and following medical advice. Use intact procedural/old memories: keep routines and mahjong, provide external retrieval cues (calendar, labelled photos of grandchildren) to compensate for anterograde amnesia.",
     "points": [
      {
@@ -1817,7 +1817,7 @@
    }
   ],
   "tips": "Answer chapter by chapter as the parts ask, but keep linking back to the same evidence (mahjong tiles vs whose turn; wedding vs this morning). Naming H.M. and the hippocampus together shows integration across chapters. For the drug, explain the synaptic mechanism, not just the name of the neurotransmitter.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e19",
@@ -1833,7 +1833,7 @@
    {
     "label": "(a)",
     "q": "Nervous System: Explain Wei Jie's physical reactions in Hall B with reference to the divisions of the nervous system.",
-    "marks": 5,
+    "marks": 4,
     "model": "These are involuntary responses controlled by the autonomic nervous system (part of the PNS), which regulates organs and glands, not the voluntary somatic system. Sympathetic division activates fight-or-flight: racing heart, sweating palms, dry mouth and churning stomach (digestion suppressed) in Hall B. The parasympathetic division restores calm afterwards (lowers heart rate, resumes digestion); the 'wave of relief' in the small office reflects arousal dropping; adrenal medulla epinephrine/norepinephrine act like the sympathetic system.",
     "points": [
      {
@@ -1853,7 +1853,7 @@
    {
     "label": "(b)",
     "q": "Learning: Analyse how classical and operant conditioning explain the development and maintenance of Wei Jie's anxiety.",
-    "marks": 7,
+    "marks": 5,
     "model": "Classical conditioning: Hall B (NS) was paired with the distress of failing/blanking out (UCS → fear UCR); Hall B became a CS producing a conditioned emotional response (CR), even for a club talk. Stimulus generalisation: milder fear in other large lecture halls similar to Hall B. Operant conditioning: 'falling sick' and sitting the test alone removes the anxiety (relief), so avoidance is negatively reinforced and increases (two more 'sick' days). Maintenance: because he avoids Hall B, the CS is never presented without the UCS, so extinction cannot occur ('keeping the fear alive').",
     "points": [
      {
@@ -1877,7 +1877,7 @@
    {
     "label": "(c)",
     "q": "Synapses: Explain how the benzodiazepine produced both its intended and side effects.",
-    "marks": 4,
+    "marks": 3,
     "model": "The 'main braking chemical' is GABA, the major inhibitory neurotransmitter; benzodiazepines are GABA agonists that enhance its effect at receptors. More inhibition (IPSPs, hyperpolarisation) makes neurons less likely to fire: reduces anxiety but also produces drowsiness and slower reactions (GABA inhibits movement), as on the badminton court.",
     "points": [
      {
@@ -1893,7 +1893,7 @@
    {
     "label": "(d)",
     "q": "Apply your analysis to explain why the anxiety returned after medication and propose a better approach.",
-    "marks": 4,
+    "marks": 3,
     "model": "The drug changed synaptic activity temporarily but did not change the learned CS-CR association, so the CER returned when the course ended. Better approach: gradual repeated exposure to Hall B without failure (extinction), starting with low-stakes visits, while stopping the negatively reinforced avoidance; possibly combine with relaxation/biofeedback.",
     "points": [
      {
@@ -1908,7 +1908,7 @@
    }
   ],
   "tips": "Integrate rather than list: show how a learned association (Learning) triggers a bodily state (Nervous System) that a drug alters chemically (Synapses). Label NS/UCS/CS/CR and the type of reinforcement precisely; 'negative reinforcement' is often confused with punishment. Link every claim to a scenario detail.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e20",
@@ -1924,7 +1924,7 @@
    {
     "label": "(a)",
     "q": "Nervous System: Explain Uncle Ravi's speech and movement problems with reference to the brain areas affected.",
-    "marks": 6,
+    "marks": 5,
     "model": "Broca's area in the left frontal lobe controls fluent speech production; damage causes Broca's aphasia: he understands others but speech is slow, effortful and poorly produced ('Want... tea... hot'). Contrast with Wernicke's aphasia (left temporal lobe): fluent but meaningless speech with poor comprehension, which does NOT match his intact understanding. Right-sided weakness: the motor cortex in the frontal lobe controls movement, and each hemisphere controls the opposite (contralateral) side, so a LEFT-hemisphere stroke weakens the RIGHT arm and leg.",
     "points": [
      {
@@ -1944,7 +1944,7 @@
    {
     "label": "(b)",
     "q": "Learning: Analyse his withdrawal from therapy and later improvement using concepts from cognitive learning theory.",
-    "marks": 6,
+    "marks": 4,
     "model": "Learned helplessness (Seligman & Maier): after repeated failures (grandson's name), he stopped trying even when the task was made easier, like the dogs that stayed on the shock side despite escape being possible. Observational learning (Bandura): he learned by watching Mr Tan, a model who was rewarded with praise; seeing the model rewarded raises motivation to imitate. Four elements: attention (watched closely), retention (remembered exercises), reproduction (copied them), motivation (praise, Mr Tan's success, similar model further along).",
     "points": [
      {
@@ -1964,7 +1964,7 @@
    {
     "label": "(c)",
     "q": "Language & Thought: Analyse the spoon episode and the structure of his speech using concepts from this chapter.",
-    "marks": 4,
+    "marks": 3,
     "model": "Overcoming functional fixedness: he stopped seeing the spoon only as an eating tool and used it as a button hook; the sudden solution after staring at the tray = insight ('Ah! Like... this!'), not trial and error. His speech keeps content words but lacks grammatical morphemes and full syntax ('Want tea hot' instead of 'I want hot tea'); meaning (semantics) is preserved, showing production rather than understanding is impaired.",
     "points": [
      {
@@ -1980,7 +1980,7 @@
    {
     "label": "(d)",
     "q": "Apply your analysis to suggest TWO features of a rehabilitation programme for stroke patients like Uncle Ravi.",
-    "marks": 4,
+    "marks": 3,
     "model": "Prevent/reverse learned helplessness: start with very easy, guaranteed-success tasks and build up gradually (shaping), so effort is followed by success. Use peer models slightly ahead in recovery (observational learning) and encourage creative/divergent problem-solving for daily tasks (e.g. adaptive use of objects) to build independence.",
     "points": [
      {
@@ -1995,7 +1995,7 @@
    }
   ],
   "tips": "Work through the parts chapter by chapter but connect them: the brain damage explains what he cannot do, learning theory explains whether he tries, and thinking concepts explain how he adapts. Contrast Broca's with Wernicke's to show understanding, and use the 'contralateral' link explicitly. Quote his words as evidence.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e21",
@@ -2009,7 +2009,7 @@
    {
     "label": "(a)",
     "q": "Identify and explain THREE concepts from Freud's psychodynamic theory of personality that are illustrated in Jun Hao's behaviour.",
-    "marks": 8,
+    "marks": 6,
     "model": "Structure of personality: id (unconscious, innate, pleasure principle - immediate gratification), superego (moral centre containing the conscience, which produces guilt) and ego (mostly conscious, reality principle, referee between id and superego). Defence mechanisms: unconscious ways of distorting reality to cope with anxiety from id-ego-superego conflict; correctly names rationalisation (acceptable excuse for a mistake), displacement (emotion redirected onto a target that is not the cause) and sublimation (unacceptable urge turned into socially acceptable behaviour). Psychosexual stages / oral fixation: oral stage (first 18 months, mouth, conflict = weaning); unresolved conflict leads to fixation, shown in adulthood as nail biting, overeating or smoking.",
     "points": [
      {
@@ -2029,7 +2029,7 @@
    {
     "label": "(b)",
     "q": "Analyse why Jun Hao's behaviour fits each concept you identified, using specific evidence from the scenario.",
-    "marks": 7,
+    "marks": 5,
     "model": "Id vs superego: 'forget the books, I deserve some fun' is the id's pleasure principle; the guilt about his parents' savings is the superego's conscience. Ego: agreeing to go to the mamak only after two practice questions is the reality principle - a compromise that satisfies the id without painful consequences. Rationalisation: blaming a lecturer who 'hates business students' is an acceptable excuse that protects his ego, shown to be a distortion because most classmates passed. Displacement: anger about the failed mark is redirected onto his younger brother, who did not cause it (shouting, slamming the door). Sublimation: channelling frustration into badminton training is a socially acceptable outlet for the aggressive urge. Oral fixation: abrupt weaning at six months (oral-stage conflict) links to nail biting until bleeding under stress in adulthood.",
     "points": [
      {
@@ -2061,7 +2061,7 @@
    {
     "label": "(c)",
     "q": "Evaluate how a university counsellor could apply this psychodynamic understanding to support Jun Hao, and state one limitation of relying on this explanation.",
-    "marks": 5,
+    "marks": 4,
     "model": "Counsellor helps Jun Hao become aware that his excuses (rationalisation) and outbursts (displacement) are ways of escaping anxiety about failing, so he can face the real cause and plan revision. Encourages healthier outlets such as the badminton training (sublimation) instead of displacing anger onto family, and addresses the guilt pressure from the superego. Limitation: Freud's theory is not scientific and hard to falsify - e.g. the link between weaning at six months and nail biting cannot be tested; it was based on a limited sample of wealthy Victorian Austrian women, so it may not generalise to a Malaysian student. A behavioural explanation (nail biting as a learned habit reinforced by tension relief) could be offered.",
     "points": [
      {
@@ -2080,7 +2080,7 @@
    }
   ],
   "tips": "Use PEEL for each concept: name it, define it in Freud's terms, quote the exact scenario detail (e.g. 'lecturer who hates business students'), then link back to anxiety reduction. Do not just list defence mechanisms - show that each one is unconscious and protects the ego. In (c), balance an application with a named criticism from the chapter.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e22",
@@ -2094,7 +2094,7 @@
    {
     "label": "(a)",
     "q": "Explain how Spearman's theory of intelligence would interpret the abilities of Kavitha and Arjun.",
-    "marks": 5,
+    "marks": 4,
     "model": "Spearman: g factor = general intelligence (reasoning, problem solving) plus s factors = specific abilities in certain areas. Arjun fits a high g: superiority in one area predicts superiority overall - straight As, chess and 'good at everything'. Kavitha would be seen as moderate g (Cs in Add Maths and BM) with some strong s factors (e.g. dance, pattern puzzles); this matches the uncle's single-score judgement that she is 'not smart'.",
     "points": [
      {
@@ -2114,7 +2114,7 @@
    {
     "label": "(b)",
     "q": "Analyse Kavitha's abilities using Gardner's theory of multiple intelligences and Sternberg's triarchic theory, linking each to evidence in the scenario.",
-    "marks": 7,
+    "marks": 5,
     "model": "Gardner: intelligence is not one ability but nine separate kinds; reason, logic and knowledge are different aspects. Bodily-kinesthetic (choreographing Bharatanatyam), interpersonal (sensing upset classmates, calming angry customers) and logical-mathematical in a practical form (managing restaurant accounts) are separate strengths. Sternberg: three intelligences - analytical, creative, practical. Practical intelligence: negotiating with suppliers and handling customers to get along and succeed in real life. Creative intelligence: inventing the WhatsApp pre-order system and thali menu - new solutions to a new problem (pandemic). Analytical intelligence (breaking problems into parts) is what school exams reward, explaining her average SPM grades despite real-world success.",
     "points": [
      {
@@ -2146,7 +2146,7 @@
    {
     "label": "(c)",
     "q": "Evaluate which theory of intelligence best explains this case. Justify your choice using the research support and criticisms of the theories.",
-    "marks": 8,
+    "marks": 6,
     "model": "Spearman's g is criticised for oversimplifying intelligence; it explains Arjun well but cannot explain why Kavitha's real-world performance far exceeds her exam grades. Gardner describes Kavitha's range well, but has little or no evidence and is criticised for describing abilities/talents rather than intelligence (Hunt, 2001) - dance may be a talent, not intelligence. Sternberg's practical and creative intelligence fit the restaurant evidence closely and explain the gap between exam and life success. CHC theory is the most researched and supported (basis of modern tests such as Wechsler): crystallised intelligence (acquired knowledge, e.g. vocabulary, which she struggled with) vs fluid intelligence (solving unfamiliar abstract puzzles, a strength) explains her uneven test profile. Clear justified judgement, e.g. CHC best explains the test data and has strongest evidence, while Sternberg adds the practical/creative side; conclusion that the uncle's single label is not supported.",
     "points": [
      {
@@ -2173,7 +2173,7 @@
    }
   ],
   "tips": "Treat each theory as a lens: state its core claim, then apply it to named details (thali menu, Bharatanatyam, pattern puzzles). In the evaluation, do not just pick a favourite - weigh evidence (CHC most supported) against criticisms (g oversimplifies; Gardner lacks evidence) and end with a clear judgement.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e23",
@@ -2188,7 +2188,7 @@
    {
     "label": "(a)",
     "q": "Design a three-step personality-assessment process for MayaTech using principles from the personality chapters. Justify each step with reference to the problems in the scenario.",
-    "marks": 10,
+    "marks": 7,
     "model": "Step 1 - standardised personality inventory such as the NEO-PI-3 (240 items measuring OCEAN): standardised, computer-scored and free of scorer bias, with much better validity and reliability than a free online quiz. Justification: target low neuroticism (emotional stability) to predict coping with angry callers - addresses the staff who became anxious and resigned; plus agreeableness and conscientiousness for service work; Big Five traits are independent and consistent across cultures, suiting Malaysian applicants. Step 2 - semi-structured interview with the same set questions and follow-ups for every candidate, scored against criteria. Justification: reduces the halo effect and interviewer bias seen when managers hired those who 'looked confident and dressed well'; questions about past behaviour under pressure add evidence beyond self-report. Step 3 - behavioural assessment: a simulated angry-customer call observed with a rating scale (e.g. calmness 1-5) and frequency counts (e.g. number of interruptions, empathy statements), using two raters. Justification: trait-situation interaction - how a trait is expressed depends on the situation, so observing behaviour in the actual job situation predicts performance better than a general label; multiple raters reduce observer bias.",
     "points": [
      {
@@ -2220,7 +2220,7 @@
    {
     "label": "(b)",
     "q": "Justify why the MBTI quiz and Rorschach inkblots should not be the main selection tools.",
-    "marks": 5,
+    "marks": 4,
     "model": "MBTI: based on Jung's ideas, sorts people into 16 types, has limited validity and reliability - a person may get a different type on retest, so selecting only 'ENFJ' is unjustified; it is mainly for career guidance, not selection. A free online quiz is not a standardised instrument with norms, so scores cannot be trusted or compared fairly. Rorschach: projective test of 10 ambiguous inkblots; very subjective, poor reliability and validity, no standard grading scale, responses vary with context - it was designed for clinical description/diagnosis, not predicting customer-service coping.",
     "points": [
      {
@@ -2240,7 +2240,7 @@
    {
     "label": "(c)",
     "q": "Anticipate one problem that could still arise with your design and explain how you would reduce it.",
-    "marks": 5,
+    "marks": 4,
     "model": "Problem: inventories are self-report, so candidates may give socially acceptable answers (faking low neuroticism to get the job) or interpret items differently. Reduction: use an inventory with validity scales for over-/under-reporting (as in the MMPI-3) and cross-check against the behavioural work sample (eclectic approach combining methods). Alternative/additional problem: cultural fit - Malaysian candidates from collectivistic, high power-distance backgrounds (Hofstede) may appear less assertive; reduce by rewording interview items to avoid assuming Western norms like challenging a boss, and judge against local norms. Observer effect in the work sample can be reduced by a warm-up call before rating.",
     "points": [
      {
@@ -2259,7 +2259,7 @@
    }
   ],
   "tips": "Structure (a) as Step - What - Why: name the tool, describe what it measures, then tie it to a specific failure in the scenario (anxious resignations, 'dressed well' hires, Western-norm questions). In (b) use the chapter's exact criticisms (reliability, validity, subjectivity). In (c) pick a realistic weakness of your own design and give a concrete fix.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e24",
@@ -2275,7 +2275,7 @@
    {
     "label": "(a)",
     "q": "Using concepts from the Intelligence chapter, analyse why Siti's two test scores differed and what each score means.",
-    "marks": 7,
+    "marks": 5,
     "model": "Deviation IQ: mean 100, SD about 15; 85 is one SD below the mean, 112 is above average - a 27-point gap on tests taken a month apart questions whether the first score was valid. Cultural bias: IQ tests reflect the designer's culture, language and content; an English-language test disadvantages a student from a Kelantan Malay-medium background, so it measured language more than intelligence (low validity for her). Culture-fair test: the non-verbal abstract-reasoning retest resembles Raven's Progressive Matrices, reducing language bias, so 112 is the better estimate. Stereotype threat: the staff member's 'kampung students usually score low' remark activated a negative stereotype immediately before testing, which can lower IQ scores.",
     "points": [
      {
@@ -2299,7 +2299,7 @@
    {
     "label": "(b)",
     "q": "Using concepts from the Personality chapters, analyse Siti's self-view and her reaction to failing the quiz, and explain the change after meeting the senior.",
-    "marks": 8,
+    "marks": 6,
     "model": "Conditional positive regard (Rogers): parents praise only when she tops the class, so love feels earned rather than unconditional. Real vs ideal self mismatch: ideal self 'should be a doctor like my cousin' vs real self 'just an ordinary girl' - the gap produces anxiety and blocks self-actualisation. External locus of control (Rotter): attributing grades to 'luck and whether the lecturer likes you'; low expectancy that effort will be reinforced explains why she stopped attending tutorials. Self-efficacy and reciprocal determinism (Bandura): the senior's success raised her perceived competence (competence perceived through others); environment (study group) changed behaviour (asking questions), which improved marks, which further raised her belief and attendance - each factor influencing the others.",
     "points": [
      {
@@ -2323,7 +2323,7 @@
    {
     "label": "(c)",
     "q": "Recommend how the university's first-year support programme could apply concepts from BOTH chapters to help students like Siti. Justify each recommendation.",
-    "marks": 5,
+    "marks": 4,
     "model": "Use culture-fair, non-verbal or bilingual tests for any placement testing and train staff to avoid stereotype-laden comments - justified by cultural bias and stereotype threat lowering scores. Peer-mentoring scheme pairing first-years with seniors from similar backgrounds - builds self-efficacy through others' success and observational learning, as the senior did for Siti. Counselling offering unconditional positive regard and reframing failures as controllable (shifting towards internal locus of control) to narrow the real-ideal self gap.",
     "points": [
      {
@@ -2342,7 +2342,7 @@
    }
   ],
   "tips": "Organise by chapter: first the intelligence explanation of the scores (use numbers: 85 = 1 SD below), then the personality explanation of her beliefs, quoting her own words as evidence. In (c), make each recommendation name the concept it is built on and the scenario problem it solves.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e25",
@@ -2356,7 +2356,7 @@
    {
     "label": "(a)",
     "q": "Explain how a message is passed from one neuron to the next at a chemical synapse, using the son's diagram as a starting point.",
-    "marks": 8,
+    "marks": 6,
     "model": "The synapse is the site where impulses pass between neurons; the presynaptic neuron sends, the postsynaptic neuron receives, across the synaptic cleft (the 'gap' in the diagram). An action potential reaches the axon terminal and calcium enters; neurotransmitter stored in synaptic vesicles is released into the cleft by exocytosis. The neurotransmitter crosses the cleft and binds to receptor sites shaped to fit it on the postsynaptic membrane, opening ion channels and producing an EPSP or IPSP. The neurotransmitter is then cleared by reuptake into the presynaptic terminal or by enzymatic degradation, so the next message can occur.",
     "points": [
      {
@@ -2380,7 +2380,7 @@
    {
     "label": "(b)",
     "q": "Compare how Auntie Mei's SSRI and her neighbour's MAOI increase 'mood chemicals' at the synapse, and name the neurotransmitter most relevant to her symptoms.",
-    "marks": 7,
+    "marks": 5,
     "model": "Serotonin (5-HT) is linked to sleep, mood, anxiety and appetite, matching her low mood, poor sleep and lost appetite. SSRI: selectively blocks the reuptake of serotonin, so more serotonin stays in the cleft and keeps acting on receptors. MAOI: blocks monoamine oxidase, the enzyme that breaks down serotonin, dopamine and norepinephrine, so less is degraded. Comparison: both raise neurotransmitter levels in the synapse, but at different clearing steps (reuptake vs enzymatic degradation), so the neighbour is only partly right that they are 'the same'.",
     "points": [
      {
@@ -2404,7 +2404,7 @@
    {
     "label": "(c)",
     "q": "Explain the doctor's statement that the benzodiazepine 'boosts the brain's natural brake chemical', using the terms agonist, IPSP and summation.",
-    "marks": 5,
+    "marks": 4,
     "model": "The 'brake chemical' is GABA, the major inhibitory neurotransmitter; a benzodiazepine is a GABA agonist because it enhances GABA's effect at the receptor. More GABA activity produces IPSPs: temporary hyperpolarisation (e.g. chloride entering), making the neuron less likely to fire. Whether a neuron fires depends on the ratio of EPSPs to IPSPs summed over time and space; extra IPSPs tip the balance away from firing, so busy circuits calm down.",
     "points": [
      {
@@ -2423,7 +2423,7 @@
    }
   ],
   "tips": "Part (a) is a sequence: write it step by step in the correct order. In (b) name the neurotransmitter and link it to her symptoms before comparing the drugs. In (c) define agonist precisely; mixing it up with antagonist is a common error.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e26",
@@ -2437,7 +2437,7 @@
    {
     "label": "(a)",
     "q": "Explain the trichromatic theory and use it to account for Wei Jie's difficulty.",
-    "marks": 6,
+    "marks": 5,
     "model": "Trichromatic theory (Young, 1802; modified by Helmholtz, 1852): colour vision depends on three types of cones, sensitive to short (blue-violet), medium (green) and long (green-yellow) wavelengths. The brain works out colour from the relative activity across the three cone types. Wei Jie probably has a dichromatic deficiency such as protanopia or deuteranopia (red or green cones not working), so he can't tell red from green but still separates blue from yellow; it is caused by defective cones, usually genetic.",
     "points": [
      {
@@ -2457,7 +2457,7 @@
    {
     "label": "(b)",
     "q": "Explain the opponent-process theory and use it to account for Wei Ming's afterimage.",
-    "marks": 6,
+    "marks": 4,
     "model": "Opponent-process theory (Hering, 1874): visual neurons are excited by one colour and inhibited by its opponent, in pairs red–green and blue–yellow. Staring at green for a minute fatigues the green-responding cells. When he looks at the white wall, the opponent red cells are relatively more active, so he sees a red afterimage.",
     "points": [
      {
@@ -2477,7 +2477,7 @@
    {
     "label": "(c)",
     "q": "Evaluate which theory is correct, using both observations in the scenario.",
-    "marks": 8,
+    "marks": 6,
     "model": "Trichromatic theory explains colour deficiencies but cannot explain afterimages in the opponent colour. Opponent-process theory explains afterimages and the red–green / blue–yellow pairing in deficiencies, but not why there are three cone types. Judgement: both are needed; trichromatic processing works at the level of the cones in the retina, opponent processing at the level of later visual neurons. Uses evidence: e.g. neurons excited by red and inhibited by green (and blue vs yellow) have been found, supporting opponent coding after the cones.",
     "points": [
      {
@@ -2500,7 +2500,7 @@
    }
   ],
   "tips": "Keep each theory in its own paragraph with its researcher and date, then apply it to ONE observation. Part (c) earns marks for saying where in the visual system each theory works, not just 'both are right'.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e27",
@@ -2514,7 +2514,7 @@
    {
     "label": "(a)",
     "q": "Analyse why the pupils' current revision habits lead to poor recall, using at least THREE memory concepts.",
-    "marks": 6,
+    "marks": 5,
     "model": "Rote/maintenance rehearsal (repeating aloud) is shallow processing; the levels-of-processing model predicts weaker LTM than semantic (meaning-based) processing. Cramming is massed practice; distributed practice gives better retrieval, and the forgetting curve shows fast loss soon after learning. Recognition is easier than recall because it matches stored information to cues; structured questions need recall with few external cues, so weak retrieval cues lead to 'going blank'. Serial position effect explains good memory for first and last topics (primacy, recency) but poor middle topics; old definitions interfering with new ones is proactive interference.",
     "points": [
      {
@@ -2538,7 +2538,7 @@
    {
     "label": "(b)",
     "q": "Design a four-week revision programme for the pupils using at least FOUR memory principles. Justify each step.",
-    "marks": 10,
+    "marks": 7,
     "model": "Distributed practice: short, spaced sessions across the four weeks instead of one night, to beat the forgetting curve. Elaborative rehearsal / deep processing: explain concepts in their own words, make examples and links, which adds retrieval cues. Practise recall, not just recognition: self-testing with structured questions and blank-page recall. Encoding specificity: revise in quiet conditions similar to the exam hall (context-dependent learning). Address the middle topics and interference: vary topic order so middle topics get primacy/recency; directly contrast old vs new syllabus definitions; use chunking for long lists.",
     "points": [
      {
@@ -2566,7 +2566,7 @@
    {
     "label": "(c)",
     "q": "Anticipate ONE problem with your programme and explain how you would deal with it.",
-    "marks": 4,
+    "marks": 3,
     "model": "Identifies a realistic problem, e.g. pupils find spaced self-testing harder and feel they learn less, or abandon it before results show. Gives a principled solution, e.g. track recall scores weekly so pupils see improvement, keep sessions short, or reinforce attendance.",
     "points": [
      {
@@ -2581,7 +2581,7 @@
    }
   ],
   "tips": "In (a), connect each habit in the scenario to one named concept. In (b), give each step a principle, a concrete action and a reason. A table-like paragraph per principle is easy for markers to award.",
-  "total": 20
+  "total": 15
  },
  {
   "id": "e28",
@@ -2596,7 +2596,7 @@
    {
     "label": "(a)",
     "q": "Language & Thought: Identify and explain THREE barriers to problem-solving shown by the group.",
-    "marks": 6,
+    "marks": 5,
     "model": "Mental set: persisting with a pattern that worked before (Hafiz's school tower) even after it fails. Functional fixedness: seeing the plastic bag only in terms of its typical function (rubbish), not as a parachute. Confirmation bias: Nadia seeks evidence that fits her belief (winning tower photos) and ignores the broken eggs.",
     "points": [
      {
@@ -2616,7 +2616,7 @@
    {
     "label": "(b)",
     "q": "Learning 2: Explain Jun Wei's breakthrough using insight learning, and discuss whether observational learning also played a part.",
-    "marks": 6,
+    "marks": 4,
     "model": "Insight: the sudden perception of relationships among parts of a problem ('aha'), often after a pause or while thinking of other things, like Köhler's chimpanzees stacking boxes. It wasn't gradual trial and error: the solution came quickly after lunch. Observational learning: Jun Wei had paid attention to another group's parachute, so watching a model may have supplied the idea (attention and memory/retention). Balanced point: insight is still involved because he had to see the bag as the missing part of their own problem.",
     "points": [
      {
@@ -2640,7 +2640,7 @@
    {
     "label": "(c)",
     "q": "Learning 2: Explain why other groups copied the parachute the next day, using Bandura's elements of observational learning.",
-    "marks": 4,
+    "marks": 3,
     "model": "Attention: the praise on stage made the parachute model distinctive. Memory/retention and imitation/motor reproduction: the design is simple to remember and build. Motivation: a model that is rewarded (praised) raises the desire to imitate, as in Bobo doll studies where children copied rewarded models.",
     "points": [
      {
@@ -2660,7 +2660,7 @@
    {
     "label": "(d)",
     "q": "Recommend TWO strategies the organisers could teach next year to help groups think more creatively, justifying each.",
-    "marks": 4,
+    "marks": 3,
     "model": "Divergent thinking strategies such as brainstorming or mind-mapping: generate many uses for each material before building, which directly counters functional fixedness. Problem-solving strategies such as subgoals or working backward from the goal ('slow the fall'), or deliberately testing evidence against the group's belief, to counter mental set and confirmation bias.",
     "points": [
      {
@@ -2675,6 +2675,6 @@
    }
   ],
   "tips": "Cross-chapter questions reward using the right chapter's terms in each part. Quote one scenario detail per concept, and in (b) weigh insight against observational learning instead of naming only one.",
-  "total": 20
+  "total": 15
  }
 ]

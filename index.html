@@ -499,7 +499,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 
   <section id="view-xexam" hidden>
     <div class="exambox">
-      <div><h2 class="xh">Exam mode</h2><p class="note">Practise under exam conditions: Section A has 50 exam-style MCQs in many formats (scenarios, I/II/III combinations, "which is FALSE", sequences, statement + reason, and more), and Section B has 2 essay questions. By default the paper covers only the final exam: Modules 2 and 3 (biopsychology and cognitive psychology). You get no feedback until you submit. Then you see your MCQ score, why each answer is right, and the model answers with a checklist to mark your essays.</p></div>
+      <div><h2 class="xh">Exam mode</h2><p class="note">Practise under exam conditions: Section A has 50 exam-style MCQs in many formats (scenarios, I/II/III combinations, "which is FALSE", sequences, statement + reason, and more), and Section B has 2 essay questions worth 15 marks each (30 marks), like the real final. By default the paper covers only the final exam: Modules 2 and 3 (biopsychology and cognitive psychology). You get no feedback until you submit. Then you see your MCQ score, why each answer is right, and the model answers with a checklist to mark your essays.</p></div>
       <div class="field"><span class="label">Paper</span><div class="seg" role="group" aria-label="Paper" id="xx-fmt"><button data-f="full">Full exam (50 MCQ + 2 essays)</button><button data-f="mcq">MCQs only</button><button data-f="essay">Essays only</button></div></div>
       <div class="field"><span class="label">Chapters</span><div class="seg" role="group" aria-label="Chapters" id="xx-scope"><button data-s="final">Final exam: Modules 2 &amp; 3</button><button data-s="all">All chapters</button></div><span class="hint">Final exam = Nerve Cells, Synapses, Nervous System, Sensation &amp; Perception, Memory, Learning 1, Learning 2, Language &amp; Thought.</span></div>
       <div class="field"><span class="label">Timer</span><div class="seg" role="group" aria-label="Timer" id="xx-time"><button data-t="0">No timer</button><button data-t="60">60 min</button><button data-t="90">90 min</button><button data-t="120">2 hours</button><button data-t="150">2.5 hours</button></div></div>
@@ -522,7 +522,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
   <section id="view-essays" hidden>
     <div class="field"><span class="label">Mode</span><div class="seg" role="group" aria-label="Essay mode" id="es-mode"><button data-m="practise">Practise (write &amp; mark)</button><button data-m="revise">Revise (my answers, retype, memory tricks)</button></div></div>
-    <p class="note" id="es-note">Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.</p>
+    <p class="note" id="es-note">Essay practice. Each question is a scenario worth 15 marks, like the final: write your answer, then reveal the marking points and tick what you covered.</p>
     <div class="field"><span class="label">Chapters</span><div class="seg" role="group" aria-label="Essay chapters" id="es-scope"><button data-s="final">Final exam: Modules 2 &amp; 3</button><button data-s="all">All chapters</button></div></div>
     <div class="toolbar" id="es-deck"></div>
     <div class="toolbar" id="es-filter"></div>
@@ -1468,6 +1468,8 @@ $("#spin-norep").checked=store.get("pr-spin-norep",true);
 
 /* ===== Exam mode (Section A: 50 MCQ, Section B: 2 essays) + Essay practice ===== */
 let XMCQ=[],ESSAYS=[],xExams=store.get("pr-xexams",[]),esState=store.get("pr-essays",{});
+// essays changed from 20 to 15 marks: "b15" is the best score out of 15; older "best" values (out of 20) are converted for display
+const esBest=st=>!st?null:st.b15!=null?st.b15:st.best!=null?Math.round(st.best*.75*2)/2:null;
 /* mistake book: {mcqId:{added,at,pick,note,wrong,right,mastered,removed}} — removed entries are kept as tombstones so removal syncs */
 let mistakes=store.get("pr-mistakes",{}),mbState=store.get("pr-mbstate","learning"),mbDeck="all",mbHide=store.get("pr-mbhide",false);
 const inMB=id=>!!(mistakes[id]&&!mistakes[id].removed);
@@ -1569,7 +1571,7 @@ function pickXMCQ(n){
 }
 function pickEssays(n){
   // two essays from different areas where possible, least-practised first
-  const seen=new Set(),out=[];const pool=shuffleArr(scopeEss()).sort((a,b)=>((esState[a.id]||{}).best!=null)-((esState[b.id]||{}).best!=null));
+  const seen=new Set(),out=[];const pool=shuffleArr(scopeEss()).sort((a,b)=>(esBest(esState[a.id])!=null)-(esBest(esState[b.id])!=null));
   for(const e of pool){if(out.length>=n)break;if(e.decks.some(d=>seen.has(d)))continue;out.push(e);e.decks.forEach(d=>seen.add(d))}
   for(const e of pool){if(out.length>=n)break;if(!out.includes(e))out.push(e)}
   return out.map(e=>({id:e.id,ans:{}}));
@@ -1652,10 +1654,12 @@ function submitX(auto){
   X.ess.forEach(e=>{const prev=esState[e.id]||{};esState[e.id]={...prev,ans:{...e.ans},at:new Date().toISOString()}});store.set("pr-essays",esState);
   X.i=-1;X.auto=auto;renderX();
 }
-function essayScore(es,ticks){let t=0;es.parts.forEach((p,pi)=>{(ticks[pi]||[]).forEach(k=>{const pt=p.points[k];if(pt)t+=pt.m})});return t}
+// a part's score = its marks x (weight of points ticked / weight of all points), in half marks (essays are 15 marks each)
+function partScore(p,tk){const all=p.points.reduce((s,x)=>s+x.m,0)||1,got=p.points.reduce((s,x,j)=>s+((tk||[]).includes(j)?x.m:0),0);return Math.round(p.marks*got/all*2)/2}
+function essayScore(es,ticks){return es.parts.reduce((t,p,pi)=>t+partScore(p,ticks[pi]),0)}
 function saveXMarks(){
   if(!X||!X.rec)return;let tot=0;X.ess.forEach(e=>{const es=XE(e.id),tk=X.ticks[e.id]||{},sc=essayScore(es,tk);tot+=sc;
-    const prev=esState[e.id]||{};esState[e.id]={...prev,ticks:tk,score:sc,best:Math.max(prev.best||0,sc),at:new Date().toISOString()}});
+    const prev=esState[e.id]||{};esState[e.id]={...prev,ticks:tk,score:sc,b15:Math.max(esBest(prev)||0,sc),at:new Date().toISOString()}});
   X.rec.essay=tot;if(X.rec.ess)X.rec.ess.forEach(r=>{r.ticks=X.ticks[r.id]||{}});store.set("pr-xexams",xExams);store.set("pr-essays",esState);queueSync();
   const el=$("#x-esstot");if(el)el.textContent=`${tot}/${X.rec.essayTotal}`;
 }
@@ -1817,9 +1821,9 @@ function renderEssayInto(box,es,ans,opt){
       const ck=document.createElement("div");ck.className="es-check";const l3=document.createElement("div");l3.className="label";l3.textContent="Tick what your answer really covered";ck.appendChild(l3);
       const tk=(opt.ticks[pi]=opt.ticks[pi]||[]);
       p.points.forEach((pt,k)=>{const lab=document.createElement("label");const cb=document.createElement("input");cb.type="checkbox";cb.checked=tk.includes(k);
-        cb.onchange=()=>{const i2=tk.indexOf(k);if(cb.checked&&i2<0)tk.push(k);if(!cb.checked&&i2>=0)tk.splice(i2,1);partTot.textContent=`${p.points.reduce((s,x,j)=>s+(tk.includes(j)?x.m:0),0)}/${p.marks}`;opt.onTick&&opt.onTick()};
-        const t=document.createElement("span");t.textContent=pt.t;const m=document.createElement("span");m.className="m";m.textContent=`+${pt.m}`;lab.append(cb,t,m);ck.appendChild(lab)});
-      const partTot=document.createElement("span");partTot.className="es-tot";partTot.textContent=`${p.points.reduce((s,x,j)=>s+(tk.includes(j)?x.m:0),0)}/${p.marks}`;ck.appendChild(partTot);
+        cb.onchange=()=>{const i2=tk.indexOf(k);if(cb.checked&&i2<0)tk.push(k);if(!cb.checked&&i2>=0)tk.splice(i2,1);partTot.textContent=`${partScore(p,tk)}/${p.marks}`;opt.onTick&&opt.onTick()};
+        const t=document.createElement("span");t.textContent=pt.t;lab.append(cb,t);ck.appendChild(lab)});
+      const partTot=document.createElement("span");partTot.className="es-tot";partTot.textContent=`${partScore(p,tk)}/${p.marks}`;ck.appendChild(partTot);
       d.appendChild(ck);
     }
     box.appendChild(d);
@@ -1851,7 +1855,7 @@ const QTYPE=[
  ["roman","Roman numerals (I, II, III)","Decide which statements are true."],
  ["assertion","Statement & reason","Is each true, and does the reason explain it?"],
  ["cross","Cross-chapter","Links two chapters together."],
- ["essay","Essay (20 marks)","Scenario essays. Opens in essay revision."]];
+ ["essay","Essay (15 marks)","Scenario essays. Opens in essay revision."]];
 const QTN=Object.fromEntries(QTYPE.map(t=>[t[0],t]));
 let qbDeck=store.get("pr-qbdeck",""),qbType="all",qbQuery="",qbShowAll=false;
 function qbOrder(){const o=decks();return [...new Set([...XMCQ.map(m=>m.deck),...ESSAYS.flatMap(e=>e.decks)])].filter(inScope).sort((a,b)=>(o.indexOf(a)<0?99:o.indexOf(a))-(o.indexOf(b)<0?99:o.indexOf(b)))}
@@ -1919,7 +1923,7 @@ let esDeck="all";
 let esMode=store.get("pr-esmode","practise");
 function renderEssayList(){
   segSet("#es-mode","m",esMode,v=>{esMode=v;store.set("pr-esmode",v);renderEssayList()});
-  $("#es-note").textContent=esMode==="revise"?"Revision. Open any essay to see your previous answer next to the model answer, retype each part from memory, and write your own memory tricks (mnemonics) for it. Everything saves to your account.":"Essay practice. Each question is a scenario worth 20 marks: write your answer, then reveal the marking points and tick what you covered.";
+  $("#es-note").textContent=esMode==="revise"?"Revision. Open any essay to see your previous answer next to the model answer, retype each part from memory, and write your own memory tricks (mnemonics) for it. Everything saves to your account.":"Essay practice. Each question is a scenario worth 15 marks, like the final: write your answer, then reveal the marking points and tick what you covered.";
   segSet("#es-scope","s",xScope,v=>{xScope=v;store.set("pr-xscope",v);esDeck="all";renderEssayList()});
   const inS=ESSAYS.filter(e=>e.decks.every(inScope));const dks=[...new Set(inS.flatMap(e=>e.decks))];const order=xScope==="all"?decks():FINAL_DECKS;dks.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
   if(esDeck!=="all"&&!dks.includes(esDeck))esDeck="all";
@@ -1931,7 +1935,7 @@ function renderEssayList(){
     const st=esState[e.id];b.innerHTML='<span class="lvl"></span><h4></h4><span class="meta"></span><span class="best"></span>';
     b.querySelector(".lvl").textContent=`Type ${e.type} · ${ETYPE[e.type]||""}`;b.querySelector("h4").textContent=e.title;b.querySelector(".meta").textContent=e.decks.join(" · ");
     const hasAns=st&&st.ans&&Object.values(st.ans).some(t=>t&&t.trim()),rv=st&&st.rev||{},nMn=Object.values(rv).filter(r=>r&&r.mn&&r.mn.trim()).length,nRt=Object.values(rv).filter(r=>r&&r.text&&r.text.trim()).length;
-    b.querySelector(".best").textContent=esMode==="revise"?[hasAns?"✓ My answer saved":"No answer yet",nRt?`${nRt} part${nRt>1?"s":""} retyped`:"",nMn?`${nMn} memory trick${nMn>1?"s":""}`:""].filter(Boolean).join(" · "):st&&st.best!=null?`Best: ${st.best}/${e.total}`:(hasAns?"Draft saved":"Not tried yet");
+    b.querySelector(".best").textContent=esMode==="revise"?[hasAns?"✓ My answer saved":"No answer yet",nRt?`${nRt} part${nRt>1?"s":""} retyped`:"",nMn?`${nMn} memory trick${nMn>1?"s":""}`:""].filter(Boolean).join(" · "):esBest(st)!=null?`Best: ${esBest(st)}/${e.total}`:(hasAns?"Draft saved":"Not tried yet");
     b.onclick=()=>esMode==="revise"?openRevise(e.id):openEssay(e.id);g.appendChild(b)});
 }
 /* essay revision: previous answer + model answer + retype + memory tricks, per part. Saved in esState[id].rev = {partIndex:{text,mn}} */
@@ -1942,7 +1946,7 @@ function saveRV(pi,field,val){const id=RV.es.id,prev=esState[id]||{},rev={...(pr
 function renderRV(){
   const es=RV.es,st=esState[es.id]||{},ans=st.ans||{},rev=st.rev||{},ticks=st.ticks||{};
   $("#x-tag").textContent="Essay revision";$("#x-title").textContent=es.title;
-  const i=RV.list.indexOf(es.id);$("#x-prog").textContent=(i>=0?`${i+1} of ${RV.list.length}`:"")+(st.best!=null?` · best ${st.best}/${es.total}`:"");
+  const i=RV.list.indexOf(es.id);$("#x-prog").textContent=(i>=0?`${i+1} of ${RV.list.length}`:"")+(esBest(st)!=null?` · best ${esBest(st)}/${es.total}`:"");
   const body=$("#x-body");body.innerHTML="";const foot=$("#x-foot");foot.innerHTML="";
   const h=document.createElement("div");h.className="lvl";h.style.setProperty("--lv","var(--accent)");h.textContent=`Type ${es.type} · ${ETYPE[es.type]||""} · ${es.decks.join(", ")}`;body.appendChild(h);
   const sc=document.createElement("div");sc.className="es-scn";sc.textContent=es.scenario;body.appendChild(sc);
@@ -1951,7 +1955,7 @@ function renderRV(){
     const q=document.createElement("div");q.className="pq";q.textContent=`${p.label} ${p.q}`;const mkk=document.createElement("small");mkk.textContent=`[${p.marks} marks]`;q.appendChild(mkk);d.appendChild(q);
     const box=(cls,lab,txt)=>{const b=document.createElement("div");b.className="rv-box "+cls;const l=document.createElement("div");l.className="lab";l.textContent=lab;b.append(l);if(txt!=null)b.append(txt);return b};
     // previous answer
-    const mine=(ans[pi]||"").trim(),tk=ticks[pi]||[],got=p.points.reduce((s,x,j)=>s+(tk.includes(j)?x.m:0),0);
+    const mine=(ans[pi]||"").trim(),tk=ticks[pi]||[],got=partScore(p,tk);
     d.appendChild(box("prev",`My previous answer${st.ticks&&mine?` · I ticked ${got}/${p.marks}`:""}`,mine||"(You haven't written this part yet. Write it in Practise mode or Exam mode, or retype it below.)"));
     // retype
     const l1=document.createElement("label");l1.className="nl";l1.textContent="Retype it from memory (cover the answers first)";const ta=document.createElement("textarea");ta.placeholder="Write the full answer again without looking: concept → explanation → link to the scenario.";ta.value=(rev[pi]&&rev[pi].text)||"";
@@ -1960,7 +1964,7 @@ function renderRV(){
     // model answer (hidden until asked)
     const row=document.createElement("div");row.className="rv-row";
     const sb2=document.createElement("button");sb2.className="btn";const model=box("model","Model answer",p.model);
-    const ul=document.createElement("ul");p.points.forEach((pt,k)=>{const li=document.createElement("li");li.textContent=`${pt.t} (+${pt.m})`+(tk.includes(k)?" ✓ I had this":"");ul.appendChild(li)});
+    const ul=document.createElement("ul");p.points.forEach((pt,k)=>{const li=document.createElement("li");li.textContent=pt.t+(tk.includes(k)?" ✓ I had this":"");ul.appendChild(li)});
     const ml=document.createElement("div");ml.className="lab";ml.style.marginTop="10px";ml.textContent="Marking points";model.append(ml,ul);
     const paint=()=>{model.hidden=!RV.shown[pi];sb2.textContent=RV.shown[pi]?"Hide model answer":"Show model answer & marking points"};
     sb2.onclick=()=>{RV.shown[pi]=!RV.shown[pi];paint()};paint();row.appendChild(sb2);d.append(row,model);
@@ -1991,7 +1995,7 @@ function renderEP(){
   $("#x-tag").textContent="Essay practice";$("#x-title").textContent=EP.es.title;
   const words=Object.values(EP.ans).reduce((s,t)=>s+wc(t||""),0);$("#x-prog").textContent=EP.marking?`Score ${essayScore(EP.es,EP.ticks)}/${EP.es.total}`:`${words} words · ${EP.es.total} marks`;
   const body=$("#x-body");body.innerHTML="";const foot=$("#x-foot");foot.innerHTML="";
-  let t=null;renderEssayInto(body,EP.es,EP.ans,EP.marking?{mark:true,ticks:EP.ticks,onTick:()=>{const sc=essayScore(EP.es,EP.ticks),id=EP.es.id,prev=esState[id]||{};esState[id]={...prev,ans:{...EP.ans},ticks:EP.ticks,score:sc,best:Math.max(prev.best||0,sc),at:new Date().toISOString()};store.set("pr-essays",esState);queueSync();$("#x-prog").textContent=`Score ${sc}/${EP.es.total}`}}:{onInput:()=>{clearTimeout(t);t=setTimeout(saveEPDraft,600);const w=Object.values(EP.ans).reduce((s,x)=>s+wc(x||""),0);$("#x-prog").textContent=`${w} words · ${EP.es.total} marks`}});
+  let t=null;renderEssayInto(body,EP.es,EP.ans,EP.marking?{mark:true,ticks:EP.ticks,onTick:()=>{const sc=essayScore(EP.es,EP.ticks),id=EP.es.id,prev=esState[id]||{};esState[id]={...prev,ans:{...EP.ans},ticks:EP.ticks,score:sc,b15:Math.max(esBest(prev)||0,sc),at:new Date().toISOString()};store.set("pr-essays",esState);queueSync();$("#x-prog").textContent=`Score ${sc}/${EP.es.total}`}}:{onInput:()=>{clearTimeout(t);t=setTimeout(saveEPDraft,600);const w=Object.values(EP.ans).reduce((s,x)=>s+wc(x||""),0);$("#x-prog").textContent=`${w} words · ${EP.es.total} marks`}});
   const mk=(tx,fn,cls)=>{const b=document.createElement("button");b.className="btn"+(cls?" "+cls:"");b.textContent=tx;b.onclick=fn;foot.appendChild(b)};
   if(!EP.marking)mk("Show model answer & mark →",()=>{saveEPDraft();EP.marking=true;renderEP();body.scrollTop=0},"primary");
   else mk("← Back to my answer",()=>{EP.marking=false;renderEP()});

@@ -1,5 +1,357 @@
 [
  {
+  "id": "trial-trifiro",
+  "v": 1,
+  "real": true,
+  "lec": 14,
+  "level": 2,
+  "noText": true,
+  "pdf": "papers/trifiro-prena-2021.pdf",
+  "title": "Active Instagram Use and Its Association With Self-Esteem and Well-Being",
+  "short": "Trial paper: Active Instagram use and self-esteem (Trifiro & Prena, 2021)",
+  "authors": "Trifiro, B. M.; Prena, K.",
+  "year": 2021,
+  "journal": "Technology, Mind, and Behavior",
+  "doi": "10.1037/tmb0000043",
+  "url": "https://doi.org/10.1037/tmb0000043",
+  "license": "CC BY-NC-ND 4.0",
+  "licNote": "Licensed CC BY-NC-ND 4.0 (creativecommons.org/licenses/by-nc-nd/4.0). The original PDF is shown unchanged for non-commercial study.",
+  "design": "Cross-sectional survey (mediation analysis)",
+  "citation": "Trifiro, B. M., & Prena, K. (2021). Active Instagram use and its association with self-esteem and well-being. Technology, Mind, and Behavior, 2(3), 266–270. https://doi.org/10.1037/tmb0000043",
+  "source": "",
+  "text": [],
+  "items": [
+   {
+    "key": "design",
+    "label": "General method",
+    "tag": "DESI",
+    "kind": "choice",
+    "prompt": "What is the research design?",
+    "options": [
+     "Cross-sectional survey (correlational) with mediation analysis",
+     "Randomised experiment",
+     "Longitudinal study with three waves",
+     "Meta-analysis"
+    ],
+    "ans": "Cross-sectional survey (correlational) with mediation analysis",
+    "model": "A one-time online survey of undergraduates, analysed with Hayes' PROCESS mediation models. Nothing was manipulated.",
+    "why": "Look at the Method and Data Analysis sections: questionnaires at one time point, no groups assigned."
+   },
+   {
+    "key": "cd",
+    "label": "Conceptual definition (active use)",
+    "tag": "CD",
+    "kind": "text",
+    "prompt": "Conceptually define ACTIVE SNS use.",
+    "accept": [
+     [
+      "connect|engag|interact|upload|lik|comment|post"
+     ]
+    ],
+    "model": "Using SNS to connect and engage with others (e.g. uploading pictures, liking or commenting on posts), rather than passively monitoring others' lives.",
+    "why": "Introduction: active use is contrasted with passive use (monitoring without engaging)."
+   },
+   {
+    "key": "cd2",
+    "label": "Conceptual definition (intensity)",
+    "tag": "CD2",
+    "kind": "text",
+    "prompt": "How do the authors conceptually define INTENSITY of use?",
+    "accept": [
+     [
+      "emotional|emotionally"
+     ],
+     [
+      "connect|attach|tie"
+     ]
+    ],
+    "model": "The strength of a user's emotional connection to SNS content / the platform.",
+    "why": "Stated in the section on Active SNS Usage, Intensity of Use, and Social Capital."
+   },
+   {
+    "key": "iv",
+    "label": "Predictor (IV)",
+    "tag": "IV",
+    "kind": "text",
+    "prompt": "What is the predictor variable?",
+    "accept": [
+     [
+      "active"
+     ]
+    ],
+    "model": "Active Instagram use.",
+    "why": ""
+   },
+   {
+    "key": "med",
+    "label": "Mediator",
+    "tag": "MED",
+    "kind": "text",
+    "prompt": "What is the mediating variable?",
+    "accept": [
+     [
+      "intens|emotional connection"
+     ]
+    ],
+    "model": "Intensity of Instagram use.",
+    "why": "A mediator explains HOW the predictor relates to the outcome: active use → more intense use → better outcomes."
+   },
+   {
+    "key": "dv",
+    "label": "Outcome variables (DVs)",
+    "tag": "DV",
+    "kind": "text",
+    "prompt": "What are the TWO outcome variables?",
+    "accept": [
+     [
+      "self esteem|selfesteem"
+     ],
+     [
+      "well|life satisfaction"
+     ]
+    ],
+    "model": "Self-esteem and (subjective) well-being.",
+    "why": ""
+   },
+   {
+    "key": "tf",
+    "label": "Theoretical framework",
+    "tag": "TF",
+    "kind": "choice",
+    "prompt": "Which theory forms the theoretical framework?",
+    "options": [
+     "Social capital theory",
+     "Social comparison theory",
+     "Self-determination theory",
+     "Uses and gratifications theory"
+    ],
+    "ans": "Social capital theory",
+    "model": "Social capital theory: relationships and networks give benefits such as belonging and connectedness.",
+    "why": "Social comparison is mentioned only as background on passive use."
+   },
+   {
+    "key": "tfm",
+    "label": "Mechanism",
+    "tag": "TFM",
+    "kind": "text",
+    "prompt": "In your own words, explain WHY active, intense use should raise self-esteem and well-being.",
+    "accept": [
+     [
+      "social capital|connect|belong|community"
+     ]
+    ],
+    "model": "Active and intense use generates social capital: users feel more connected to and part of their online community, which raises self-esteem and well-being.",
+    "why": ""
+   },
+   {
+    "key": "h1",
+    "label": "Hypothesis 1",
+    "tag": "H1",
+    "kind": "text",
+    "prompt": "State Hypothesis 1.",
+    "accept": [
+     [
+      "active"
+     ],
+     [
+      "self esteem|selfesteem"
+     ],
+     [
+      "intens|mediat"
+     ]
+    ],
+    "model": "Higher levels of active Instagram use will be associated with increased self-esteem, with intensity as a mediating variable.",
+    "why": ""
+   },
+   {
+    "key": "h2",
+    "label": "Hypothesis 2",
+    "tag": "H2",
+    "kind": "text",
+    "prompt": "State Hypothesis 2.",
+    "accept": [
+     [
+      "active"
+     ],
+     [
+      "well"
+     ],
+     [
+      "intens|mediat"
+     ]
+    ],
+    "model": "Higher levels of active Instagram use will be associated with increased well-being, with intensity as a mediating variable.",
+    "why": ""
+   },
+   {
+    "key": "sample",
+    "label": "Sample",
+    "tag": "SAMP",
+    "kind": "text",
+    "prompt": "How many usable responses were analysed, and who were they?",
+    "accept": [
+     [
+      "359"
+     ]
+    ],
+    "model": "359 usable responses (of 411 submitted) from US undergraduate college students; 34% male, 65.7% female, mean age 20.06.",
+    "why": ""
+   },
+   {
+    "key": "sampling",
+    "label": "Sampling method",
+    "tag": "SAMP",
+    "kind": "choice",
+    "prompt": "How were participants recruited?",
+    "options": [
+     "Snowball/convenience sampling via Facebook and Instagram posts, plus extra credit at one university",
+     "Simple random sampling from a national register",
+     "Stratified random sampling of US colleges",
+     "Cluster sampling of classrooms"
+    ],
+    "ans": "Snowball/convenience sampling via Facebook and Instagram posts, plus extra credit at one university",
+    "model": "Recruited through social media posts and extra credit; the abstract calls it a snowball sample. Not random, so generalisability is limited.",
+    "why": ""
+   },
+   {
+    "key": "od",
+    "label": "Operational definition (self-esteem)",
+    "tag": "OD",
+    "kind": "text",
+    "prompt": "How was SELF-ESTEEM measured?",
+    "accept": [
+     [
+      "rosenberg"
+     ]
+    ],
+    "model": "The Rosenberg Self-Esteem Scale: 10 statements on a 5-point Likert scale (α = .89).",
+    "why": ""
+   },
+   {
+    "key": "od2",
+    "label": "Operational definition (well-being)",
+    "tag": "OD2",
+    "kind": "text",
+    "prompt": "How was WELL-BEING measured?",
+    "accept": [
+     [
+      "satisfaction with life|swls|life satisfaction"
+     ]
+    ],
+    "model": "The Satisfaction With Life Scale: 5 Likert items (α = .86).",
+    "why": ""
+   },
+   {
+    "key": "rel",
+    "label": "Reliability",
+    "tag": "REL",
+    "kind": "choice",
+    "prompt": "Which measure had the LOWEST internal consistency (Cronbach's α)?",
+    "options": [
+     "Active use (α = .73)",
+     "Intensity (α = .83)",
+     "Self-esteem (α = .89)",
+     "Well-being (α = .86)"
+    ],
+    "ans": "Active use (α = .73)",
+    "model": "All are acceptable (≥ .70), but the adapted active-use measure is the weakest.",
+    "why": ""
+   },
+   {
+    "key": "res",
+    "label": "Hypothesis 1 result",
+    "tag": "RES",
+    "kind": "choice",
+    "prompt": "What did the mediation analysis show for Hypothesis 1?",
+    "options": [
+     "Supported: the indirect effect through intensity was significant, and the direct effect was not",
+     "Not supported: active use was unrelated to self-esteem",
+     "Supported, but intensity was not a mediator",
+     "Only partly supported because p > .05"
+    ],
+    "ans": "Supported: the indirect effect through intensity was significant, and the direct effect was not",
+    "model": "ab = 0.11, 95% CI [0.0004, 0.22], did not include zero; direct effect c' = 0.08, p = .401.",
+    "why": ""
+   },
+   {
+    "key": "eff",
+    "label": "Effect size",
+    "tag": "EFF",
+    "kind": "choice",
+    "prompt": "How strong was the correlation between active use and self-esteem (r = .13)?",
+    "options": [
+     "Weak",
+     "Moderate",
+     "Strong",
+     "Perfect"
+    ],
+    "ans": "Weak",
+    "model": "The authors themselves call it 'weak' and 'slight'.",
+    "why": ""
+   },
+   {
+    "key": "causal",
+    "label": "Causal claims",
+    "tag": "CAUS",
+    "kind": "choice",
+    "prompt": "Can the study conclude that active Instagram use CAUSES higher self-esteem?",
+    "options": [
+     "No: the cross-sectional survey can only show associations",
+     "Yes: mediation analysis proves causation",
+     "Yes: the sample was large enough",
+     "Yes: all hypotheses were supported"
+    ],
+    "ans": "No: the cross-sectional survey can only show associations",
+    "model": "The authors admit it is 'impossible to assert causality', yet the abstract says usage patterns 'impact' outcomes, which overclaims.",
+    "why": ""
+   },
+   {
+    "key": "err",
+    "label": "Reporting error",
+    "tag": "ERR",
+    "kind": "choice",
+    "prompt": "Which reporting error can you spot in the Method?",
+    "options": [
+     "The Rosenberg Self-Esteem Scale is cited as Diener et al. (1985), the Satisfaction With Life Scale paper",
+     "The sample size is never reported",
+     "No hypotheses are stated",
+     "The DOI is missing"
+    ],
+    "ans": "The Rosenberg Self-Esteem Scale is cited as Diener et al. (1985), the Satisfaction With Life Scale paper",
+    "model": "Correct source: Rosenberg, M. (1965). Society and the adolescent self-image. Princeton University Press. The authors also say the SWLS measures affect AND life satisfaction, but it only measures life satisfaction.",
+    "why": ""
+   },
+   {
+    "key": "lim",
+    "label": "Limitation",
+    "tag": "LIM",
+    "kind": "text",
+    "prompt": "Name ONE limitation the authors acknowledge.",
+    "accept": [
+     [
+      "caus|cross sectional|effect size|weak|small|mutually exclusive|passive|survey"
+     ]
+    ],
+    "model": "Causality can't be asserted; weak effect sizes; active and passive use are not mutually exclusive categories; survey research has flaws.",
+    "why": ""
+   },
+   {
+    "key": "fut",
+    "label": "Future research",
+    "tag": "FUT",
+    "kind": "text",
+    "prompt": "Suggest ONE direction for future research the authors give.",
+    "accept": [
+     [
+      "passive|experiment|interview|observ|measure|other variable"
+     ]
+    ],
+    "model": "Study passive use and lack of intensity; use experiments, interviews or behavioural observation; develop a measure of frequency and intensity of usage patterns; examine other variables affecting outcomes.",
+    "why": ""
+   }
+  ]
+ },
+ {
   "id": "r-PMC5544206",
   "v": 3,
   "real": true,
