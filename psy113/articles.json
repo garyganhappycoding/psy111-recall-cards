@@ -352,6 +352,298 @@
   ]
  },
  {
+  "id": "past-williams",
+  "v": 1,
+  "real": true,
+  "lec": 14,
+  "level": 2,
+  "noText": true,
+  "past": true,
+  "title": "Experiencing Physical Warmth Promotes Interpersonal Warmth",
+  "short": "Past year 2023: Physical warmth promotes interpersonal warmth (Williams & Bargh, 2008)",
+  "authors": "Williams, L. E.; Bargh, J. A.",
+  "year": 2008,
+  "journal": "Science",
+  "doi": "10.1126/science.1162548",
+  "url": "https://doi.org/10.1126/science.1162548",
+  "license": "© AAAS (not openly licensed)",
+  "licNote": "Not openly licensed, so the article isn't reproduced here. Use the copy attached to the August 2023 past-year paper, or open it on Science (your HELP library login may be needed).",
+  "design": "Two between-subjects experiments",
+  "citation": "Williams, L. E., & Bargh, J. A. (2008). Experiencing physical warmth promotes interpersonal warmth. Science, 322(5901), 606–607. https://doi.org/10.1126/science.1162548",
+  "source": "",
+  "text": [],
+  "items": [
+   {
+    "key": "cd",
+    "label": "Conceptual definition",
+    "tag": "CD",
+    "kind": "text",
+    "prompt": "Conceptually define “interpersonal warmth”.",
+    "accept": [
+     [
+      "friend|help|trust"
+     ]
+    ],
+    "model": "A constellation of traits related to the perceived favourability of another person's intentions toward us, including friendliness, helpfulness and trustworthiness.",
+    "why": "Introduction, citing Fiske et al. (2007)."
+   },
+   {
+    "key": "iv",
+    "label": "Independent variable",
+    "tag": "IV",
+    "kind": "text",
+    "prompt": "What is the IV (in both studies)?",
+    "accept": [
+     [
+      "warm|temperat|hot|cold"
+     ]
+    ],
+    "model": "Physical temperature: warm vs cold (hot vs iced coffee in Study 1; hot vs cold therapeutic pad in Study 2).",
+    "why": ""
+   },
+   {
+    "key": "dv1",
+    "label": "DV, Study 1",
+    "tag": "DV1",
+    "kind": "text",
+    "prompt": "What was measured in Study 1?",
+    "accept": [
+     [
+      "warm|personality|trait|impression|rat"
+     ]
+    ],
+    "model": "Ratings of the target person ('Person A') on 10 personality traits, especially warmth-related traits.",
+    "why": ""
+   },
+   {
+    "key": "dv2",
+    "label": "DV, Study 2",
+    "tag": "DV2",
+    "kind": "text",
+    "prompt": "What was the DV in Study 2?",
+    "accept": [
+     [
+      "reward|gift|choice|chose|friend"
+     ]
+    ],
+    "model": "Choice of reward: a gift for a friend (prosocial) vs a reward for oneself.",
+    "why": ""
+   },
+   {
+    "key": "tf",
+    "label": "Theoretical framework",
+    "tag": "TF",
+    "kind": "choice",
+    "prompt": "Which ideas form the theoretical framework? (pick the best)",
+    "options": [
+     "Attachment theory (Harlow, Bowlby) + concepts grounded in physical experience + the insula processing both kinds of warmth",
+     "Social capital theory",
+     "Cognitive dissonance theory",
+     "Social comparison theory"
+    ],
+    "ans": "Attachment theory (Harlow, Bowlby) + concepts grounded in physical experience + the insula processing both kinds of warmth",
+    "model": "Early physical warmth from caregivers links physical and psychological warmth; the insula processes both; priming works without awareness.",
+    "why": ""
+   },
+   {
+    "key": "harlow",
+    "label": "Harlow's evidence",
+    "tag": "HARL",
+    "kind": "text",
+    "prompt": "What did Harlow's monkey studies show, and why does it matter here?",
+    "accept": [
+     [
+      "cloth"
+     ],
+     [
+      "wire|food|warm"
+     ]
+    ],
+    "model": "Infant monkeys preferred a warm cloth mother over a wire mother that provided food: contact comfort and warmth mattered beyond nourishment, linking physical warmth to attachment.",
+    "why": ""
+   },
+   {
+    "key": "insula",
+    "label": "Brain region",
+    "tag": "INSU",
+    "kind": "text",
+    "prompt": "Which brain region processes both physical temperature and interpersonal warmth/trust?",
+    "accept": [
+     [
+      "insula"
+     ]
+    ],
+    "model": "The insula (insular cortex).",
+    "why": ""
+   },
+   {
+    "key": "hyp",
+    "label": "Overall hypothesis",
+    "tag": "HYP",
+    "kind": "text",
+    "prompt": "State the overall hypothesis.",
+    "accept": [
+     [
+      "warm"
+     ],
+     [
+      "interpersonal|feeling|trust|other"
+     ]
+    ],
+    "model": "Experiences of physical warmth (or coldness) would increase feelings of interpersonal warmth (or coldness), without the person's awareness of this influence.",
+    "why": ""
+   },
+   {
+    "key": "design",
+    "label": "Design",
+    "tag": "DESI",
+    "kind": "choice",
+    "prompt": "What design did both studies use?",
+    "options": [
+     "Between-subjects experiments",
+     "Cross-sectional surveys",
+     "Longitudinal correlational study",
+     "Case studies"
+    ],
+    "ans": "Between-subjects experiments",
+    "model": "Temperature was manipulated and each participant experienced only one condition.",
+    "why": ""
+   },
+   {
+    "key": "n1",
+    "label": "Study 1 participants",
+    "tag": "N1",
+    "kind": "text",
+    "prompt": "How many took part in Study 1, and who were they?",
+    "accept": [
+     [
+      "41"
+     ]
+    ],
+    "model": "41 undergraduates, mostly white and female, mean age 18.5.",
+    "why": ""
+   },
+   {
+    "key": "proc1",
+    "label": "Study 1 procedure",
+    "tag": "PROC",
+    "kind": "text",
+    "prompt": "How was temperature manipulated in Study 1?",
+    "accept": [
+     [
+      "coffee|cup"
+     ]
+    ],
+    "model": "A confederate (blind to hypotheses) asked participants in the lift to hold her hot or iced coffee briefly while she wrote down their name.",
+    "why": ""
+   },
+   {
+    "key": "meas1",
+    "label": "Study 1 measure",
+    "tag": "MEAS",
+    "kind": "text",
+    "prompt": "How was impression of the target measured?",
+    "accept": [
+     [
+      "asch|person a|10|trait|bipolar"
+     ]
+    ],
+    "model": "Asch's procedure: read about 'Person A' (intelligent, skilful, industrious, determined, practical, cautious), then rate them on 10 bipolar traits; half related to warmth, half unrelated.",
+    "why": ""
+   },
+   {
+    "key": "res1",
+    "label": "Study 1 result",
+    "tag": "RES1",
+    "kind": "choice",
+    "prompt": "What did Study 1 find?",
+    "options": [
+     "Hot-coffee participants rated the target as warmer, with no effect on unrelated traits",
+     "Iced-coffee participants rated the target as warmer",
+     "Coffee changed ratings on all traits equally (a halo effect)",
+     "No differences between conditions"
+    ],
+    "ans": "Hot-coffee participants rated the target as warmer, with no effect on unrelated traits",
+    "model": "M = 4.71 vs 4.25, F(1, 39) = 4.08, p = .05; unrelated traits F = 0.67, n.s.: specific to warmth, not mood/halo.",
+    "why": ""
+   },
+   {
+    "key": "n2",
+    "label": "Study 2 participants",
+    "tag": "N2",
+    "kind": "text",
+    "prompt": "How many took part in Study 2?",
+    "accept": [
+     [
+      "53"
+     ]
+    ],
+    "model": "A separate group of 53 participants.",
+    "why": ""
+   },
+   {
+    "key": "proc2",
+    "label": "Study 2 procedure",
+    "tag": "PROC",
+    "kind": "text",
+    "prompt": "How was temperature manipulated in Study 2, and why was it changed?",
+    "accept": [
+     [
+      "pad|therapeutic|icy"
+     ]
+    ],
+    "model": "Participants held a hot or cold therapeutic (Icy Hot) pad as a 'product evaluation'. The experimenter was blind to condition, fixing Study 1's problem that the confederate knew the condition.",
+    "why": ""
+   },
+   {
+    "key": "res2",
+    "label": "Study 2 result",
+    "tag": "RES2",
+    "kind": "choice",
+    "prompt": "What did Study 2 find?",
+    "options": [
+     "Cold-pad participants mostly chose a reward for themselves (75%); warm-pad participants more often chose a gift for a friend (54%)",
+     "Warm-pad participants mostly chose a reward for themselves",
+     "Everyone chose the ice-cream certificate",
+     "Temperature had a main effect but framing did not matter"
+    ],
+    "ans": "Cold-pad participants mostly chose a reward for themselves (75%); warm-pad participants more often chose a gift for a friend (54%)",
+    "model": "Significant temperature × framing interaction (B = 2.85, p < .05); no main effects.",
+    "why": ""
+   },
+   {
+    "key": "aware",
+    "label": "Awareness",
+    "tag": "AWAR",
+    "kind": "choice",
+    "prompt": "Were participants aware of the effect of the temperature?",
+    "options": [
+     "No: the effect happened without their awareness",
+     "Yes: they said the coffee made them kinder",
+     "Only in Study 2",
+     "The study did not consider awareness"
+    ],
+    "ans": "No: the effect happened without their awareness",
+    "model": "Participants showed no awareness of the impact on their judgements: a priming effect.",
+    "why": ""
+   },
+   {
+    "key": "lim",
+    "label": "Critique",
+    "tag": "LIM",
+    "kind": "text",
+    "prompt": "Name ONE limitation of these studies.",
+    "accept": [
+     [
+      "sample|small|41|53|undergrad|female|white|confederate|blind|p = 05|p 05|05|borderline|generali|lab|artificial|short"
+     ]
+    ],
+    "model": "Small, homogeneous student samples (41 and 53, mostly white, female); Study 1's confederate knew the condition; Study 1's p = .05 is borderline; brief lab manipulations may not generalise to real life.",
+    "why": ""
+   }
+  ]
+ },
+ {
   "id": "r-PMC5544206",
   "v": 3,
   "real": true,

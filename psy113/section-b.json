@@ -1552,5 +1552,179 @@
 }
 ]
 }
+],
+"past-williams": [
+{
+"label": "(a)",
+"q": "Conceptual definition for “interpersonal warmth”.",
+"marks": 3,
+"model": "Interpersonal warmth refers to a constellation of traits related to the perceived favourability of the other person's intentions toward us, including friendliness, helpfulness and trustworthiness (Fiske et al., 2007).",
+"points": [
+{
+"t": "A set/constellation of traits about how favourable the other person's intentions toward us are",
+"m": 1
+},
+{
+"t": "Names traits: friendliness, helpfulness, trustworthiness",
+"m": 1
+},
+{
+"t": "Explains it as a judgement of whether someone is a friend/non-foe (first-pass evaluation)",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. Note: state only 3 variables from the study.",
+"marks": 3,
+"model": "IV: physical temperature (warm vs cold: hot vs iced coffee in Study 1; hot vs cold therapeutic pad in Study 2). DV Study 1: ratings of the target person's personality warmth (warm-related traits). DV Study 2: choice of reward for a friend (prosocial) vs for oneself.",
+"points": [
+{
+"t": "IV: physical warmth vs coldness (coffee / therapeutic pad)",
+"m": 1
+},
+{
+"t": "DV Study 1: perceived interpersonal warmth of the target person",
+"m": 1
+},
+{
+"t": "DV Study 2: reward chosen for a friend vs for self",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework.",
+"marks": 10,
+"model": "The framework combines attachment theory, embodied/metaphor-based cognition and neuroscience. (1) Harlow showed infant monkeys preferred a warm cloth mother over a wire mother that gave food; contact comfort and warmth mattered beyond nourishment. (2) Bowlby's attachment theory argues for an innate need for physical contact with caregivers. Because infants repeatedly experience physical warmth from trustworthy caregivers, a close mental association develops between physical warmth and psychological (interpersonal) warmth. (3) Asch and cognitive linguists argue abstract psychological concepts are metaphorically based on concrete physical experiences; objects and events producing the same affective response are categorised together in memory, so feeling a warm cup can activate feelings of trust and comfort. (4) The insula processes both physical temperature and interpersonal warmth/trust, so the two share neural processing. (5) Priming: concepts activated by physical warmth stay active briefly and influence later judgements and behaviour without awareness. Evaluation: strong: it explains HOW and WHY physical warmth should affect interpersonal warmth, drawing on several converging theories and lines of evidence.",
+"points": [
+{
+"t": "Harlow's monkeys: warm cloth mother preferred over the feeding wire mother",
+"m": 2
+},
+{
+"t": "Bowlby's attachment theory: early physical warmth from caregivers → physical and interpersonal warmth become linked",
+"m": 2
+},
+{
+"t": "Metaphor/embodiment: abstract concepts grounded in physical experience; same affective response → categorised together",
+"m": 2
+},
+{
+"t": "Insula processes both physical temperature and trust/interpersonal warmth",
+"m": 2
+},
+{
+"t": "Priming without awareness explains the effect on later judgement/behaviour",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Hypotheses. Note: specify the hypothesis for Study 1 and Study 2.",
+"marks": 6,
+"model": "Overall: experiences of physical warmth (or coldness) would increase feelings of interpersonal warmth (or coldness), without the person's awareness of this influence. Study 1: participants who briefly held hot (vs iced) coffee would judge a target person as having a warmer personality. Study 2: participants who evaluated the hot pad would be more likely to choose the interpersonally warmer option of a reward for a friend, whereas those who evaluated the cold pad would be more likely to choose the reward for themselves.",
+"points": [
+{
+"t": "General hypothesis: physical warmth → interpersonal warmth, without awareness",
+"m": 2
+},
+{
+"t": "Study 1: hot coffee → target rated as warmer",
+"m": 2
+},
+{
+"t": "Study 2: hot pad → reward for a friend; cold pad → reward for self",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method (Study 1). Detail the design, participants, measure and procedures, using headers.",
+"marks": 9,
+"model": "Design: experiment, between-subjects; one IV with two conditions (hot vs iced coffee). Participants: 41 undergraduates, mostly white and female, mean age 18.5 years, assigned to one of two temperature conditions. Measure: personality impression questionnaire following Asch's procedure: participants read that 'Person A' was intelligent, skilful, industrious, determined, practical and cautious, then rated Person A on 10 personality traits on bipolar scales (trait vs its opposite; 1 = cold, 7 = warm); half the traits related to the warm-cold dimension, half unrelated. Procedure: a confederate blind to the hypotheses met each participant in the lobby carrying coffee, a clipboard and two textbooks; in the lift she casually asked the participant to hold the coffee cup (hot or iced) briefly while she wrote down their name and time, then took it back. In the lab, participants completed the impression questionnaire.",
+"points": [
+{
+"t": "Design: between-subjects experiment, hot vs iced coffee",
+"m": 2
+},
+{
+"t": "Participants: 41 undergraduates; mostly white, female, mean age 18.5",
+"m": 2
+},
+{
+"t": "Measure: Asch-style impression questionnaire; 10 bipolar traits, half warmth-related",
+"m": 2
+},
+{
+"t": "Procedure: blind confederate asks participant to hold the cup in the lift",
+"m": 2
+},
+{
+"t": "Procedure: then rate 'Person A' in the lab",
+"m": 1
+}
+]
+},
+{
+"label": "(f)",
+"q": "Method (Study 2). Detail the design, participants, measure and procedures, using headers.",
+"marks": 9,
+"model": "Design: experiment, between-subjects: pad temperature (hot vs cold), with reward framing counterbalanced. Participants: a separate group of 53 participants. Measure: choice of reward (the DV): a Snapple drink or a $1 gift certificate to a local ice-cream shop, framed either as a gift to 'treat a friend' or a reward for themselves; half chose between Snapple for self vs certificate for a friend, half the reverse. Procedure: under the guise of a product evaluation, participants briefly held and rated the effectiveness of a hot or cold Icy Hot therapeutic pad, retrieved directly by themselves; the experimenter was blind to condition and didn't interact with them until all measures were complete (fixing Study 1's confederate-awareness problem). They then chose their reward.",
+"points": [
+{
+"t": "Design: between-subjects experiment, hot vs cold pad",
+"m": 2
+},
+{
+"t": "Participants: separate sample of 53",
+"m": 1
+},
+{
+"t": "Measure: reward choice, for a friend (prosocial) vs self; Snapple vs ice-cream certificate",
+"m": 2
+},
+{
+"t": "Counterbalanced framing",
+"m": 1
+},
+{
+"t": "Procedure: 'product evaluation' cover story; experimenter blind to condition",
+"m": 3
+}
+]
+},
+{
+"label": "(g)",
+"q": "Main findings. Note: specify the main finding for Study 1 and Study 2.",
+"marks": 10,
+"model": "Study 1: participants who briefly held the hot coffee rated the target as significantly warmer (M = 4.71) than those who held iced coffee (M = 4.25), F(1, 39) = 4.08, p = .05. The coffee did not affect ratings on traits unrelated to warmth (F(1, 39) = 0.67, n.s.), so the effect was specific to interpersonal warmth, not a general mood or halo effect. Study 2: a significant pad temperature × framing interaction (logistic regression B = 2.85, p < .05): regardless of gift type, cold-pad participants were more likely to choose the gift for themselves (75%) than for a friend (25%), while warm-pad participants were more likely to choose the gift for a friend (54%) than for themselves (46%). No main effects of temperature or framing. Overall: physical temperature affects impressions of, and prosocial behaviour toward, others without awareness.",
+"points": [
+{
+"t": "Study 1: hot coffee → target rated warmer (4.71 vs 4.25, p = .05)",
+"m": 3
+},
+{
+"t": "Study 1: no effect on unrelated traits → not mood/halo",
+"m": 2
+},
+{
+"t": "Study 2: cold pad → reward for self (75%)",
+"m": 2
+},
+{
+"t": "Study 2: warm pad → gift for friend (54%)",
+"m": 2
+},
+{
+"t": "Overall conclusion: physical warmth promotes interpersonal warmth, without awareness",
+"m": 1
+}
+]
+}
 ]
 }

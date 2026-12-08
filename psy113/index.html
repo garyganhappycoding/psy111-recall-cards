@@ -461,7 +461,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
     <div class="exambox fpbox">
       <div><h2 class="xh">Final exam paper</h2><p class="note">A full mock of the real PSY113 final, built from the Lecture 14 topic tips, the August 2023 paper and the practice questions. <b>Section A:</b> 50 MCQs, 1 mark each, arranged by topic like the real paper. <b>Section B:</b> one real journal article with 7 short-answer questions (50 marks). You see no answers until you submit; then Section A is marked for you and you mark Section B against the model answers.</p></div>
       <div class="field"><span class="label">Paper</span><div class="seg" role="group" aria-label="Paper sections" id="fp-part"><button data-p="full">Full paper (A + B)</button><button data-p="A">Section A only</button><button data-p="B">Section B only</button></div></div>
-      <div class="field"><span class="label">Section B article</span><div class="seg" role="group" aria-label="Section B article" id="fp-art"><button data-a="trial">Trial paper: Trifiro &amp; Prena (2021)</button><button data-a="random">A random practice article</button></div></div>
+      <div class="field"><span class="label">Section B article</span><div class="seg" role="group" aria-label="Section B article" id="fp-art"><button data-a="trial">Trial paper: Trifiro &amp; Prena (2021)</button><button data-a="past">Past year 2023: Williams &amp; Bargh (2008)</button><button data-a="random">A random practice article</button></div></div>
       <div class="field"><span class="label">Timer</span><div class="seg" role="group" aria-label="Timer" id="fp-time"><button data-t="1">Real time limit</button><button data-t="0">No timer</button></div><span class="hint" id="fp-timehint"></span></div>
       <div class="sheet-foot"><button class="btn primary" id="fp-go">Start the paper</button><button class="btn" id="fp-resume" hidden>Resume my unfinished paper</button></div>
       <div class="field" id="fp-histbox" hidden><span class="label">Your past papers</span><ol class="exhist" id="fp-hist"></ol></div>
@@ -1437,6 +1437,10 @@ $("#ex-go").onclick=()=>{const items=pickExam(exN);if(items.length)startQuiz(ite
 let SECB={},FP=null,fpTick=null;
 let fpPart=store.get("p113-fppart","full"),fpTimed=store.get("p113-fptimed",1),fpArtPick=store.get("p113-fpart","trial");
 // the trial-paper article: shown as the original, unaltered PDF (CC BY-NC-ND 4.0 allows non-commercial redistribution with credit, no changes)
+// the Aug 2023 past-year article (Science, not openly licensed): linked, not reproduced
+const PASTY={id:"past-williams",url:"https://doi.org/10.1126/science.1162548",title:"Experiencing Physical Warmth Promotes Interpersonal Warmth",
+  citation:"Williams, L. E., & Bargh, J. A. (2008). Experiencing physical warmth promotes interpersonal warmth. Science, 322(5901), 606–607. https://doi.org/10.1126/science.1162548",
+  licence:"This article isn't openly licensed, so it can't be shown here. Use the copy attached to your August 2023 past-year paper, or open it on Science (HELP library login may be needed)."};
 const TRIAL={id:"trial-trifiro",pdf:"papers/trifiro-prena-2021.pdf",title:"Active Instagram Use and Its Association With Self-Esteem and Well-Being",
   citation:"Trifiro, B. M., & Prena, K. (2021). Active Instagram use and its association with self-esteem and well-being. Technology, Mind, and Behavior, 2(3), 266–270. https://doi.org/10.1037/tmb0000043",
   licence:"Licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/). Reproduced unchanged for non-commercial study."};
@@ -1472,9 +1476,9 @@ function pickPaperA(){
 function startPaper(){
   const part=fpPart;const now=Date.now();
   const arts=ARTS.filter(a=>SECB[a.id]);const lastArt=store.get("p113-fplastart","");
-  const art=part==="A"?null:fpArtPick==="trial"&&SECB[TRIAL.id]?TRIAL:(shuffleArr(arts.filter(a=>a.id!==lastArt))[0]||arts[0]);
+  const art=part==="A"?null:fpArtPick==="trial"&&SECB[TRIAL.id]?TRIAL:fpArtPick==="past"&&SECB[PASTY.id]?PASTY:(shuffleArr(arts.filter(a=>a.id!==lastArt))[0]||arts[0]);
   FP={part,started:now,limit:fpTimed?fpLimit(part):0,mcq:part==="B"?[]:pickPaperA(),art:art?art.id:null,ans:{},i:0,view:part==="B"?"B":"A",submitted:false,ticks:{}};
-  if(art&&art!==TRIAL)store.set("p113-fplastart",art.id);
+  if(art&&art!==TRIAL&&art!==PASTY)store.set("p113-fplastart",art.id);
   store.set("p113-fpseen",[...FP.mcq.map(x=>x.id),...store.get("p113-fpseen",[])].slice(0,200));
   savePaper();openPaper();
 }
@@ -1484,7 +1488,7 @@ function fpLeft(){return Math.max(0,Math.round((FP.started+FP.limit*1000-Date.no
 function fmtClock(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":":"")+String(m).padStart(h?2:1,"0")+":"+String(x).padStart(2,"0")}
 function tickPaper(){if(!FP||FP.submitted){clearInterval(fpTick);return}const t=$("#fp-timer"),l=fpLeft();t.hidden=false;t.textContent="⏱ "+fmtClock(l);t.classList.toggle("low",l<600);if(l<=0){clearInterval(fpTick);submitPaper(true)}}
 function closePaper(){clearInterval(fpTick);$("#fpscrim").hidden=true;savePaper();renderExam()}
-function fpArt(){return !FP.art?null:FP.art===TRIAL.id?TRIAL:ARTS.find(a=>a.id===FP.art)}
+function fpArt(){return !FP.art?null:FP.art===TRIAL.id?TRIAL:FP.art===PASTY.id?PASTY:ARTS.find(a=>a.id===FP.art)}
 function fpTabs(){
   const tb=$("#fp-tabs");tb.innerHTML="";const tabs=[];
   if(FP.mcq.length)tabs.push(["A","Section A"]);if(FP.art)tabs.push(["B","Section B"]);if(FP.submitted)tabs.unshift(["R","Results"]);
@@ -1520,6 +1524,8 @@ function renderPaper(){
     const h=document.createElement("h5");h.style.fontSize="17px";h.textContent=a.title;const c=document.createElement("div");c.className="cite";left.append(h,c);
     if(a.pdf){c.textContent=`${a.citation} · ${a.licence} `;const l=document.createElement("a");l.href=a.pdf;l.target="_blank";l.rel="noopener";l.textContent="Open the PDF in a new tab";c.appendChild(l);
       const fr=document.createElement("iframe");fr.src=a.pdf+"#view=FitH";fr.title=a.title;fr.className="fp-pdf";left.appendChild(fr)}
+    else if(a.url&&!a.text){c.textContent=`${a.citation} · ${a.licence} `;const l=document.createElement("a");l.href=a.url;l.target="_blank";l.rel="noopener";l.textContent="Open the article on Science";c.appendChild(l);
+      const tip=document.createElement("div");tip.className="fp-box";tip.textContent="Exam conditions: read the article from your past-year paper copy, then answer on the right. The parts and marks match the real August 2023 Section B.";left.appendChild(tip)}
     else{c.textContent=`${a.citation} · CC BY, reproduced with attribution (figures, tables and references omitted).`;
       a.text.forEach(sec=>{const hh=document.createElement("h5");hh.textContent=sec.h;const pp=document.createElement("p");pp.textContent=sec.s.join(" ");left.append(hh,pp)})}
     const intro=document.createElement("div");intro.className="fp-qn";intro.textContent=`Section B · 1 question × 50 marks. Based on the article, identify and describe the following. Point form is fine if you write complete sentences.`;right.appendChild(intro);
@@ -1589,9 +1595,9 @@ function renderArts(){
   ARTS.forEach((a,i)=>{const b=document.createElement("button");b.className="artcard";const [lv,col]=levelInfo(a.level);b.style.setProperty("--lv",col);
     const st=artSt(a);
     b.innerHTML=`<span class="lvl"></span><h4></h4><span class="meta"></span><span class="best"></span>`;
-    b.querySelector(".lvl").textContent=(a.lec?`Lecture ${a.lec} article · `:`Article ${i+1-ARTS.filter(x=>x.lec).length} · `)+lv;b.querySelector("h4").textContent=a.short||a.title;
+    b.querySelector(".lvl").textContent=(a.past?"Past year paper (Aug 2023) · ":a.id==="trial-trifiro"?"Trial paper · ":a.lec?`Lecture ${a.lec} article · `:`Article ${i+1-ARTS.filter(x=>x.lec).length} · `)+lv;b.querySelector("h4").textContent=a.short||a.title;
     const wc=a.text.reduce((n,sec)=>n+sec.s.join(" ").split(" ").length,0);
-    b.querySelector(".meta").textContent=`${a.design} · ${a.items.length} things to find`+(a.noText?` · ${a.journal} (${a.year}) · ${a.pdf?"original PDF":"use your lecture PDF"}`:a.real?` · ${a.journal} (${a.year}) · ~${Math.round(wc/100)*100} words`:a.based_on?` · based on ${(a.based_on.match(/^[^(]*\(\d{4}\)/)||[a.based_on])[0]}`:"");
+    b.querySelector(".meta").textContent=`${a.design} · ${a.items.length} things to find`+(a.noText?` · ${a.journal} (${a.year}) · ${a.pdf?"original PDF":a.past?"use the copy attached to your past-year paper":"use your lecture PDF"}`:a.real?` · ${a.journal} (${a.year}) · ~${Math.round(wc/100)*100} words`:a.based_on?` · based on ${(a.based_on.match(/^[^(]*\(\d{4}\)/)||[a.based_on])[0]}`:"");
     b.querySelector(".best").textContent=st&&st.best!=null?`Best score: ${st.best}%`:"Not tried yet";
     b.onclick=()=>openArticle(a.id);g.appendChild(b)});
 }
@@ -1608,6 +1614,7 @@ function openArticle(id){
   const tx=$("#a-text");tx.innerHTML="";
   if(a.pdf){const fr=document.createElement("iframe");fr.src=a.pdf+"#view=FitH";fr.title=a.title;fr.className="fp-pdf";fr.style.height="100%";tx.appendChild(fr);
     const op=document.createElement("a");op.href=a.pdf;op.target="_blank";op.rel="noopener";op.className="btn";op.style.margin="8px 0";op.textContent="Open the PDF in a new tab";tx.prepend(op)}
+  if(a.noText&&!a.pdf){const n=document.createElement("div");n.className="fp-box";n.style.margin="12px";n.textContent=a.licNote+" ";if(a.url){const l=document.createElement("a");l.href=a.url;l.target="_blank";l.rel="noopener";l.textContent="Open the article on the journal's site";n.appendChild(l)}tx.appendChild(n)}
   a.text.forEach((sec,si)=>{const h=document.createElement("h5");h.textContent=sec.h;tx.appendChild(h);const p=document.createElement("p");
     sec.s.forEach((t,j)=>{const sp=document.createElement("span");sp.className="sent";sp.dataset.id=sentId(si,j);sp.textContent=t;sp.onclick=()=>pickSentence(sp.dataset.id);p.append(sp," ")});tx.appendChild(p)});
   $("#a-tcount").textContent=`(${a.items.length})`;
