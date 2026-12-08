@@ -1,0 +1,1378 @@
+{
+"r-PMC5798770": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “test anxiety”.",
+"marks": 3,
+"model": "Test anxiety is a form of academic stress: the nervousness and worry a student feels before or during an examination.",
+"points": [
+{
+"t": "Describes it as a form of academic stress / anxiety",
+"m": 1
+},
+{
+"t": "Linked specifically to tests or examinations",
+"m": 1
+},
+{
+"t": "Mentions nervousness/worry before or during the exam",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "IV: type of writing (expressive writing of positive emotions vs writing about daily activities). DV: test anxiety after the intervention (Test Anxiety Scale score). Other variable: gender (examined as a possible moderator) / pre-test test anxiety (baseline).",
+"points": [
+{
+"t": "IV: type of writing (positive-emotion expressive writing vs control writing)",
+"m": 1
+},
+{
+"t": "DV: test anxiety (TAS score) after the intervention",
+"m": 1
+},
+{
+"t": "A third variable correctly named, e.g. gender or pre-test anxiety",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe how the authors explain why the variables should be related, and comment on its strength.",
+"marks": 10,
+"model": "The authors argue that expressive writing helps people process emotions and that writing about POSITIVE emotions may help students reappraise test situations, lowering anxiety (cognitive reappraisal through emotional expression). Positive emotions broaden thinking and build coping resources. They add a cultural rationale: Chinese culture tends to suppress the expression of negative emotions, so writing about positive emotions fits students better than classic writing about traumatic events. Past studies of expressive writing reducing anxiety are cited as support. Evaluation: the framework is an explanatory mechanism rather than a fully developed, formally named model; the reappraisal mechanism is proposed but not measured directly, so it is moderately strong.",
+"points": [
+{
+"t": "Identifies the mechanism: emotional expression → cognitive reappraisal of the test situation",
+"m": 2
+},
+{
+"t": "Explains why POSITIVE emotion writing is expected to reduce anxiety",
+"m": 2
+},
+{
+"t": "Mentions the cultural rationale (Chinese culture suppresses negative emotions)",
+"m": 2
+},
+{
+"t": "Notes it is supported by past expressive-writing research",
+"m": 2
+},
+{
+"t": "Evaluates it: an explanatory mechanism, not tested directly / not a formally named model",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research question and hypothesis.",
+"marks": 6,
+"model": "RQ: Does training in expressive writing of positive emotions reduce test anxiety in senior-high-school students? Hypothesis: Expressive writing of positive emotion would reduce senior-high-school students' test anxiety (the EW group would show lower post-test anxiety than the control writing group).",
+"points": [
+{
+"t": "Research question stated as a question about the effect of positive expressive writing on test anxiety",
+"m": 2
+},
+{
+"t": "Hypothesis states a directional prediction (reduction in test anxiety)",
+"m": 2
+},
+{
+"t": "Specifies the comparison/population (EW vs control group; senior-high-school students)",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: randomised controlled trial (experimental, pre-test/post-test with an experimental and a control group). Participants: 200 second-grade students from three senior high schools in Xinxiang screened; 75 with severe test anxiety (21 male, 54 female, mean age 16.84) recruited. Measures: Sarason's Test Anxiety Scale (37 yes/no items, yes = 1; 20+ = severe anxiety). Procedure: students were randomly assigned using random computer numbers (odd = EW, even = CW). The EW group wrote about the positive emotions they felt each day, 20 minutes a day for 30 consecutive days; the CW group wrote about daily activities for the same time. Test anxiety was measured before and after the intervention.",
+"points": [
+{
+"t": "Design: RCT / experiment with random assignment",
+"m": 2
+},
+{
+"t": "Design: pre-test and post-test, two groups",
+"m": 1
+},
+{
+"t": "Participants: 75 students with severe test anxiety (screened from 200)",
+"m": 2
+},
+{
+"t": "Participants: demographics (gender split / mean age / Xinxiang schools)",
+"m": 1
+},
+{
+"t": "Measure: Sarason's Test Anxiety Scale, 37 yes/no items",
+"m": 2
+},
+{
+"t": "Procedure: EW wrote positive emotions 20 min/day for 30 days",
+"m": 2
+},
+{
+"t": "Procedure: control group wrote about daily activities, same time",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Before the intervention the groups did not differ in test anxiety (F(1, 73) = 0.62, p > .05). After 30 days, the EW group's test anxiety was significantly lower than the control group's (F = 135.80, p < .001, large effect size of 2.02), so the hypothesis was supported. There was no significant group × gender interaction (F = 0.09), so the effect did not differ for boys and girls.",
+"points": [
+{
+"t": "Groups were equivalent at pre-test",
+"m": 2
+},
+{
+"t": "EW group had significantly lower post-test anxiety than CW",
+"m": 3
+},
+{
+"t": "Hypothesis supported / large effect size",
+"m": 1
+},
+{
+"t": "No gender difference in the effect",
+"m": 2
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation of the study and suggest ONE way the study could be improved.",
+"marks": 8,
+"model": "Limitation: only test anxiety was measured, so we don't know whether lower anxiety translated into better exam performance; students were also recruited only from Xinxiang City, limiting generalisability. Improvement: add actual exam scores as an outcome and include a follow-up to see if the effect lasts; recruit students from several regions.",
+"points": [
+{
+"t": "Identifies a valid limitation (e.g. no performance outcome, one city, self-report, no follow-up)",
+"m": 2
+},
+{
+"t": "Explains why it matters for the conclusions",
+"m": 2
+},
+{
+"t": "Suggests a specific improvement",
+"m": 2
+},
+{
+"t": "Improvement clearly addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC6437090": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “gratitude”.",
+"marks": 3,
+"model": "Gratitude is recognising that something good has happened to you, together with the appraisal that someone or something (another person, nature or a divine entity) is responsible for it.",
+"points": [
+{
+"t": "Recognising that something good / positive happened",
+"m": 1
+},
+{
+"t": "Attributing it to an external source (person, nature, divine)",
+"m": 1
+},
+{
+"t": "Expressed clearly as a definition of meaning, not measurement",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "IV: type of daily list (gratitude vs hassles vs neutral events). DVs: positive and negative affect; depression; subjective happiness; life satisfaction (any two). Time of measurement (pre, post, 14-day follow-up) is a second, within-subjects factor.",
+"points": [
+{
+"t": "IV: type of list / group (gratitude, hassles, neutral events)",
+"m": 1
+},
+{
+"t": "A correctly named DV (e.g. positive affect, life satisfaction)",
+"m": 1
+},
+{
+"t": "A second correctly named DV or time as a factor",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "The authors define well-being as having a cognitive component (life satisfaction) and an emotional component (more positive than negative affect). They argue that noticing and appreciating good things (gratitude) shifts attention towards positive experiences, increasing positive emotions and satisfaction, and is linked to better mental health; this builds on the gratitude-intervention tradition started by Emmons and McCullough (2003). However, they admit that ‘the mechanism by which gratitude is related to well-being is uncertain’, so the framework relies mainly on consistent past findings rather than a clear explanatory mechanism, which makes it relatively weak.",
+"points": [
+{
+"t": "Explains well-being as cognitive (life satisfaction) + emotional (affect)",
+"m": 2
+},
+{
+"t": "Explains why gratitude should raise well-being (focus on positive events → positive emotion)",
+"m": 2
+},
+{
+"t": "Refers to the supporting research tradition (e.g. Emmons & McCullough, 2003)",
+"m": 2
+},
+{
+"t": "Notes the authors say the mechanism is uncertain",
+"m": 2
+},
+{
+"t": "Evaluates: relies on past findings more than a mechanism, so relatively weak",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Hypothesis.",
+"marks": 6,
+"model": "Compared with the control groups, the gratitude group would show greater increases in positive affect, subjective happiness and life satisfaction, and greater decreases in negative affect and depression symptoms.",
+"points": [
+{
+"t": "Gratitude group compared with control groups",
+"m": 2
+},
+{
+"t": "Predicted increases: positive affect, happiness, life satisfaction",
+"m": 2
+},
+{
+"t": "Predicted decreases: negative affect, depression",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: single-blind randomised clinical trial with three groups (gratitude, hassles, neutral events) measured at three times (pre, post, 14 days after). Participants: a community sample of Brazilian adults recruited online by convenience sampling; 1,337 randomised, 410 analysed after dropout. Measures: PANAS (positive and negative affect), CES-D (depression), Subjective Happiness Scale, Satisfaction With Life Scale, completed on SurveyMonkey. Procedure: for 14 days participants spent 10–20 minutes before bed listing five items from their day (things they were grateful for, hassles, or neutral events, depending on group). Participants did not know there were three groups. They completed the scales before, right after, and 14 days after the intervention.",
+"points": [
+{
+"t": "Design: RCT with random assignment to 3 groups",
+"m": 2
+},
+{
+"t": "Design: 3 measurement times (pre, post, follow-up)",
+"m": 1
+},
+{
+"t": "Participants: Brazilian adults, convenience sample, online",
+"m": 1
+},
+{
+"t": "Participants: 1,337 randomised / 410 analysed",
+"m": 2
+},
+{
+"t": "Measures: names at least two scales correctly (PANAS, CES-D, SHS, SWLS)",
+"m": 2
+},
+{
+"t": "Procedure: daily list of 5 items for 14 days, by group",
+"m": 2
+},
+{
+"t": "Procedure: single-blind (unaware of groups)",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Groups did not differ before the intervention and dropout was random across groups. The gratitude group increased in positive affect, happiness and life satisfaction and decreased in negative affect and depression. However, it improved MORE than both control groups only for positive affect; on the other outcomes it changed similarly to the neutral-events group. So the hypothesis was only partly supported. The authors explain this by noting that neutral-events participants often listed positive events, making their task similar to gratitude.",
+"points": [
+{
+"t": "Gratitude group improved on all outcomes over time",
+"m": 2
+},
+{
+"t": "Gratitude beat both controls only for positive affect",
+"m": 2
+},
+{
+"t": "Similar to neutral-events group on other outcomes → partly supported",
+"m": 2
+},
+{
+"t": "Authors' explanation (neutral lists contained positive events)",
+"m": 2
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: very high attrition (1,337 → 410), and dropouts had worse mental health, so the final sample may be biased; the neutral-events control turned out to be similar to the gratitude task. Improvement: use reminders/incentives to reduce dropout and analyse all randomised participants (intention-to-treat); design a control task that is truly neutral (e.g. listing objects seen).",
+"points": [
+{
+"t": "Identifies a valid limitation (dropout, comparison group, convenience sample, self-report)",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Suggests a specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC6773696": [
+{
+"label": "(a)",
+"q": "Conceptual definition of sleep “inconsistency”.",
+"marks": 3,
+"model": "Sleep inconsistency is day-to-day variability in a person's sleep schedule and/or sleep duration (similar to ‘social jet lag’).",
+"points": [
+{
+"t": "Variability / irregularity from day to day",
+"m": 1
+},
+{
+"t": "In sleep schedule (timing) and/or duration",
+"m": 1
+},
+{
+"t": "Stated as meaning (not as the SD measure)",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "Predictors: sleep duration, sleep quality and sleep consistency (tracked by Fitbit). Outcome: academic performance (overall score on quizzes and midterms). Gender was also examined.",
+"points": [
+{
+"t": "Sleep duration as predictor",
+"m": 1
+},
+{
+"t": "Sleep quality or consistency as predictor",
+"m": 1
+},
+{
+"t": "Academic performance (overall score) as outcome",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "Sleep plays a crucial role in memory consolidation: synaptic connections active while awake are strengthened during sleep, while inactive ones are weakened, so what was studied is remembered better. Lack of sleep also worsens attention, cognition and alertness (e.g. 17 hours awake ≈ 0.05% blood alcohol). Because learning depends on memory and attention, better sleep should be associated with better academic performance. Evaluation: a clear explanatory mechanism backed by lab studies, so fairly strong, although the authors note the exact mechanisms are still unknown and the mechanism isn't measured in this study.",
+"points": [
+{
+"t": "Memory consolidation during sleep",
+"m": 2
+},
+{
+"t": "Explains synaptic strengthening/weakening",
+"m": 2
+},
+{
+"t": "Sleep loss impairs attention/cognition",
+"m": 2
+},
+{
+"t": "Links mechanism to academic performance",
+"m": 2
+},
+{
+"t": "Evaluates strength (clear mechanism, backed by lab evidence; not measured directly)",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research aims / question. Is a formal hypothesis stated?",
+"marks": 6,
+"model": "Main aim: to explore how sleep relates to students' academic performance by objectively tracking sleep with Fitbits across a whole semester. Secondary aim: to understand gender differences in sleep and academic performance. No formal hypothesis is stated; the introduction gives aims only.",
+"points": [
+{
+"t": "Main aim stated correctly",
+"m": 2
+},
+{
+"t": "Secondary aim (gender differences)",
+"m": 2
+},
+{
+"t": "Recognises there is no formal hypothesis",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: correlational/observational study; sleep was measured, not manipulated. Participants: 100 students in an introductory chemistry class at MIT were given trackers; 88 completed the study (45 female, mostly freshmen, mean age 18.19). Exclusions: wore the tracker <80% of the semester, lost it, or completed <75% of assessments. Measures: Fitbit sleep duration and quality (proprietary score 0–10); consistency = SD of each participant's daily sleep duration; academic performance = sum of grade-relevant quizzes and midterms. Procedure: students wore Fitbits throughout the semester and sleep data were matched to performance on each assessment.",
+"points": [
+{
+"t": "Design: correlational / observational",
+"m": 2
+},
+{
+"t": "Participants: 88 completed of 100 (intro chemistry, MIT)",
+"m": 2
+},
+{
+"t": "Participants: exclusion criteria or demographics",
+"m": 1
+},
+{
+"t": "Measures: Fitbit for duration and quality",
+"m": 2
+},
+{
+"t": "Measures: consistency operationalised as SD of daily duration",
+"m": 2
+},
+{
+"t": "Measures: performance = quizzes + midterms",
+"m": 1
+},
+{
+"t": "Procedure: worn all semester, matched to assessments",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Better quality, longer duration and greater consistency of sleep were all correlated with better grades (e.g. duration r = .38). Sleep on the single night before a test was NOT related to performance; sleep over the month and week before mattered. Sleep measures explained about 24% of the variance in performance. Women had better sleep quality and more consistent sleep than men and scored higher overall, but this gender difference in scores disappeared once sleep quality was controlled.",
+"points": [
+{
+"t": "Duration, quality and consistency each correlated with grades",
+"m": 3
+},
+{
+"t": "Night before the test was not related",
+"m": 2
+},
+{
+"t": "Sleep accounted for ~24–25% of variance",
+"m": 2
+},
+{
+"t": "Mentions gender differences",
+"m": 1
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: the correlational design can't show that sleep causes better grades, yet the discussion says better sleep ‘leads to’ improved performance (overclaiming); Fitbit's sleep-quality score has no published validity evidence; and the sample was one class at MIT. Improvement: validate the tracker against polysomnography; recruit several courses and universities; use an experimental sleep-extension intervention to test causation.",
+"points": [
+{
+"t": "Valid limitation (causal language, Fitbit validity, one MIT course)",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC5544206": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “smartphone”.",
+"marks": 3,
+"model": "A smartphone is a mobile phone that performs many of the functions of a computer, typically with a touch-screen interface, internet access and an operating system capable of running downloaded applications.",
+"points": [
+{
+"t": "A mobile phone that works like a computer",
+"m": 1
+},
+{
+"t": "Mentions touch screen / internet access",
+"m": 1
+},
+{
+"t": "Mentions running downloaded apps (operating system)",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "Predictors: depression (PHQ-2) and anxiety (GAD-2). Outcome: smartphone addiction score (SPAI). Control variables included personality type, class, age at first use and weekday use.",
+"points": [
+{
+"t": "Depression as predictor",
+"m": 1
+},
+{
+"t": "Anxiety as predictor",
+"m": 1
+},
+{
+"t": "Smartphone addiction (SPAI) as outcome",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "The authors draw on the idea of behavioural addiction: DSM-5 now recognises behaviour-based addictions (gambling; internet gaming pending), and habitual smartphone use shows features similar to substance-use disorder (preoccupation, tolerance, craving, withdrawal). They suggest that students with high stress and low mood (depression, anxiety, Type A personality) may lack positive coping and mood-management skills and use their phones to regulate mood, making them prone to addiction. Evaluation: the framework is weak-to-moderate: it is mostly a review of prior findings and the mood-regulation explanation is offered mainly in the Discussion, not developed into a clear model before the study.",
+"points": [
+{
+"t": "Behavioural addiction concept (DSM-5) explained",
+"m": 2
+},
+{
+"t": "Smartphone use resembles substance-use symptoms",
+"m": 2
+},
+{
+"t": "Mechanism: poor coping/mood regulation → phone use as escape",
+"m": 2
+},
+{
+"t": "Links depression/anxiety to addiction through this mechanism",
+"m": 2
+},
+{
+"t": "Evaluates: mostly past findings; mechanism mainly in Discussion → weak/moderate",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research aims. Is a formal hypothesis stated?",
+"marks": 6,
+"model": "Aims: (1) to assess the prevalence of smartphone addiction symptoms; (2) to test whether depression or anxiety independently predicts smartphone addiction among Lebanese university students, while controlling for many confounders. No formal hypothesis is stated; the introduction ends with aims only.",
+"points": [
+{
+"t": "Aim 1: prevalence of addiction symptoms",
+"m": 2
+},
+{
+"t": "Aim 2: depression/anxiety as independent predictors, controlling for confounders",
+"m": 2
+},
+{
+"t": "Recognises there is no formal hypothesis",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: cross-sectional survey (correlational). Participants: 688 undergraduates at Notre Dame University, Lebanon (53% men, mean age 20.64), recruited from general-education science courses by simple random sampling and invited by email. Measures: 26-item Smartphone Addiction Inventory (4-point scale, total 26–104); PHQ-2 and GAD-2 screeners for depression and anxiety (score 3+ = positive screen); questions on demographics, academics, lifestyle, personality type (A/B) and smartphone use (excessive use = 5+ hours on a weekday). Procedure: students gave online consent and completed a self-administered online survey at one point in time.",
+"points": [
+{
+"t": "Design: cross-sectional, correlational survey",
+"m": 2
+},
+{
+"t": "Participants: 688 NDU undergraduates",
+"m": 2
+},
+{
+"t": "Participants: random sampling / email invitation",
+"m": 1
+},
+{
+"t": "Measures: SPAI (26 items)",
+"m": 2
+},
+{
+"t": "Measures: PHQ-2 and GAD-2",
+"m": 2
+},
+{
+"t": "Procedure: online consent + self-administered survey, one time point",
+"m": 2
+},
+{
+"t": "Mentions control variables or definition of excessive use",
+"m": 1
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Smartphone addiction symptoms were common (e.g. 35.9% felt tired during the day due to late-night use; 38.1% reported decreased sleep quality). After adjusting for confounders, depression (β = 0.201, p < .001) and anxiety (β = 0.122, p = .034) were independent positive predictors of smartphone addiction, with depression the stronger of the two. Other predictors included Type A personality, younger age at first use, entertainment use and excessive weekday use (strongest, β = 0.26).",
+"points": [
+{
+"t": "High prevalence of addiction symptoms (with an example)",
+"m": 2
+},
+{
+"t": "Depression significantly predicted addiction",
+"m": 2
+},
+{
+"t": "Anxiety significantly predicted addiction",
+"m": 2
+},
+{
+"t": "Other predictors (Type A, excessive use, etc.)",
+"m": 2
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: cross-sectional design means causality and direction can't be established (addiction could lead to depression); data were self-reported; personality type was measured with one forced-choice question. Improvement: a longitudinal design to test direction; objective screen-time data from phone logs; a validated personality measure.",
+"points": [
+{
+"t": "Valid limitation",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC3743827": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “subjective well-being”.",
+"marks": 3,
+"model": "Subjective well-being has two components: affective well-being (how people feel moment to moment) and cognitive well-being (how satisfied people are with their lives).",
+"points": [
+{
+"t": "Two components identified",
+"m": 1
+},
+{
+"t": "Affective: how people feel",
+"m": 1
+},
+{
+"t": "Cognitive: life satisfaction",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "Predictor: Facebook use (between text messages). Outcomes: affective well-being (how people feel) and cognitive well-being (life satisfaction). Direct social interaction and loneliness were also examined.",
+"points": [
+{
+"t": "Facebook use as predictor",
+"m": 1
+},
+{
+"t": "Affect (how people feel) as outcome",
+"m": 1
+},
+{
+"t": "Life satisfaction as outcome (or direct interaction/loneliness correctly described)",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "Prior research gives mixed clues: Facebook could help well-being by meeting the basic human need for social connection, or harm it through mechanisms such as damaging social comparison or displacing other activities. Because the findings were mixed and earlier studies were cross-sectional, the authors frame the study as an open question rather than a directional prediction, and propose possible mechanisms (social comparison, interference with physical activity) to explain their results. Evaluation: there is no single formal model; the framework presents competing explanations, which is reasonable but less strong for predicting a specific direction.",
+"points": [
+{
+"t": "Social connection need → Facebook could help",
+"m": 2
+},
+{
+"t": "Social comparison/displacement → Facebook could harm",
+"m": 2
+},
+{
+"t": "Mixed past findings + cross-sectional designs → open question",
+"m": 2
+},
+{
+"t": "Mechanisms offered to explain the results",
+"m": 2
+},
+{
+"t": "Evaluation: competing explanations, no formal model",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research question. Is a hypothesis stated?",
+"marks": 6,
+"model": "RQ: How does Facebook use influence subjective well-being over time? No formal hypothesis is stated because earlier findings were mixed (some positive, some negative), so the authors pose an open question.",
+"points": [
+{
+"t": "RQ about Facebook use and well-being",
+"m": 2
+},
+{
+"t": "Mentions OVER TIME",
+"m": 2
+},
+{
+"t": "Recognises no hypothesis and why (mixed findings)",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: experience sampling (repeated measures, correlational) with lagged analyses; nothing was manipulated. Participants: 82 young adults (mean age 19.52, 53 female, mostly European American) recruited through flyers in Ann Arbor, Michigan; two with <33% response rates were excluded. Measures: text-message surveys with slider scales (‘How do you feel right now?’, worry, loneliness, Facebook use and direct interaction since the last text); Satisfaction With Life Scale before and after; baseline questionnaires (depression, self-esteem, Facebook support). Procedure: Phase 1 baseline questionnaires in the lab; Phase 2: text messages 5 times a day between 10am and midnight for 14 days; Phase 3: back in the lab to complete life satisfaction and loneliness scales again.",
+"points": [
+{
+"t": "Design: experience sampling / repeated measures, correlational",
+"m": 2
+},
+{
+"t": "Participants: 82 young adults, Ann Arbor flyers",
+"m": 2
+},
+{
+"t": "Measures: slider items via text (affect, Facebook use, interaction)",
+"m": 2
+},
+{
+"t": "Measures: SWLS before and after",
+"m": 2
+},
+{
+"t": "Procedure: 5 texts/day for 14 days",
+"m": 2
+},
+{
+"t": "Procedure: lab sessions before and after",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "The more people used Facebook between two texts, the worse they felt at the next text (B = .08, p < .0001), and the more they used Facebook over two weeks, the more their life satisfaction declined. Feeling bad did not predict later Facebook use (p = .82), so the direction runs from Facebook to mood. Direct (face-to-face/phone) interaction did NOT have these negative effects; it predicted feeling better. Results held when loneliness was controlled, and no moderators were found.",
+"points": [
+{
+"t": "Facebook use → worse affect later",
+"m": 2
+},
+{
+"t": "Facebook use → decline in life satisfaction",
+"m": 2
+},
+{
+"t": "Reverse direction not supported",
+"m": 2
+},
+{
+"t": "Direct interaction not harmful / loneliness controlled",
+"m": 2
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: correlational design, so causation can't be firmly established (the authors call for experiments); small, young US student sample; affect measured on a single bipolar good–bad slider. Improvement: an experiment that manipulates Facebook use; a larger sample of different ages; separate positive- and negative-affect scales.",
+"points": [
+{
+"t": "Valid limitation",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC6143803": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “loneliness”.",
+"marks": 3,
+"model": "Loneliness is a subjective, unpleasant feeling that arises when a person senses a lack of satisfying relationships, i.e. a gap between the social contact they want and what they actually have.",
+"points": [
+{
+"t": "Subjective/negative feeling",
+"m": 1
+},
+{
+"t": "Lack of satisfying relationships",
+"m": 1
+},
+{
+"t": "Gap between desired and actual communication",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "Predictor: social support (objective support, subjective support, support utilisation) at T1. Mediator: loneliness at T2. Outcome: Internet addiction (four dimensions) at T3.",
+"points": [
+{
+"t": "Social support as predictor",
+"m": 1
+},
+{
+"t": "Loneliness as mediator",
+"m": 1
+},
+{
+"t": "Internet addiction as outcome",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "Three competing theories link loneliness and Internet addiction: Internet addiction leads to loneliness; loneliness leads to Internet addiction (lonely people go online to meet social needs, consistent with Shapira et al.'s model); or they influence each other (bidirectional). Social support is a resource: when real-life support is scarce, people turn to the Internet to meet social needs, so low support → loneliness → Internet addiction. Evaluation: strengths are that competing theories are compared and the mediating mechanism is spelled out; weaknesses are that the paper never states formal hypotheses even though it refers to ‘the aforementioned hypotheses’.",
+"points": [
+{
+"t": "Names the three competing theories/directions",
+"m": 3
+},
+{
+"t": "Explains social support as a resource; scarcity → Internet use",
+"m": 2
+},
+{
+"t": "Explains the mediating role of loneliness",
+"m": 2
+},
+{
+"t": "Evaluates strength or weakness (e.g. compares theories; no formal hypotheses)",
+"m": 3
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research purposes. Are hypotheses stated?",
+"marks": 6,
+"model": "Main purpose: to test whether loneliness mediates the relationship between social support and Internet addiction over time; sub-purposes include examining how the three dimensions of social support relate to loneliness, and how loneliness relates to the four dimensions of Internet addiction, over time. No formal hypotheses are stated, only purposes (a)–(d), which is inconsistent with the analysis section mentioning hypotheses.",
+"points": [
+{
+"t": "Mediation purpose stated",
+"m": 2
+},
+{
+"t": "At least one sub-purpose (support ↔ loneliness; loneliness ↔ Internet addiction)",
+"m": 2
+},
+{
+"t": "Recognises no formal hypotheses",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: short-term longitudinal study with three waves over one year (T1 start of year, T2 6 months, T3 1 year), analysed with cross-lagged structural equation modelling. Participants: 169 first-year postsecondary students in Shandong, China (88 girls, 81 boys, mean age 18.31), recruited by cluster random sampling; students who dropped out or gave invalid patterned answers were excluded. Measures: Social Support Rating Scale (10 items, 3 dimensions); UCLA Loneliness Scale (20 items, α = .91); Chinese Internet Addiction Scale-Revised (19 items, 4 dimensions). Procedure: social support and Internet addiction measured at T1 and T3; loneliness at T2.",
+"points": [
+{
+"t": "Design: longitudinal, 3 waves over a year",
+"m": 2
+},
+{
+"t": "Design: cross-lagged / SEM analysis",
+"m": 1
+},
+{
+"t": "Participants: 169 first-year students, Shandong",
+"m": 2
+},
+{
+"t": "Participants: cluster random sampling / exclusions",
+"m": 1
+},
+{
+"t": "Measures: SSRS, UCLA Loneliness, CIAS-R (2 marks for all three)",
+"m": 2
+},
+{
+"t": "Procedure: support & addiction at T1/T3; loneliness at T2",
+"m": 2
+},
+{
+"t": "Mentions attrition check",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Objective support and support utilisation at T1 negatively predicted loneliness at T2, and loneliness at T2 negatively predicted support at T3. Some Internet-addiction dimensions at T1 (compulsive use & withdrawal; time-management problems) positively predicted loneliness at T2, which in turn predicted all four addiction dimensions at T3, a bidirectional pattern. Loneliness mediated several links between social support and Internet addiction (e.g. objective support → loneliness → compulsive use; indirect effect −0.07). Subjective support directly predicted tolerance and time-management problems.",
+"points": [
+{
+"t": "Support → less loneliness (and loneliness → less support)",
+"m": 2
+},
+{
+"t": "Internet addiction ↔ loneliness bidirectional",
+"m": 2
+},
+{
+"t": "Loneliness mediated support → Internet addiction",
+"m": 3
+},
+{
+"t": "Subjective support had a direct effect",
+"m": 1
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: all data were self-reported (common-method bias may inflate correlations); some reliabilities were low (SSRS α = 0.61–0.67, below .70); one school only; the authors overclaim ‘causation’ from correlational longitudinal data. Improvement: add reports from teachers, parents or classmates; use more reliable measures; sample several schools.",
+"points": [
+{
+"t": "Valid limitation",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC6447181": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “sleep quality”, OR explain why the article lacks one.",
+"marks": 3,
+"model": "The article does not give a clear conceptual definition of sleep quality; it moves straight to measurement (PSQI). A suitable conceptual definition would be a person's overall satisfaction with sleep, including how easily they fall asleep, how long and how deeply they sleep, and how rested they feel. Note: the PSQI cut-off (>5 = poor) is an operational, not conceptual, definition.",
+"points": [
+{
+"t": "Recognises the article doesn't clearly define it conceptually",
+"m": 1
+},
+{
+"t": "Offers a reasonable conceptual definition",
+"m": 1
+},
+{
+"t": "Distinguishes it from the operational definition (PSQI)",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "Outcome (DV): sleep quality (good vs poor, PSQI). Predictors (IVs): smartphone dependence; health-promoting lifestyle behaviours (HPLP total and subscales). Control variables: age, BMI, smoking, drinking, smartphone use before sleep.",
+"points": [
+{
+"t": "Sleep quality as outcome",
+"m": 1
+},
+{
+"t": "Smartphone dependence as predictor",
+"m": 1
+},
+{
+"t": "Health-promoting behaviours as predictor (or a control variable)",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "The introduction explains that short-wavelength light from smartphone screens at night can interfere with circadian rhythms and so worsen sleep; excessive phone use may also displace sleep time. Poor sleep is linked with unhealthy behaviours, while healthy behaviours (nutrition, stress management, interpersonal support, self-actualisation) may promote better sleep. Evaluation: the framework is weak: apart from the circadian-light mechanism it mainly lists past findings linking sleep with many behaviours, without explaining why health-promoting behaviours should improve sleep, and no formally named theory is used.",
+"points": [
+{
+"t": "Screen light disrupts circadian rhythm (mechanism)",
+"m": 2
+},
+{
+"t": "Excessive use reduces sleep time / unhealthy lifestyle",
+"m": 2
+},
+{
+"t": "Health-promoting behaviours expected to improve sleep",
+"m": 2
+},
+{
+"t": "Identifies it mostly lists past findings",
+"m": 2
+},
+{
+"t": "Evaluation: weak/moderate with justification",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research aims. Is a hypothesis stated?",
+"marks": 6,
+"model": "Aims: (1) to investigate the relationships between sleep quality, smartphone dependence and health-related behaviours among female junior college students; (2) to identify predictors of sleep quality. No formal hypothesis is stated, only goals.",
+"points": [
+{
+"t": "Aim 1 stated",
+"m": 2
+},
+{
+"t": "Aim 2 stated",
+"m": 2
+},
+{
+"t": "Recognises no formal hypothesis",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: cross-sectional survey (correlational). Participants: 409 female junior college students in southern Taiwan (411 took part, 2 incomplete excluded; mean age 17.35). Inclusion: female, owned a smartphone 6+ months, could communicate in Mandarin/Minnan and read Chinese; excluded if they had children, worked nights or had a diagnosed mental illness. Measures: Chinese Pittsburgh Sleep Quality Index (higher = worse; >5 = poor sleep; α = .73); 4-item smartphone dependence measure (5-point Likert, α = .76); Health Promoting Lifestyle Profile; demographics. Procedure: after a research assistant explained the study and obtained written consent (and parental consent for under-18s), students completed a structured questionnaire between September and November 2017.",
+"points": [
+{
+"t": "Design: cross-sectional",
+"m": 2
+},
+{
+"t": "Participants: 409 female students, southern Taiwan",
+"m": 2
+},
+{
+"t": "Inclusion/exclusion criteria",
+"m": 2
+},
+{
+"t": "Measures: PSQI (with scoring)",
+"m": 2
+},
+{
+"t": "Measures: smartphone dependence + HPLP",
+"m": 2
+},
+{
+"t": "Procedure: consent and structured questionnaire",
+"m": 2
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Students with poor sleep quality were older and more smartphone-dependent. Sleep quality was associated with smartphone dependence, total HPLP score and four subscales (nutrition, self-actualisation, interpersonal support, stress management). Smartphone dependence (B = 0.25) and overall HPLP score (B = −0.04) were significant predictors of sleep quality (p < .01): less dependence and healthier behaviour went with better sleep.",
+"points": [
+{
+"t": "Poor sleepers more smartphone-dependent",
+"m": 2
+},
+{
+"t": "Sleep related to HPLP subscales",
+"m": 2
+},
+{
+"t": "Smartphone dependence predicted sleep quality",
+"m": 2
+},
+{
+"t": "HPLP total predicted sleep quality",
+"m": 2
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: cross-sectional design, yet the conclusion says smartphone use ‘has great impact on’ sleep (overclaiming causation); one school, female students only; self-report. Improvement: a longitudinal or experimental design (e.g. limiting phone use before bed); several schools and both genders; objective sleep measures (actigraphy).",
+"points": [
+{
+"t": "Valid limitation",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+],
+"r-PMC8649691": [
+{
+"label": "(a)",
+"q": "Conceptual definition of “academic procrastination”.",
+"marks": 3,
+"model": "Academic procrastination is the intentional delay of learning tasks and the intended course of study; it is a type of situational procrastination.",
+"points": [
+{
+"t": "Intentional delay",
+"m": 1
+},
+{
+"t": "Of learning/academic tasks",
+"m": 1
+},
+{
+"t": "Identified as situational procrastination",
+"m": 1
+}
+]
+},
+{
+"label": "(b)",
+"q": "Variables of the study. State THREE variables and their role.",
+"marks": 3,
+"model": "Predictors: mobile phone addiction (MPPUS-10) and academic procrastination (APS-S). Outcome: academic achievement (learning performance, relationship facilitation, learning dedication, objective achievement). Demographic factors were controlled.",
+"points": [
+{
+"t": "Phone addiction as predictor",
+"m": 1
+},
+{
+"t": "Procrastination as predictor",
+"m": 1
+},
+{
+"t": "Academic achievement as outcome",
+"m": 1
+}
+]
+},
+{
+"label": "(c)",
+"q": "Theoretical framework. Describe it and comment on its strength.",
+"marks": 10,
+"model": "The authors argue that problematic phone use takes time and attention away from study and is linked to poorer self-control, which encourages delaying academic work; procrastination in turn reduces learning time and quality, lowering achievement. Academic achievement is treated as an index of training outcomes in medical education. Evaluation: weak: the introduction mainly lists past findings linking phones, procrastination and grades; no named theory or clear model explains WHY, and the expected direction is implied rather than argued.",
+"points": [
+{
+"t": "Phone use takes time/attention from study",
+"m": 2
+},
+{
+"t": "Link to self-control / procrastination",
+"m": 2
+},
+{
+"t": "Procrastination lowers achievement",
+"m": 2
+},
+{
+"t": "Recognises reliance on past findings / no named theory",
+"m": 2
+},
+{
+"t": "Evaluation with justification",
+"m": 2
+}
+]
+},
+{
+"label": "(d)",
+"q": "Research aims. Is a hypothesis stated?",
+"marks": 6,
+"model": "Aim 1: to explore how demographic factors influence mobile phone addiction, academic procrastination and academic achievement among medical students. Aim 2: to explore the association between phone addiction, procrastination and achievement. No hypothesis is stated; the expected direction is only implied by past studies.",
+"points": [
+{
+"t": "Aim 1",
+"m": 2
+},
+{
+"t": "Aim 2",
+"m": 2
+},
+{
+"t": "No formal hypothesis",
+"m": 2
+}
+]
+},
+{
+"label": "(e)",
+"q": "Method. Use the headers Design, Participants, Measures and Procedure.",
+"marks": 12,
+"model": "Design: cross-sectional online questionnaire survey analysed with hierarchical multiple regression. Participants: 3,511 valid responses from medical students at four medical schools in one Chinese province (effective response rate 81.7%), selected by multistage stratified convenience sampling with random selection of classes. Exclusions: completing in under 8 minutes or failing quality-control questions. Measures: Scale of Academic Achievement (19 items, α = .936); MPPUS-10 (10 items, 5 dimensions); Academic Procrastination Scale–Short (5 items, α = .825); demographics (sex, region, year, leadership, family income). Procedure: ethics approval, then an online survey in May–June 2019.",
+"points": [
+{
+"t": "Design: cross-sectional online survey",
+"m": 2
+},
+{
+"t": "Analysis: hierarchical regression",
+"m": 1
+},
+{
+"t": "Participants: 3,511 medical students; response rate",
+"m": 2
+},
+{
+"t": "Sampling + exclusion criteria",
+"m": 1
+},
+{
+"t": "Measures: all three scales named",
+"m": 3
+},
+{
+"t": "Procedure: online, ethics approval, May–June 2019",
+"m": 3
+}
+]
+},
+{
+"label": "(f)",
+"q": "Main findings.",
+"marks": 8,
+"model": "Phone addiction and procrastination were common. Gender, year of study, leadership experience and family income differed across the three variables. After controlling for demographics, phone addiction was negatively associated with learning dedication, learning performance and relationship facilitation, but NOT with objective achievement. Procrastination was negatively associated with all four achievement dimensions, including objective achievement.",
+"points": [
+{
+"t": "Demographic differences found",
+"m": 2
+},
+{
+"t": "Phone addiction negatively associated with 3 dimensions",
+"m": 2
+},
+{
+"t": "Phone addiction not related to objective achievement",
+"m": 2
+},
+{
+"t": "Procrastination negatively associated with all 4",
+"m": 2
+}
+]
+},
+{
+"label": "(g)",
+"q": "Critique: identify ONE limitation and suggest ONE improvement.",
+"marks": 8,
+"model": "Limitation: cross-sectional design, yet the authors write that addiction ‘has a negative impact’ (overclaiming); achievement was self-evaluated; four schools in one province; several scales were developed for Western samples. Improvement: a longitudinal design; actual grades from university records; validate scales for Chinese medical students; sample more provinces.",
+"points": [
+{
+"t": "Valid limitation",
+"m": 2
+},
+{
+"t": "Explains why it matters",
+"m": 2
+},
+{
+"t": "Specific improvement",
+"m": 2
+},
+{
+"t": "Improvement addresses the limitation",
+"m": 2
+}
+]
+}
+]
+}

@@ -316,6 +316,47 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .ascore b{font-size:20px}
 .lecpick label{display:flex;align-items:center;gap:6px;font-size:13px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;cursor:pointer;background:var(--bg)}
 .lecpick input{accent-color:var(--accent)}
+#view-exam .seg{align-self:flex-start;flex-wrap:wrap}.fpbox{margin-bottom:18px;border-top:4px solid var(--accent)}
+#fpsheet{width:100%;height:100dvh;max-height:none;border-radius:0;display:flex;flex-direction:column;overflow:hidden;--c:var(--accent)}
+#fpsheet:focus{outline:none}
+#fpsheet>.sheet-in{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;width:min(1300px,100%);margin:0 auto;padding:16px 24px calc(12px + env(safe-area-inset-bottom))}
+.fp-head{flex-shrink:0;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.fp-head h3{font-family:var(--display);font-weight:400;font-size:clamp(20px,2.2vw,28px);margin:0}
+.fp-timer{font-family:var(--mono);font-size:15px;font-variant-numeric:tabular-nums;padding:4px 10px;border-radius:8px;background:var(--bg)}
+.fp-timer.low{background:var(--bad-bg);color:var(--bad)}
+.fp-body{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:14px}
+.fp-body.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;overflow:hidden}
+.fp-body.split>div{min-height:0;overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:14px;padding-right:4px}
+.fp-qn{font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.fp-stem{font-size:clamp(15px,1.4vw,17px);line-height:1.55;white-space:pre-line}
+.qopt.sel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--paper))}.qopt.sel .key{background:var(--accent);color:var(--paper)}
+.fp-nav{flex-shrink:0;display:flex;flex-wrap:wrap;gap:4px;max-height:84px;overflow:auto}
+.fp-nav button{all:unset;cursor:pointer;width:30px;height:26px;text-align:center;font-family:var(--mono);font-size:11px;border-radius:6px;border:1px solid var(--line);background:var(--paper)}
+.fp-nav button.ans{background:var(--bg);color:var(--ink);border-color:var(--muted)}
+.fp-nav button.flag{box-shadow:inset 0 -3px 0 var(--warn)}
+.fp-nav button.cur{outline:2px solid var(--accent);outline-offset:1px}
+.fp-nav button.ok{background:var(--ok-bg);border-color:var(--ok)}.fp-nav button.no{background:var(--bad-bg);border-color:var(--bad)}
+.fp-foot{flex-shrink:0;padding-top:10px;border-top:1px solid var(--line)}
+.fp-art h5{margin:14px 0 4px;font-size:14px}.fp-art p{margin:0;font-size:14px;line-height:1.65}
+.fp-art .cite{font-size:12px;color:var(--muted)}
+.fp-part{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fp-part .pq{font-weight:600}.fp-part .pq small{font-family:var(--mono);font-weight:500;color:var(--muted);margin-left:6px}
+.fp-part textarea{font:inherit;font-size:14px;line-height:1.55;min-height:120px;resize:vertical;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+.fp-part .wc{font-size:11px;color:var(--muted);align-self:flex-end}
+.fp-box{border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.55;white-space:pre-line;border:1px solid var(--line)}
+.fp-box .lab{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;white-space:normal}
+.fp-box.mine{border-left:4px solid var(--warn)}.fp-box.model{border-left:4px solid var(--ok)}
+.fp-pts{display:flex;flex-direction:column;gap:5px}
+.fp-pts label{display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer}
+.fp-pts input{accent-color:var(--ok);margin-top:3px;width:16px;height:16px;flex-shrink:0}
+.fp-pts .m{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.fp-sum{display:flex;flex-wrap:wrap;gap:12px}
+.fp-sum>div{flex:1;min-width:160px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fp-sum b{font-family:var(--display);font-weight:400;font-size:34px;display:block}
+.fp-rv{border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;font-size:14px}
+.fp-rv.no{border-left-color:var(--bad)}.fp-rv .q{white-space:pre-line;font-weight:500}.fp-rv .why{color:var(--muted)}
+.fp-rv .y{color:var(--bad)}.fp-rv .r{color:var(--ok);font-weight:600}
+@media (max-width:820px){.fp-body.split{display:flex;flex-direction:column;overflow:auto}.fp-body.split>div{overflow:visible}}
 .exhist{margin:0;padding-left:20px;font-size:14px;display:flex;flex-direction:column;gap:4px}
 .exhist .sc{font-weight:600}
 /* article list */
@@ -416,6 +457,13 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-exam" hidden>
+    <div class="exambox fpbox">
+      <div><h2 class="xh">Final exam paper</h2><p class="note">A full mock of the real PSY113 final, built from the Lecture 14 topic tips, the August 2023 paper and the practice questions. <b>Section A:</b> 50 MCQs, 1 mark each, arranged by topic like the real paper. <b>Section B:</b> one real journal article with 7 short-answer questions (50 marks). You see no answers until you submit; then Section A is marked for you and you mark Section B against the model answers.</p></div>
+      <div class="field"><span class="label">Paper</span><div class="seg" role="group" aria-label="Paper sections" id="fp-part"><button data-p="full">Full paper (A + B)</button><button data-p="A">Section A only</button><button data-p="B">Section B only</button></div></div>
+      <div class="field"><span class="label">Timer</span><div class="seg" role="group" aria-label="Timer" id="fp-time"><button data-t="1">Real time limit</button><button data-t="0">No timer</button></div><span class="hint" id="fp-timehint"></span></div>
+      <div class="sheet-foot"><button class="btn primary" id="fp-go">Start the paper</button><button class="btn" id="fp-resume" hidden>Resume my unfinished paper</button></div>
+      <div class="field" id="fp-histbox" hidden><span class="label">Your past papers</span><ol class="exhist" id="fp-hist"></ol></div>
+    </div>
     <div class="exambox">
       <div><h2 class="xh">MCQ exam</h2><p class="note">Random questions drawn from every lecture, like the real paper. You see the right answer and why after each one.</p></div>
       <div class="field"><span class="label">How many questions</span><div class="seg" role="group" aria-label="Number of questions" id="ex-n"><button data-n="10">10</button><button data-n="25">25</button><button data-n="50">50</button></div></div>
@@ -531,6 +579,18 @@ td.orig .btn{font-size:12px;padding:5px 10px}
       <div class="a-pick" id="a-pick" hidden><span id="a-picktext"></span><button class="btn" id="a-pickdone">Done</button></div>
       <div class="a-body" id="a-body"><div class="a-text" id="a-text"></div><div class="a-tasks" id="a-tasks"></div></div>
       <div class="sheet-foot a-foot"><button class="btn primary" id="a-check">Check my answers</button><button class="btn" id="a-reset">Start again</button><span class="spacer"></span><span class="count" id="a-score"></span><button class="btn" id="a-close">Close</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="scrim" id="fpscrim" hidden>
+  <div class="sheet" id="fpsheet" role="dialog" aria-modal="true" aria-labelledby="fp-title" tabindex="-1">
+    <div class="sheet-in">
+      <div class="fp-head"><div><div class="tag" id="fp-tag">PSY113 final exam · mock paper</div><h3 id="fp-title"></h3></div><span class="spacer"></span><span class="fp-timer" id="fp-timer" hidden></span>
+        <div class="seg fp-tabs" role="group" aria-label="Section" id="fp-tabs"></div></div>
+      <div class="fp-body" id="fp-body"></div>
+      <div class="fp-nav" id="fp-nav"></div>
+      <div class="sheet-foot fp-foot" id="fp-foot"></div>
     </div>
   </div>
 </div>
@@ -758,7 +818,7 @@ function makeQuestion(c,type){
   return null;
 }
 function buildQuestion(item){
-  if(item.type==="mcq"){const m=MCQ[item.id];if(!m)return null;return {type:"mcq",id:m.id,stem:m.q,opts:shuffleArr(m.opts.slice()),right:m.opts[m.a],why:m.why,lec:m.lec,styleName:m.styleName}}
+  if(item.type==="mcq"){const m=MCQ[item.id];if(!m)return null;return {type:"mcq",id:m.id,stem:m.q,opts:m.fixed?m.opts.slice():shuffleArr(m.opts.slice()),right:m.opts[m.a],why:m.why,lec:m.lec,styleName:m.styleName}}
   const c=byId(item.id);if(!c)return null;
   const order=[item.type,...QT.filter(t=>t!==item.type)];
   for(const t of order){const q=makeQuestion(c,t);if(q)return q}
@@ -1346,6 +1406,7 @@ const styleOk=m=>exStyle==="all"||(exStyle==="exam"?!!m.style:!m.style);
 function lecturesInBank(){return [...new Set(Object.values(MCQ).map(m=>m.lec))].sort((a,b)=>a-b)}
 function bankFor(l){return Object.values(MCQ).filter(m=>(l==null||m.lec===l)&&styleOk(m))}
 function renderExam(){
+  renderPaperSetup();
   const lecs=lecturesInBank();ensureLecs();
   document.querySelectorAll("#ex-n button").forEach(b=>{b.setAttribute("aria-pressed",+b.dataset.n===exN);b.onclick=()=>{exN=+b.dataset.n;store.set("p113-exn",exN);renderExam()}});
   document.querySelectorAll("#ex-style button").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.s===exStyle);b.onclick=()=>{exStyle=b.dataset.s;store.set("p113-exstyle",exStyle);renderExam()}});
@@ -1356,8 +1417,8 @@ function renderExam(){
   const pool=bankFor().filter(m=>exLecs.has(m.lec));
   $("#ex-pool").textContent=pool.length?`${pool.length} questions in the bank for these lectures. Each exam picks ${Math.min(exN,pool.length)} at random, spread across the lectures.`:"Pick at least one lecture.";
   $("#ex-go").disabled=!pool.length;
-  const h=$("#ex-hist");h.innerHTML="";$("#ex-histbox").hidden=!exams.length;
-  exams.slice(0,8).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));h.appendChild(li)});
+  const h=$("#ex-hist");h.innerHTML="";$("#ex-histbox").hidden=!exams.some(x=>x.kind!=="paper");
+  exams.filter(x=>x.kind!=="paper").slice(0,8).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));h.appendChild(li)});
 }
 function ensureLecs(){if(!exLecs){const off=new Set(store.get("p113-exoff",[]));exLecs=new Set(lecturesInBank().filter(l=>!off.has(l)))}}
 function pickExam(n){ensureLecs();
@@ -1368,6 +1429,147 @@ function pickExam(n){ensureLecs();
   return shuffleArr(out).map(m=>({id:m.id,type:"mcq"}));
 }
 $("#ex-go").onclick=()=>{const items=pickExam(exN);if(items.length)startQuiz(items,`${items.length} questions`,"exam")};
+
+
+/* ===== Final exam paper (mock): Section A 50 MCQ by topic blueprint + Section B article components ===== */
+let SECB={},FP=null,fpTick=null;
+let fpPart=store.get("p113-fppart","full"),fpTimed=store.get("p113-fptimed",1);
+const TIPNAME={1:"Research as a scientific conversation",2:"Understanding & evaluating scientific reports",3:"Academic writing style",4:"Conducting & writing a literature review",5:"Academic integrity & APA",6:"Logical reasoning & arguments",7:"Critiquing scientific research"};
+const LEC2TIP={1:1,2:2,3:2,4:3,5:3,6:4,7:4,8:5,10:6,11:6,12:6,14:7};
+const FP_BLUEPRINT=[[1,5],[2,9],[3,6],[4,7],[5,4],[6,14],[7,2]]; // + one 3-question abstract set = 50
+const tipOf=m=>m.tip||LEC2TIP[m.lec]||2;
+function fpLimit(part){return part==="A"?90*60:part==="B"?90*60:180*60}
+function renderPaperSetup(){
+  segSet("#fp-part","p",fpPart,v=>{fpPart=v;store.set("p113-fppart",v);renderPaperSetup()});
+  segSet("#fp-time","t",String(fpTimed),v=>{fpTimed=+v;store.set("p113-fptimed",fpTimed);renderPaperSetup()});
+  $("#fp-timehint").textContent=fpTimed?`${fpPart==="full"?"3 hours, like the real exam":"1 hour 30 minutes (half the paper)"}. The paper submits itself when time runs out.`:"Take as long as you need. Time used is still recorded.";
+  const saved=store.get("p113-paper",null);$("#fp-resume").hidden=!(saved&&!saved.submitted);
+  $("#fp-go").onclick=()=>{if(saved&&!saved.submitted&&!confirm("Start a new paper? Your unfinished paper will be discarded."))return;startPaper()};
+  $("#fp-resume").onclick=()=>{FP=store.get("p113-paper",null);if(FP)openPaper()};
+  const ps=exams.filter(x=>x.kind==="paper"),h=$("#fp-hist");h.innerHTML="";$("#fp-histbox").hidden=!ps.length;
+  ps.slice(0,8).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";
+    const parts=[];if(x.sa!=null)parts.push(`A ${x.sa}/50`);if(x.sb!=null)parts.push(`B ${x.sb}/50`);
+    sc.textContent=x.part==="full"&&x.sb!=null?`${x.sa+x.sb}/100`:parts.join(" · ");li.append(sc,` · ${parts.length>1?parts.join(" · ")+" · ":""}${fmtWhen(x.at)}`+(x.part==="full"&&x.sb==null?" · Section B not marked yet":""));h.appendChild(li)});
+}
+function segSet(sel,attr,val,cb){document.querySelectorAll(sel+" button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset[attr])===String(val));b.onclick=()=>cb(b.dataset[attr])})}
+function pickPaperA(){
+  const seen=new Set(store.get("p113-fpseen",[]));const all=Object.values(MCQ).filter(m=>m.opts&&m.opts.length>=2);
+  const fresh=a=>[...shuffleArr(a.filter(m=>!seen.has(m.id))),...shuffleArr(a.filter(m=>seen.has(m.id)))];
+  const out=[];
+  FP_BLUEPRINT.forEach(([t,n])=>{const pool=all.filter(m=>!m.set&&tipOf(m)===t);
+    const styled=fresh(pool.filter(m=>m.style)),plain=fresh(pool.filter(m=>!m.style));
+    const nS=Math.min(styled.length,Math.round(n*.7)),pick=[...styled.slice(0,nS),...plain.slice(0,n-nS)];
+    if(pick.length<n)pick.push(...styled.slice(nS,nS+n-pick.length));out.push(...shuffleArr(pick))});
+  const sets={};all.filter(m=>m.set).forEach(m=>(sets[m.set]=sets[m.set]||[]).push(m));
+  const keys=Object.keys(sets);const k=keys.find(x=>!sets[x].some(m=>seen.has(m.id)))||shuffleArr(keys)[0];if(k)out.push(...sets[k]);
+  return out.slice(0,50).map(m=>({id:m.id,opts:m.fixed?m.opts.slice():shuffleArr(m.opts.slice()),pick:null,flag:false}));
+}
+function startPaper(){
+  const part=fpPart;const now=Date.now();
+  const arts=ARTS.filter(a=>SECB[a.id]);const lastArt=store.get("p113-fplastart","");
+  const art=part==="A"?null:(shuffleArr(arts.filter(a=>a.id!==lastArt))[0]||arts[0]);
+  FP={part,started:now,limit:fpTimed?fpLimit(part):0,mcq:part==="B"?[]:pickPaperA(),art:art?art.id:null,ans:{},i:0,view:part==="B"?"B":"A",submitted:false,ticks:{}};
+  if(art)store.set("p113-fplastart",art.id);
+  store.set("p113-fpseen",[...FP.mcq.map(x=>x.id),...store.get("p113-fpseen",[])].slice(0,200));
+  savePaper();openPaper();
+}
+function savePaper(){if(FP)store.set("p113-paper",FP)}
+function openPaper(){$("#fpscrim").hidden=false;clearInterval(fpTick);if(!FP.submitted&&FP.limit){fpTick=setInterval(tickPaper,1000);tickPaper()}else $("#fp-timer").hidden=true;renderPaper();$("#fpsheet").focus({preventScroll:true})}
+function fpLeft(){return Math.max(0,Math.round((FP.started+FP.limit*1000-Date.now())/1000))}
+function fmtClock(s){const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":":"")+String(m).padStart(h?2:1,"0")+":"+String(x).padStart(2,"0")}
+function tickPaper(){if(!FP||FP.submitted){clearInterval(fpTick);return}const t=$("#fp-timer"),l=fpLeft();t.hidden=false;t.textContent="⏱ "+fmtClock(l);t.classList.toggle("low",l<600);if(l<=0){clearInterval(fpTick);submitPaper(true)}}
+function closePaper(){clearInterval(fpTick);$("#fpscrim").hidden=true;savePaper();renderExam()}
+function fpArt(){return FP.art?ARTS.find(a=>a.id===FP.art):null}
+function fpTabs(){
+  const tb=$("#fp-tabs");tb.innerHTML="";const tabs=[];
+  if(FP.mcq.length)tabs.push(["A","Section A"]);if(FP.art)tabs.push(["B","Section B"]);if(FP.submitted)tabs.unshift(["R","Results"]);
+  tabs.forEach(([k,t])=>{const b=document.createElement("button");b.textContent=t;b.setAttribute("aria-pressed",FP.view===k);b.onclick=()=>{FP.view=k;savePaper();renderPaper();$("#fp-body").scrollTop=0};tb.appendChild(b)});
+}
+function renderPaper(){
+  fpTabs();$("#fp-title").textContent=FP.part==="full"?"Section A (50 marks) + Section B (50 marks)":FP.part==="A"?"Section A: 50 multiple-choice questions":"Section B: journal article components";
+  const body=$("#fp-body"),nav=$("#fp-nav"),foot=$("#fp-foot");body.innerHTML="";nav.innerHTML="";foot.innerHTML="";body.className="fp-body";
+  const mk=(tx,fn,cls)=>{const b=document.createElement("button");b.className="btn"+(cls?" "+cls:"");b.textContent=tx;b.onclick=fn;foot.appendChild(b);return b};
+  const sp=()=>{const s=document.createElement("span");s.className="spacer";foot.appendChild(s)};
+  if(FP.view==="R")return renderPaperResults(body,nav,mk,sp);
+  if(FP.view==="A"){
+    const it=FP.mcq[FP.i],m=MCQ[it.id];
+    const qn=document.createElement("div");qn.className="fp-qn";qn.textContent=`Question ${FP.i+1} of ${FP.mcq.length} · ${TIPNAME[tipOf(m)]}`;
+    const st=document.createElement("div");st.className="fp-stem";st.textContent=m.q;
+    const box=document.createElement("div");box.className="qopts";
+    it.opts.forEach((o,k)=>{const b=document.createElement("button");b.className="qopt"+(it.pick===o?" sel":"");const key=document.createElement("span");key.className="key";key.textContent="ABCD"[k];const tx=document.createElement("span");tx.textContent=o;b.append(key,tx);
+      if(FP.submitted){b.disabled=true;if(o===m.opts[m.a])b.classList.add("right");else if(it.pick===o)b.classList.add("wrong")}
+      else b.onclick=()=>{it.pick=it.pick===o?null:o;savePaper();renderPaper()};box.appendChild(b)});
+    body.append(qn,st,box);
+    if(FP.submitted){const w=document.createElement("div");w.className="fp-box model";const l=document.createElement("div");l.className="lab";l.textContent=it.pick===m.opts[m.a]?"Correct":"Explanation";w.append(l,m.why);body.appendChild(w)}
+    FP.mcq.forEach((x,j)=>{const b=document.createElement("button");b.textContent=j+1;const mm=MCQ[x.id];
+      if(FP.submitted)b.className=x.pick===mm.opts[mm.a]?"ok":"no";else b.className=(x.pick?"ans":"")+(x.flag?" flag":"");
+      if(j===FP.i)b.classList.add("cur");b.title=x.flag?"Flagged":"";b.onclick=()=>{FP.i=j;savePaper();renderPaper()};nav.appendChild(b)});
+    if(FP.i>0)mk("← Previous",()=>{FP.i--;savePaper();renderPaper()});
+    if(!FP.submitted){const f=mk(it.flag?"⚑ Flagged":"⚑ Flag to check later",()=>{it.flag=!it.flag;savePaper();renderPaper()});f.setAttribute("aria-pressed",it.flag)}
+    sp();
+    if(FP.i<FP.mcq.length-1)mk("Next →",()=>{FP.i++;savePaper();renderPaper()},"primary");
+    else if(FP.art)mk("Go to Section B →",()=>{FP.view="B";savePaper();renderPaper()},"primary");
+  }else{
+    const a=fpArt(),parts=SECB[a.id];body.classList.add("split");
+    const left=document.createElement("div");left.className="fp-art";const right=document.createElement("div");
+    const h=document.createElement("h5");h.style.fontSize="17px";h.textContent=a.title;const c=document.createElement("div");c.className="cite";c.textContent=`${a.citation} · CC BY, reproduced with attribution (figures, tables and references omitted).`;left.append(h,c);
+    a.text.forEach(sec=>{const hh=document.createElement("h5");hh.textContent=sec.h;const pp=document.createElement("p");pp.textContent=sec.s.join(" ");left.append(hh,pp)});
+    const intro=document.createElement("div");intro.className="fp-qn";intro.textContent=`Section B · 1 question × 50 marks. Based on the article, identify and describe the following. Point form is fine if you write complete sentences.`;right.appendChild(intro);
+    parts.forEach((p,pi)=>{const d=document.createElement("div");d.className="fp-part";const q=document.createElement("div");q.className="pq";q.textContent=`${p.label} ${p.q}`;const mm=document.createElement("small");mm.textContent=`(${p.marks} marks)`;q.appendChild(mm);d.appendChild(q);
+      const ta=document.createElement("textarea");ta.value=FP.ans[pi]||"";ta.placeholder="Your answer…";ta.setAttribute("aria-label",`Answer to ${p.label}`);ta.readOnly=FP.submitted;
+      const wc=document.createElement("span");wc.className="wc";const cnt=()=>{wc.textContent=`${(ta.value.trim().match(/\S+/g)||[]).length} words`};cnt();
+      let t=null;ta.oninput=()=>{FP.ans[pi]=ta.value;cnt();clearTimeout(t);t=setTimeout(savePaper,500)};d.append(ta,wc);right.appendChild(d)});
+    body.append(left,right);
+    if(FP.mcq.length)mk("← Back to Section A",()=>{FP.view="A";savePaper();renderPaper()});
+    sp();
+  }
+  if(!FP.submitted){mk("Submit paper",()=>submitPaper(false),"primary")}
+  mk(FP.submitted?"Close":"Save & close",closePaper);
+}
+function submitPaper(auto){
+  if(!auto){const un=FP.mcq.filter(x=>!x.pick).length,fl=FP.mcq.filter(x=>x.flag).length,bEmpty=FP.art?SECB[FP.art].filter((p,i)=>!(FP.ans[i]||"").trim()).length:0;
+    const msg=[un?`${un} unanswered MCQ${un>1?"s":""}`:"",fl?`${fl} flagged`:"",bEmpty?`${bEmpty} empty Section B answer${bEmpty>1?"s":""}`:""].filter(Boolean).join(", ");
+    if(!confirm(msg?`You still have ${msg}. Submit anyway?`:"Submit your paper? You can't change your answers after this."))return}
+  FP.submitted=true;FP.ended=Date.now();clearInterval(fpTick);$("#fp-timer").hidden=true;
+  FP.sa=FP.mcq.length?FP.mcq.filter(x=>{const m=MCQ[x.id];return x.pick===m.opts[m.a]}).length:null;FP.sb=null;FP.view="R";
+  FP.at=new Date().toISOString();exams.unshift({at:FP.at,kind:"paper",part:FP.part,sa:FP.sa,sb:null,score:FP.sa||0,total:FP.mcq.length,of:FP.mcq.length,art:FP.art,mins:Math.round((FP.ended-FP.started)/60000)});
+  exams=exams.slice(0,30);store.set("p113-exams",exams);queueSync();savePaper();renderPaper();
+}
+function fpScoreB(){const parts=SECB[FP.art]||[];return parts.reduce((s,p,pi)=>s+p.points.reduce((a,pt,k)=>a+((FP.ticks[pi]||[]).includes(k)?pt.m:0),0),0)}
+function renderPaperResults(body,nav,mk,sp){
+  const sum=document.createElement("div");sum.className="fp-sum";
+  const card=(lab,val,sub)=>{const d=document.createElement("div");const l=document.createElement("div");l.className="label";l.textContent=lab;const b=document.createElement("b");b.textContent=val;const s2=document.createElement("span");s2.className="hint";s2.textContent=sub;d.append(l,b,s2);sum.appendChild(d);return b};
+  if(FP.mcq.length)card("Section A",`${FP.sa}/50`,`${Math.round(FP.sa/FP.mcq.length*100)}% · marked automatically`);
+  let bEl=null;if(FP.art)bEl=card("Section B",`${fpScoreB()}/50`,"tick the marking points below");
+  let tEl=null;if(FP.mcq.length&&FP.art)tEl=card("Total",`${FP.sa+fpScoreB()}/100`,"you need to pass the final to pass PSY113");
+  card("Time used",fmtClock(Math.round(((FP.ended||Date.now())-FP.started)/1000)),FP.limit?`limit ${fmtClock(FP.limit)}`:"no timer");
+  body.appendChild(sum);
+  if(FP.mcq.length){
+    const byTip={};FP.mcq.forEach(x=>{const m=MCQ[x.id],t=tipOf(m);byTip[t]=byTip[t]||[0,0];byTip[t][1]++;if(x.pick===m.opts[m.a])byTip[t][0]++});
+    const h=document.createElement("div");h.className="label";h.textContent="Section A by topic (review the weakest first)";body.appendChild(h);
+    const ul=document.createElement("ul");ul.style.margin="0";ul.style.fontSize="14px";
+    Object.entries(byTip).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1]).forEach(([t,[r,n]])=>{const li=document.createElement("li");li.textContent=`${TIPNAME[t]}: ${r}/${n}`;if(r/n<.6)li.style.color="var(--bad)";ul.appendChild(li)});body.appendChild(ul);
+    const wr=FP.mcq.map((x,j)=>({x,j,m:MCQ[x.id]})).filter(o=>o.x.pick!==o.m.opts[o.m.a]);
+    const h2=document.createElement("div");h2.className="label";h2.textContent=wr.length?`The ${wr.length} MCQs you missed`:"You got every MCQ right!";body.appendChild(h2);
+    wr.forEach(({x,j,m})=>{const d=document.createElement("div");d.className="fp-rv no";const q=document.createElement("div");q.className="q";q.textContent=`Q${j+1}. ${m.q}`;
+      const y=document.createElement("div");y.className="y";y.textContent=x.pick?`Your answer: ${x.pick}`:"You didn't answer it.";const r=document.createElement("div");r.className="r";r.textContent=`Answer: ${m.opts[m.a]}`;
+      const w=document.createElement("div");w.className="why";w.textContent=m.why;const go=document.createElement("button");go.className="btn";go.style.alignSelf="flex-start";go.textContent="Open in the paper";go.onclick=()=>{FP.view="A";FP.i=j;renderPaper()};d.append(q,y,r,w,go);body.appendChild(d)});
+  }
+  if(FP.art){
+    const a=fpArt(),parts=SECB[a.id];const h=document.createElement("div");h.className="label";h.style.marginTop="8px";h.textContent=`Section B · mark yourself honestly: tick a point only if your answer really says it`;body.appendChild(h);
+    parts.forEach((p,pi)=>{const d=document.createElement("div");d.className="fp-part";const q=document.createElement("div");q.className="pq";q.textContent=`${p.label} ${p.q}`;const mm=document.createElement("small");q.appendChild(mm);d.appendChild(q);
+      const mine=document.createElement("div");mine.className="fp-box mine";const l1=document.createElement("div");l1.className="lab";l1.textContent="Your answer";mine.append(l1,(FP.ans[pi]||"").trim()||"(not answered)");
+      const mod=document.createElement("div");mod.className="fp-box model";const l2=document.createElement("div");l2.className="lab";l2.textContent="Model answer";mod.append(l2,p.model);
+      const pts=document.createElement("div");pts.className="fp-pts";const tk=(FP.ticks[pi]=FP.ticks[pi]||[]);
+      const paint=()=>{mm.textContent=`${p.points.reduce((s,pt,k)=>s+(tk.includes(k)?pt.m:0),0)}/${p.marks}`};paint();
+      p.points.forEach((pt,k)=>{const lab=document.createElement("label");const cb=document.createElement("input");cb.type="checkbox";cb.checked=tk.includes(k);
+        cb.onchange=()=>{const i2=tk.indexOf(k);if(cb.checked&&i2<0)tk.push(k);if(!cb.checked&&i2>=0)tk.splice(i2,1);paint();const sb2=fpScoreB();bEl.textContent=`${sb2}/50`;if(tEl)tEl.textContent=`${FP.sa+sb2}/100`;
+          FP.sb=sb2;const e=exams.find(x=>x.at===FP.at);if(e){e.sb=sb2;store.set("p113-exams",exams);queueSync()}savePaper()};
+        const t=document.createElement("span");t.textContent=pt.t;const m2=document.createElement("span");m2.className="m";m2.textContent=`+${pt.m}`;lab.append(cb,t,m2);pts.appendChild(lab)});
+      d.append(mine,mod,pts);body.appendChild(d)});
+  }
+  sp();mk("Close",closePaper,"primary");
+}
 
 /* article practice */
 const TASKCOL=["#2f6f9f","#b2531f","#4b7d3a","#7a4fa3","#a3366a","#1f7f7a","#8a6d1f","#5a5f9e","#9c4a3c","#3f6e55"];
@@ -1496,6 +1698,8 @@ document.addEventListener("keydown",e=>{if($("#ascrim").hidden)return;if(e.key==
   try{const r=await fetch("cards.json",{cache:"no-store"});if(!r.ok)throw 0;defaults=await r.json()}catch(e){defaults=[];setStatus("Couldn't load the card deck.")}
   try{const r=await fetch("mcq.json",{cache:"no-store"});if(r.ok){(await r.json()).forEach(m=>MCQ[m.id]=m)}}catch(e){}
   try{const r=await fetch("articles.json",{cache:"no-store"});if(r.ok)ARTS=await r.json()}catch(e){}
+  try{const r=await fetch("final-mcq.json",{cache:"no-store"});if(r.ok){(await r.json()).forEach(m=>MCQ[m.id]=m)}}catch(e){}
+  try{const r=await fetch("section-b.json",{cache:"no-store"});if(r.ok)SECB=await r.json()}catch(e){}
   {const ld=store.get("p113-local-deck2",null);C=ld?withNewTopics(ld):defaults;}
   if(location.hash==="#table")view("table");else if(location.hash==="#exam")view("exam");else if(location.hash==="#articles")view("art");else render();
   if(window.supabase){

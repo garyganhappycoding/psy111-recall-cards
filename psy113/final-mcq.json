@@ -1,0 +1,1713 @@
+[
+{
+"id": "fx-1",
+"lec": 1,
+"style": "F1",
+"styleName": "Join the conversation",
+"tip": 1,
+"q": "At a conference, a researcher tells you she has run several studies showing that students who multitask during lectures remember less. Which question would BEST add to this scientific conversation?",
+"opts": [
+"“Did the effect hold when you compared studies that used different designs, such as experiments and surveys?”",
+"“Do you think multitasking is morally wrong for students?”",
+"“Which phone brand do your participants mostly use?”",
+"“Have you ever multitasked in a lecture yourself?”"
+],
+"a": 0,
+"why": "A good conversational question builds on how the evidence was produced (design, measures, samples). Moral judgements, irrelevant details and personal questions don't add to the research conversation."
+},
+{
+"id": "fx-2",
+"lec": 1,
+"style": "F1",
+"styleName": "Join the conversation",
+"tip": 1,
+"q": "A psychologist studying loneliness in older adults explains that lonely seniors visit doctors more often. She would MOST likely be keen to continue the conversation if you asked about…",
+"opts": [
+"…the mechanisms that might explain why loneliness leads to more doctor visits.",
+"…which hospitals in the city have the shortest queues.",
+"…whether loneliness is caused by bad luck.",
+"…how much doctors are paid for each visit."
+],
+"a": 0,
+"why": "Asking about the explanation (mechanism) behind her finding extends her research. The other questions are unrelated or untestable."
+},
+{
+"id": "fx-3",
+"lec": 1,
+"style": "F1",
+"styleName": "Causation vs correlation",
+"tip": 1,
+"q": "A survey finds that students who drink more coffee report higher stress. Which conclusion is MOST appropriate?",
+"opts": [
+"Coffee intake and stress are positively related, but the survey cannot show that coffee causes stress.",
+"Drinking coffee causes students to feel stressed.",
+"Stress causes students to drink more coffee.",
+"Coffee and stress are unrelated because surveys are unreliable."
+],
+"a": 0,
+"why": "A correlational survey shows a relationship (association), not causation. Either direction, or a third variable such as exam pressure, could explain it."
+},
+{
+"id": "fx-4",
+"lec": 1,
+"style": "F1",
+"styleName": "Causation vs correlation",
+"tip": 1,
+"q": "Which study design would allow a researcher to conclude that background music CAUSES better concentration?",
+"opts": [
+"Randomly assigning students to study with or without music and then comparing their concentration scores",
+"Asking students how often they listen to music and how well they concentrate",
+"Observing students in a library and noting who wears headphones",
+"Interviewing students about their favourite study music"
+],
+"a": 0,
+"why": "Only an experiment with manipulation and random assignment can support a causal claim. The other designs are correlational or descriptive."
+},
+{
+"id": "fx-5",
+"lec": 1,
+"style": "F1",
+"styleName": "Hypothesis vs research question",
+"tip": 1,
+"q": "Which of the following is a HYPOTHESIS rather than a research question?",
+"opts": [
+"Students who sleep at least seven hours will score higher on a memory test than those who sleep less.",
+"Is sleep duration related to memory performance in students?",
+"What is the relationship between sleep and memory?",
+"How does sleep affect learning?"
+],
+"a": 0,
+"why": "A hypothesis is a testable prediction about the expected relationship (including its direction). The others are questions."
+},
+{
+"id": "fx-6",
+"lec": 1,
+"style": "F1",
+"styleName": "Identify the variables",
+"tip": 1,
+"q": "“Employees who received weekly praise from supervisors reported higher job satisfaction and took fewer sick days than employees who received no praise.” Which statement about the variables is correct?",
+"opts": [
+"Praise (weekly vs none) is the independent variable; job satisfaction and sick days are two outcome variables.",
+"Job satisfaction is the independent variable; praise is the outcome.",
+"There is only one variable: praise.",
+"Sick days is the independent variable; job satisfaction is the outcome."
+],
+"a": 0,
+"why": "The condition that differs between groups (praise) is the predictor/IV. Job satisfaction and sick days are both measured outcomes (DVs)."
+},
+{
+"id": "fx-7",
+"lec": 1,
+"style": "F1",
+"styleName": "Testable research questions",
+"tip": 1,
+"q": "Which research question is MOST suitable for empirical research?",
+"opts": [
+"Do adolescents who use social media for more than three hours a day report lower self-esteem?",
+"Is social media the work of the devil?",
+"What is the true purpose of human existence online?",
+"Will people in the year 3000 still use social media?"
+],
+"a": 0,
+"why": "Empirical questions must be testable with measurable variables. Supernatural, philosophical and unobservable-future questions can't be tested."
+},
+{
+"id": "fx-8",
+"lec": 1,
+"style": "F1",
+"styleName": "Scientific method order",
+"tip": 1,
+"q": "Which sequence BEST describes the scientific method?",
+"opts": [
+"Review literature → publish → collect data → ask a question",
+"Ask a question → review literature → form a hypothesis → collect data → analyse data → draw conclusions and share them",
+"Form a conclusion → collect data → ask a question → publish",
+"Collect data → form a hypothesis to fit it → publish"
+],
+"a": 1,
+"why": "The scientific method moves from a question, through existing knowledge and a testable hypothesis, to data collection, analysis and sharing conclusions.",
+"fixed": true
+},
+{
+"id": "fx-9",
+"lec": 1,
+"style": "F1",
+"styleName": "What makes a question new",
+"tip": 1,
+"q": "A student wants her research question to be NEW. Which change would BEST achieve this?",
+"opts": [
+"Testing a well-known relationship in a population or context where it has never been examined",
+"Repeating the most-cited study in the area exactly as it was done",
+"Choosing the topic she personally enjoys most",
+"Using more complicated vocabulary in the research question"
+],
+"a": 0,
+"why": "A question is new when it addresses something not yet known, such as a new population, context, variable or method. Personal interest or fancy wording doesn't make it new."
+},
+{
+"id": "fx-10",
+"lec": 1,
+"style": "F1",
+"styleName": "Is it academic writing?",
+"tip": 1,
+"q": "Which of the following counts as academic (scholarly) writing?",
+"opts": [
+"A peer-reviewed journal article reporting a survey of 400 nurses' burnout levels",
+"A popular magazine column giving tips on avoiding burnout",
+"A nurse's personal blog about her worst shift",
+"A hospital's Instagram post celebrating Nurses' Day"
+],
+"a": 0,
+"why": "Academic writing is objective, evidence-based and written for a scholarly audience; peer review adds gate-keeping. Columns, blogs and social media posts are not scholarly."
+},
+{
+"id": "fx-11",
+"lec": 2,
+"style": "F2",
+"styleName": "Name the paper type",
+"tip": 2,
+"q": "Researchers collect data from 60 studies on mindfulness and anxiety, then statistically combine their effect sizes to produce one overall estimate (r = .31). This paper is MOST likely a(n)…",
+"opts": [
+"meta-analysis",
+"systematic review",
+"empirical paper",
+"conceptual paper"
+],
+"a": 0,
+"why": "A meta-analysis is a ‘study of studies’ that combines results statistically. A systematic review searches systematically but synthesises without pooling effect sizes."
+},
+{
+"id": "fx-12",
+"lec": 2,
+"style": "F2",
+"styleName": "Name the paper type",
+"tip": 2,
+"q": "Authors propose a new model explaining how boredom leads to creativity, drawing on earlier theories, but they collect no new data. This is BEST described as a(n)…",
+"opts": [
+"theoretical (conceptual) paper",
+"empirical paper",
+"meta-analysis",
+"conference poster of an experiment"
+],
+"a": 0,
+"why": "A theoretical/conceptual paper develops or reviews theory without collecting new data."
+},
+{
+"id": "fx-13",
+"lec": 2,
+"style": "F2",
+"styleName": "Name the paper type",
+"tip": 2,
+"q": "A review team follows a pre-registered search across five databases, applies strict inclusion and exclusion criteria, reports how many articles were screened out, and then describes the findings in words without pooling them statistically. This is a…",
+"opts": [
+"systematic review",
+"meta-analysis",
+"narrative blog post",
+"empirical study"
+],
+"a": 0,
+"why": "The systematic search and inclusion criteria make it a systematic review; there's no statistical pooling, so it isn't a meta-analysis."
+},
+{
+"id": "fx-14",
+"lec": 2,
+"style": "F2",
+"styleName": "Peer review",
+"tip": 2,
+"q": "Which statement about peer review is CORRECT?",
+"opts": [
+"Experts in the same field evaluate a manuscript before the journal decides whether to publish it.",
+"The authors' friends read the paper and recommend it for publication.",
+"Any article on a university website has been peer-reviewed.",
+"Peer review guarantees that a published finding is true."
+],
+"a": 0,
+"why": "Peer review is professional gate-keeping by subject-matter experts. It improves quality but does not guarantee truth, and a university website alone doesn't mean peer review."
+},
+{
+"id": "fx-15",
+"lec": 2,
+"style": "F2",
+"styleName": "Peer review",
+"tip": 2,
+"q": "Arrange the usual stages of peer review in order: I. Reviewers send comments; II. Editor screens the manuscript; III. Author revises and resubmits; IV. Editor makes a final decision.",
+"opts": [
+"II, III, I, IV",
+"III, II, I, IV",
+"II, I, III, IV",
+"I, II, III, IV"
+],
+"a": 2,
+"why": "The editor first screens (desk review), then sends it to reviewers, the author revises in response, and the editor makes the final decision.",
+"fixed": true
+},
+{
+"id": "fx-16",
+"lec": 2,
+"style": "F2",
+"styleName": "Is it scientific literature?",
+"tip": 2,
+"q": "Which of the following is GREY literature rather than peer-reviewed scientific literature?",
+"opts": [
+"A white paper on youth mental health published by a national NGO",
+"An article in the Journal of Applied Psychology",
+"A meta-analysis in Psychological Bulletin",
+"An empirical study in PLoS ONE"
+],
+"a": 0,
+"why": "White papers and organisational/government reports are grey literature: they may be useful but are not peer-reviewed by subject experts."
+},
+{
+"id": "fx-17",
+"lec": 2,
+"style": "F2",
+"styleName": "Is it scientific literature?",
+"tip": 2,
+"q": "While searching for sources on screen time, you find: I. A government technical report on children's screen use; II. A peer-reviewed article in Child Development; III. A newspaper article quoting a professor; IV. A peer-reviewed meta-analysis in Pediatrics. Which are scientific (peer-reviewed) literature?",
+"opts": [
+"II and IV only",
+"I and II only",
+"I, II and IV only",
+"All of the above"
+],
+"a": 0,
+"why": "Only the journal article and the meta-analysis went through peer review. A technical report is grey literature and a newspaper article is popular media.",
+"fixed": true
+},
+{
+"id": "fx-18",
+"lec": 3,
+"style": "F2",
+"styleName": "Operational vs conceptual",
+"tip": 2,
+"q": "“Procrastination was measured using the 9-item Irrational Procrastination Scale, with higher scores indicating more procrastination.” This sentence is an example of a(n)…",
+"opts": [
+"operational definition",
+"conceptual definition",
+"theoretical framework",
+"hypothesis"
+],
+"a": 0,
+"why": "An operational definition states how a concept is measured. A conceptual definition explains what the concept means."
+},
+{
+"id": "fx-19",
+"lec": 3,
+"style": "F2",
+"styleName": "Operational vs conceptual",
+"tip": 2,
+"q": "Which sentence is a CONCEPTUAL definition?",
+"opts": [
+"“Resilience refers to the capacity to adapt positively in the face of adversity.”",
+"“Resilience was assessed with the 10-item Connor–Davidson Resilience Scale.”",
+"“Participants scoring above 30 were classified as highly resilient.”",
+"“Resilience scores ranged from 0 to 40.”"
+],
+"a": 0,
+"why": "A conceptual definition explains the meaning of a construct; the other options describe how it was measured or scored (operational)."
+},
+{
+"id": "fx-20",
+"lec": 3,
+"style": "F2",
+"styleName": "Theoretical framework",
+"tip": 2,
+"q": "Which of the following is the BEST description of a strong theoretical framework?",
+"opts": [
+"An evidence-based argument explaining why and how the variables in the study should be related",
+"A list of every past study that found the same result",
+"A summary of the study's statistical results",
+"A description of the participants and procedure"
+],
+"a": 0,
+"why": "A theoretical framework explains the why and how of the proposed relationship, supported by evidence. Merely listing consistent findings is not a framework."
+},
+{
+"id": "fx-21",
+"lec": 3,
+"style": "F2",
+"styleName": "Theoretical framework",
+"tip": 2,
+"q": "“Past studies found that exercise is related to better mood (Lee, 2018; Tan, 2019; Kumar, 2020; Wong, 2021).” As a theoretical framework, this sentence is WEAK because it…",
+"opts": [
+"…lists consistent findings without explaining why exercise should improve mood.",
+"…cites too many studies.",
+"…uses APA in-text citations.",
+"…is written in the past tense."
+],
+"a": 0,
+"why": "Listing findings shows that a relationship exists but doesn't explain the mechanism. A framework must explain why/how (e.g., endorphin release, distraction from worry)."
+},
+{
+"id": "fx-22",
+"lec": 3,
+"style": "F2",
+"styleName": "Theoretical framework",
+"tip": 2,
+"q": "“Self-determination theory proposes that autonomy is a basic psychological need; when teachers support students' autonomy, students internalise learning goals and become more intrinsically motivated.” This theoretical framework uses…",
+"opts": [
+"a formally named theory",
+"an explanatory mechanism only, with no named theory",
+"no clear theoretical framework",
+"a meta-analysis"
+],
+"a": 0,
+"why": "Self-determination theory is a formally named theory, and the passage uses it to explain why autonomy support should raise motivation."
+},
+{
+"id": "fx-23",
+"lec": 3,
+"style": "F2",
+"styleName": "Reading p-values",
+"tip": 2,
+"q": "Which result is statistically significant at the conventional .05 level?",
+"opts": [
+"t(98) = 2.41, p = .018",
+"r = .14, p = .09",
+"F(2, 120) = 1.12, p = .33",
+"r = .20, p = .07 (marginally significant)"
+],
+"a": 0,
+"why": "Only p < .05 counts as statistically significant. p = .07 or .09 is not significant, even if authors call it ‘marginal’."
+},
+{
+"id": "fx-24",
+"lec": 3,
+"style": "F2",
+"styleName": "Reading p-values",
+"tip": 2,
+"q": "A study reports: “Gratitude journaling did not significantly predict happiness, β = .08, p = .21.” What does this mean?",
+"opts": [
+"The result could plausibly have occurred by chance, so there is no reliable evidence that journaling predicts happiness in this sample.",
+"Gratitude journaling definitely has no effect on happiness for anyone.",
+"Gratitude journaling caused a 21% increase in happiness.",
+"The study was not peer-reviewed."
+],
+"a": 0,
+"why": "p > .05 means the result is not statistically significant: the evidence is insufficient. It doesn't prove there is no effect at all."
+},
+{
+"id": "fx-25",
+"lec": 2,
+"style": "F2",
+"styleName": "Which section is this from?",
+"tip": 2,
+"q": "“Participants were 214 undergraduates (128 women) recruited through a university participant pool. They completed the questionnaires online in a single 20-minute session.” This text MOST likely comes from the…",
+"opts": [
+"Method section",
+"Discussion section",
+"Literature review",
+"Abstract's implications"
+],
+"a": 0,
+"why": "Details of participants and procedure belong in the Method section."
+},
+{
+"id": "fx-26",
+"lec": 2,
+"style": "F2",
+"styleName": "Which section is this from?",
+"tip": 2,
+"q": "“One limitation of the present study is its reliance on self-report measures; future studies could include teacher ratings of student engagement.” This statement belongs in the…",
+"opts": [
+"Discussion section",
+"Method section",
+"Results section",
+"Introduction"
+],
+"a": 0,
+"why": "Limitations and suggestions for future research are part of the Discussion."
+},
+{
+"id": "fx-27",
+"lec": 2,
+"style": "F2",
+"styleName": "What a section does (EXCEPT)",
+"tip": 2,
+"q": "The Introduction/literature review of an empirical article usually does all of the following EXCEPT…",
+"opts": [
+"…report the statistical results of the current study.",
+"…define the key constructs.",
+"…present the theoretical framework.",
+"…identify a research gap and state the hypotheses."
+],
+"a": 0,
+"why": "Current results go in the Results section; the Introduction sets up the study with definitions, theory, the gap and hypotheses."
+},
+{
+"id": "fx-28",
+"lec": 3,
+"style": "F2",
+"styleName": "Reliability vs validity",
+"tip": 2,
+"q": "A new stress questionnaire gives nearly identical scores when the same people complete it two weeks apart, but its scores are unrelated to cortisol levels or doctors' ratings of stress. The questionnaire appears to be…",
+"opts": [
+"reliable but possibly not valid",
+"valid but not reliable",
+"both reliable and valid",
+"neither reliable nor consistent"
+],
+"a": 0,
+"why": "Consistent scores show reliability; failing to relate to other indicators of stress raises doubts about validity (accuracy)."
+},
+{
+"id": "fx-29",
+"lec": 2,
+"style": "F2",
+"styleName": "Credibility",
+"tip": 2,
+"q": "Which source is the MOST credible for an academic assignment on anxiety treatments?",
+"opts": [
+"A meta-analysis of randomised controlled trials published in a peer-reviewed journal",
+"A celebrity's podcast episode about beating anxiety",
+"A Wikipedia page on anxiety",
+"A forwarded WhatsApp message citing ‘Harvard scientists’"
+],
+"a": 0,
+"why": "A peer-reviewed meta-analysis of RCTs is the strongest evidence. The others are not peer-reviewed and can't be verified."
+},
+{
+"id": "fx-30",
+"lec": 4,
+"style": "F3",
+"styleName": "Spot the writing feature",
+"tip": 3,
+"q": "“These findings suggest that peer support may reduce burnout among nurses.” The underlined words ‘suggest’ and ‘may’ are examples of…",
+"opts": [
+"hedging",
+"nominalisation",
+"lexical density",
+"impersonal construction"
+],
+"a": 0,
+"why": "Hedging expresses tentativeness and caution, which suits scientific claims based on probabilistic evidence."
+},
+{
+"id": "fx-31",
+"lec": 4,
+"style": "F3",
+"styleName": "Spot the writing feature",
+"tip": 3,
+"q": "Changing “We analysed how students reacted to feedback” to “An analysis of students' reactions to feedback was conducted” mainly increases…",
+"opts": [
+"nominalisation and impersonal construction",
+"hedging and telegraphing",
+"informality and personal voice",
+"the number of verbs"
+],
+"a": 0,
+"why": "The verbs ‘analysed/reacted’ become nouns (‘analysis’, ‘reactions’), and ‘we’ is removed, making the sentence impersonal."
+},
+{
+"id": "fx-32",
+"lec": 4,
+"style": "F3",
+"styleName": "Lexical density",
+"tip": 3,
+"q": "Which sentence has the HIGHEST lexical density?",
+"opts": [
+"“Chronic sleep deprivation impairs adolescents' working memory.”",
+"“If you don't get enough sleep for a long time, it can make it harder for you to remember things.”",
+"“It is the case that sleep is something that is quite important for us.”",
+"“So, basically, like, sleep is really, really good for you.”"
+],
+"a": 0,
+"why": "Lexical density is the proportion of content words (nouns, main verbs, adjectives, adverbs). The first sentence packs the most content into the fewest words."
+},
+{
+"id": "fx-33",
+"lec": 4,
+"style": "F3",
+"styleName": "Best rewrite",
+"tip": 3,
+"q": "Which is the BEST nominalised version of: “Because people were exposed to violent media repeatedly, they became less sensitive to violence over time.”",
+"opts": [
+"“Repeated exposure to violent media leads to desensitisation.”",
+"“People who watch violence get used to it.”",
+"“Don't watch violent media.”",
+"“Violent media is bad and people should avoid it.”"
+],
+"a": 0,
+"why": "‘Exposed’ becomes ‘exposure’ and ‘became less sensitive’ becomes ‘desensitisation’: same meaning, compact noun phrases. The others change the meaning or become informal or moral."
+},
+{
+"id": "fx-34",
+"lec": 5,
+"style": "F3",
+"styleName": "Improve the passage",
+"tip": 3,
+"q": "“This study proves beyond doubt that mindfulness cures anxiety in everyone, and therapists must use it with all clients.” Which change would MOST improve this sentence for academic writing?",
+"opts": [
+"Replace absolute claims with hedged ones, e.g., “The findings suggest that mindfulness may reduce anxiety for some clients.”",
+"Add personal anecdotes about friends who tried mindfulness.",
+"Add more exclamation marks to show confidence.",
+"Use more colloquial words so readers can relate."
+],
+"a": 0,
+"why": "Absolute words (‘proves’, ‘cures’, ‘everyone’, ‘must’) overclaim. Hedging makes the claim match the evidence."
+},
+{
+"id": "fx-35",
+"lec": 5,
+"style": "F3",
+"styleName": "Impersonal construction",
+"tip": 3,
+"q": "Which sentence BEST demonstrates impersonal construction?",
+"opts": [
+"“The data were analysed using a paired-samples t-test.”",
+"“I analysed the data and I was so happy with the results.”",
+"“You will see that we analysed the data carefully.”",
+"“We think our analysis is the best.”"
+],
+"a": 0,
+"why": "Impersonal construction removes personal pronouns and emotion (often using the passive voice), giving distance and objectivity."
+},
+{
+"id": "fx-36",
+"lec": 5,
+"style": "F3",
+"styleName": "Drafting process",
+"tip": 3,
+"q": "Which order BEST describes the drafting process taught in the course?",
+"opts": [
+"Drafting → polishing → outlining → free writing → editing",
+"Free writing → outlining → drafting → editing → polishing",
+"Polishing → drafting → outlining → editing → free writing",
+"Outlining → polishing → free writing → editing → drafting"
+],
+"a": 1,
+"why": "You start by getting ideas down (free writing), organise them (outline), write a draft, edit the content and finally polish the language and format.",
+"fixed": true
+},
+{
+"id": "fx-37",
+"lec": 5,
+"style": "F3",
+"styleName": "Drafting process",
+"tip": 3,
+"q": "A student is checking her near-final essay for typos, consistent APA formatting and smooth sentence flow. Which stage of the drafting process is she in?",
+"opts": [
+"Polishing",
+"Free writing",
+"Outlining",
+"Drafting"
+],
+"a": 0,
+"why": "Polishing is the final stage: surface-level fixes to language and formatting after the content has been edited."
+},
+{
+"id": "fx-38",
+"lec": 4,
+"style": "F3",
+"styleName": "Scholarly writing",
+"tip": 3,
+"q": "Scholarly, professionally written work is BEST described as writing that is…",
+"opts": [
+"…objective and informed by evidence.",
+"…persuasive and opinionated.",
+"…personal and emotional.",
+"…casual and conversational."
+],
+"a": 0,
+"why": "Scholarly writing is objective (impersonal, cautious) and informed (based on evidence and citations)."
+},
+{
+"id": "fx-39",
+"lec": 5,
+"style": "F3",
+"styleName": "Spot the writing issue",
+"tip": 3,
+"q": "“Many experts say that social media is definitely the main reason why teenagers today are depressed, and this is proven by many studies.” The main problems are…",
+"opts": [
+"absolute claims (no hedging) and vague, unsupported references to ‘many experts’ and ‘many studies’",
+"too much nominalisation and too few verbs",
+"excessive use of impersonal constructions",
+"too many APA citations"
+],
+"a": 0,
+"why": "‘Definitely’ and ‘proven’ overclaim, and ‘many experts/studies’ need specific citations. Academic writing should hedge and cite evidence."
+},
+{
+"id": "fx-40",
+"lec": 5,
+"style": "F3",
+"styleName": "What to include in an email",
+"tip": 3,
+"q": "You are emailing a professor at another university for the first time to ask whether she can share a questionnaire she developed. Which is LEAST necessary to include?",
+"opts": [
+"Your student ID number",
+"A formal salutation such as “Dear Professor Lim,”",
+"A brief introduction of who you are and your university",
+"A clear, specific request and a thank-you"
+],
+"a": 0,
+"why": "An outside professor has no use for your institution-specific student ID. Salutation, introduction and a clear request are essential."
+},
+{
+"id": "fx-41",
+"lec": 5,
+"style": "F3",
+"styleName": "Formality",
+"tip": 3,
+"q": "Which email opening is MOST appropriate when writing to a professor you have never met?",
+"opts": [
+"“Dear Dr. Tan,”",
+"“Hey there!”",
+"“Yo Prof,”",
+"“To whoever reads this,”"
+],
+"a": 0,
+"why": "First emails to professionals use a formal salutation with the correct title and name."
+},
+{
+"id": "fx-42",
+"lec": 5,
+"style": "F3",
+"styleName": "Professional correspondence",
+"tip": 3,
+"q": "Which issues should you consider when writing a FIRST email to a professional? I. Degree of formality; II. How to address the recipient; III. The recipient's personal hobbies; IV. How much to introduce yourself.",
+"opts": [
+"I and III only",
+"II and III only",
+"I, II and IV only",
+"All of the above"
+],
+"a": 2,
+"why": "Formality, the salutation and a suitable self-introduction matter. The recipient's hobbies are irrelevant to a professional request.",
+"fixed": true
+},
+{
+"id": "fx-43",
+"lec": 5,
+"style": "F3",
+"styleName": "Best rewrite",
+"tip": 3,
+"q": "Which is the most academically appropriate rewrite of: “Lots of kids these days are super stressed out because of exams.”",
+"opts": [
+"“Examination-related stress is prevalent among school-aged children.”",
+"“Kids are really stressed because exams suck.”",
+"“Exams are causing a crazy amount of stress for kids nowadays.”",
+"“I think kids are stressed by exams.”"
+],
+"a": 0,
+"why": "The academic version is objective, nominalised (‘examination-related stress’), impersonal and free of slang and personal opinion."
+},
+{
+"id": "fx-44",
+"lec": 6,
+"style": "F4",
+"styleName": "Search strategy",
+"tip": 4,
+"q": "You are reviewing research on phubbing (ignoring someone to use your phone). Which strategy would make your search LEAST efficient?",
+"opts": [
+"Reading general trends in all of social psychology first",
+"Searching databases with keywords such as ‘phubbing’ and ‘partner phone snubbing’",
+"Checking the reference list of a key phubbing article",
+"Combining ‘phubbing’ with ‘relationship satisfaction’ using AND"
+],
+"a": 0,
+"why": "A search across all of social psychology is far too broad; targeted keywords, Boolean operators and reference lists are efficient."
+},
+{
+"id": "fx-45",
+"lec": 6,
+"style": "F4",
+"styleName": "Keywords",
+"tip": 4,
+"q": "Why are keywords important when conducting a literature search?",
+"opts": [
+"They help you find relevant articles in databases and quickly judge whether an article fits your topic.",
+"They guarantee that every article found is peer-reviewed.",
+"They replace the need to read the abstract.",
+"They are only needed for the reference list."
+],
+"a": 0,
+"why": "Keywords drive database searches and signal an article's focus, helping you decide what to read in detail and what to set aside."
+},
+{
+"id": "fx-46",
+"lec": 6,
+"style": "F4",
+"styleName": "Process of a literature review",
+"tip": 4,
+"q": "Which sequence BEST reflects the process of conducting a literature review?",
+"opts": [
+"Critical reading → search → extract → quick read → assess relevance",
+"Extract and organise → search → critical reading → quick read",
+"Assess relevance → extract → search → quick read → critical reading",
+"Search → quick read → assess relevance → critical reading → extract and organise"
+],
+"a": 3,
+"why": "You search, skim (quick read), decide on relevance, read the relevant ones critically, then extract and organise. The lecture notes the process need not be strictly linear.",
+"fixed": true
+},
+{
+"id": "fx-47",
+"lec": 6,
+"style": "F4",
+"styleName": "Relevance selection",
+"tip": 4,
+"q": "Your review is on how exercise affects exam anxiety in university students. You find: I. An RCT on aerobic exercise and test anxiety in undergraduates; II. A study on exercise and blood pressure in older adults; III. A meta-analysis on physical activity and anxiety in young adults; IV. A study on caffeine and exam performance. Which should you include?",
+"opts": [
+"II and IV only",
+"I and III only",
+"I, II and III only",
+"All of the above"
+],
+"a": 1,
+"why": "Articles I and III directly address exercise and anxiety in the right population. II (blood pressure, older adults) and IV (caffeine) are too distant.",
+"fixed": true
+},
+{
+"id": "fx-48",
+"lec": 7,
+"style": "F4",
+"styleName": "Concept- vs author-centric",
+"tip": 4,
+"q": "Which paragraph opening shows a CONCEPT-centric literature review?",
+"opts": [
+"“Social comparison is one pathway linking Instagram use to low self-esteem (Lee, 2019; Tan & Ng, 2021).”",
+"“Lee (2019) studied Instagram. Then Tan and Ng (2021) studied Instagram too.”",
+"“The first article I read was by Lee (2019).”",
+"“Lee (2019) was published in a good journal.”"
+],
+"a": 0,
+"why": "Concept-centric reviews organise around ideas/themes and synthesise several sources. Author-centric reviews summarise one author after another."
+},
+{
+"id": "fx-49",
+"lec": 7,
+"style": "F4",
+"styleName": "Research gap",
+"tip": 4,
+"q": "A research gap is considered STRONG when…",
+"opts": [
+"…addressing it would meaningfully improve current knowledge or practice.",
+"…nobody has studied the topic simply because it is unusual.",
+"…it is based on the researcher's personal curiosity alone.",
+"…it repeats a gap already filled by a meta-analysis."
+],
+"a": 0,
+"why": "‘Never been done’ isn't enough. A strong gap matters: filling it advances theory or helps practice."
+},
+{
+"id": "fx-50",
+"lec": 7,
+"style": "F4",
+"styleName": "Research gap",
+"tip": 4,
+"q": "Which statement presents the STRONGEST research gap?",
+"opts": [
+"“Although sleep and memory are linked in Western samples, no study has tested whether shift work disrupts memory consolidation in Malaysian nurses, a group with high error-related patient risk.”",
+"“No one has studied whether people who like cats sleep better than people who like durians.”",
+"“This topic is interesting to me.”",
+"“Many studies have examined sleep and memory.”"
+],
+"a": 0,
+"why": "It identifies what is unknown, in which population, and why it matters. The others are trivial, personal or not gaps at all."
+},
+{
+"id": "fx-51",
+"lec": 7,
+"style": "F4",
+"styleName": "Classify the implication",
+"tip": 4,
+"q": "A study finds that teachers' autonomy support predicts students' motivation. Which is a THEORETICAL implication?",
+"opts": [
+"“The findings extend self-determination theory to Malaysian secondary classrooms.”",
+"“Schools should train teachers to give students more choice in assignments.”",
+"“Future research should include primary-school students.”",
+"“The study used only self-report measures.”"
+],
+"a": 0,
+"why": "A theoretical implication is the ‘so what’ for researchers and theory. The others are a practical implication, a future direction and a limitation."
+},
+{
+"id": "fx-52",
+"lec": 7,
+"style": "F4",
+"styleName": "Classify the implication",
+"tip": 4,
+"q": "Which statement is a PRACTICAL implication?",
+"opts": [
+"“Universities could introduce peer-mentoring programmes to reduce first-year loneliness.”",
+"“The results support the belongingness hypothesis.”",
+"“The findings challenge existing models of loneliness.”",
+"“The sample was drawn from one university only.”"
+],
+"a": 0,
+"why": "Practical implications tell practitioners or policy-makers what to do with the findings."
+},
+{
+"id": "fx-53",
+"lec": 7,
+"style": "F4",
+"styleName": "What a section does (EXCEPT)",
+"tip": 4,
+"q": "A literature review should do all of the following EXCEPT…",
+"opts": [
+"…report the limitations of the current, proposed study.",
+"…define key concepts.",
+"…logically connect the variables.",
+"…argue why the proposed research area is important."
+],
+"a": 0,
+"why": "The literature review critiques PAST research; limitations of the current study appear in the Discussion."
+},
+{
+"id": "fx-54",
+"lec": 7,
+"style": "F4",
+"styleName": "Broad-narrow-broad",
+"tip": 4,
+"q": "A literature review that follows the broad-narrow-broad approach would MOST likely…",
+"opts": [
+"…start with the general importance of the topic, narrow to the specific gap and research question, then broaden to the wider significance.",
+"…start with the hypothesis and then list every study alphabetically.",
+"…describe the statistical analysis first.",
+"…narrow to one study and never return to the bigger picture."
+],
+"a": 0,
+"why": "Broad-narrow-broad moves from the wide context to the specific study and back out to why it matters."
+},
+{
+"id": "fx-55",
+"lec": 7,
+"style": "F4",
+"styleName": "Strongest rationale",
+"tip": 4,
+"q": "“Many people use ‘white noise’ apps to fall asleep, and app companies claim they reduce anxiety, but little research has tested these claims.” The STRONGEST rationale for studying this is that…",
+"opts": [
+"…testing the claimed benefits can show whether such apps actually improve sleep and anxiety.",
+"…the researcher personally enjoys white noise.",
+"…the topic is new and trendy on social media.",
+"…it could be published in many different journals."
+],
+"a": 0,
+"why": "The strongest rationale links the gap (untested claims) to a meaningful contribution (evidence on real benefits). Novelty or personal interest alone is weak."
+},
+{
+"id": "fx-56",
+"lec": 7,
+"style": "F4",
+"styleName": "What belongs in a literature review",
+"tip": 4,
+"q": "When writing a literature review, assertions should be presented with…",
+"opts": [
+"…support from past research.",
+"…the current study's statistical results.",
+"…personal opinions about the topic.",
+"…quotes from social media users."
+],
+"a": 0,
+"why": "Every claim in a literature review needs evidence from past research (citations) to build a persuasive argument."
+},
+{
+"id": "fx-57",
+"lec": 8,
+"style": "F5",
+"styleName": "Paraphrasing",
+"tip": 5,
+"q": "Which BEST describes effective paraphrasing?",
+"opts": [
+"Expressing the original idea in your own words and sentence structure, with a citation",
+"Changing a few words to synonyms but keeping the original sentence structure",
+"Copying the sentence and adding quotation marks without a citation",
+"Summarising the idea without citing because it is now in your own words"
+],
+"a": 0,
+"why": "A paraphrase changes both words and structure, keeps the meaning, and still needs a citation. Synonym-swapping is ‘patchwriting’ (a form of plagiarism)."
+},
+{
+"id": "fx-58",
+"lec": 8,
+"style": "F5",
+"styleName": "Plagiarism",
+"tip": 5,
+"q": "Which of these is plagiarism?",
+"opts": [
+"Using an author's idea in your own words without citing them",
+"Quoting a sentence word-for-word in quotation marks with author, year and page",
+"Paraphrasing an idea and citing the original source",
+"Citing a secondary source using ‘as cited in’"
+],
+"a": 0,
+"why": "Using someone else's idea without credit is plagiarism, even if the words are your own."
+},
+{
+"id": "fx-59",
+"lec": 8,
+"style": "F5",
+"styleName": "In-text citation",
+"tip": 5,
+"q": "What is the correct APA 7th-edition first in-text citation for a paper by Ahmad, Lim, and Kaur (2021)?",
+"opts": [
+"(Ahmad et al., 2021)",
+"(Ahmad, Lim, & Kaur, 2021)",
+"(Ahmad, Lim, Kaur, 2021)",
+"(Ahmad and others, 2021)"
+],
+"a": 0,
+"why": "In APA 7, works with three or more authors use ‘et al.’ from the first citation."
+},
+{
+"id": "fx-60",
+"lec": 8,
+"style": "F5",
+"styleName": "In-text citation",
+"tip": 5,
+"q": "Which is the correct APA 7 parenthetical citation for a paper by two authors, Tan and Wong (2019)?",
+"opts": [
+"(Tan & Wong, 2019)",
+"(Tan and Wong, 2019)",
+"(Tan et al., 2019)",
+"(Tan, Wong 2019)"
+],
+"a": 0,
+"why": "Two authors are always both named. Use ‘&’ inside parentheses and ‘and’ in the running text: Tan and Wong (2019)."
+},
+{
+"id": "fx-61",
+"lec": 8,
+"style": "F5",
+"styleName": "In-text citation",
+"tip": 5,
+"q": "You cite two 2020 articles by the same author, Rahman. How should they appear in text?",
+"opts": [
+"(Rahman, 2020a, 2020b)",
+"(Rahman, 2020, 2020)",
+"(Rahman, 2020; Rahman, 2020)",
+"(Rahman, 2020 & 2020)"
+],
+"a": 0,
+"why": "Add lowercase letters after the year (a, b) to tell apart works by the same author in the same year, matching the reference list."
+},
+{
+"id": "fx-62",
+"lec": 8,
+"style": "F5",
+"styleName": "Direct quotations",
+"tip": 5,
+"q": "Which is the correct APA format for a short direct quotation?",
+"opts": [
+"Stress is “a state of mental tension” (Chen, 2018, p. 42).",
+"Stress is a state of mental tension (Chen, 2018).",
+"Stress is “a state of mental tension” (Chen).",
+"Stress is ‘a state of mental tension’ Chen 2018 page 42."
+],
+"a": 0,
+"why": "Short direct quotes need quotation marks plus author, year and page number."
+},
+{
+"id": "fx-63",
+"lec": 8,
+"style": "F5",
+"styleName": "Primary vs secondary",
+"tip": 5,
+"q": "You read about Bowlby's (1969) attachment theory in a 2015 textbook by Santrock but never read Bowlby's original book. How should you cite it in text?",
+"opts": [
+"(Bowlby, 1969, as cited in Santrock, 2015)",
+"(Bowlby, 1969)",
+"(Santrock, 1969)",
+"(Bowlby & Santrock, 2015)"
+],
+"a": 0,
+"why": "This is a secondary citation: name the original work and the source you actually read. Only Santrock (2015) goes in the reference list."
+},
+{
+"id": "fx-64",
+"lec": 8,
+"style": "F5",
+"styleName": "Primary vs secondary",
+"tip": 5,
+"q": "Which statement about primary and secondary sources is CORRECT?",
+"opts": [
+"A primary source reports the original study; a secondary source describes someone else's work.",
+"A secondary source is always more reliable than a primary source.",
+"Textbooks are primary sources of the studies they describe.",
+"You should list both the primary and secondary source in your reference list when using ‘as cited in’."
+],
+"a": 0,
+"why": "Original research articles are primary sources; textbooks and reviews describing them are secondary. With ‘as cited in’, only the secondary source goes in the reference list."
+},
+{
+"id": "fx-65",
+"lec": 8,
+"style": "F5",
+"styleName": "APA formatting",
+"tip": 5,
+"q": "In an APA 7 reference for a journal article, which elements are italicised?",
+"opts": [
+"The journal name and the volume number",
+"The article title and the issue number",
+"The authors' names",
+"The DOI and the page numbers"
+],
+"a": 0,
+"why": "Italicise the journal name and volume; the issue number (in brackets), article title and DOI are not italicised."
+},
+{
+"id": "fx-66",
+"lec": 8,
+"style": "F5",
+"styleName": "APA formatting",
+"tip": 5,
+"q": "Which is the correct APA 7 reference format for a journal article?",
+"opts": [
+"Lim, S. H., & Raj, P. (2020). Loneliness and smartphone use in adolescents. Journal of Youth Studies, 23(4), 512–528. https://doi.org/10.1080/xxxx (journal name and volume in italics)",
+"Lim, S. H. and Raj, P. 2020. Loneliness And Smartphone Use In Adolescents. Journal of Youth Studies. 23. 4. 512–528.",
+"S. H. Lim & P. Raj (2020) “Loneliness and smartphone use in adolescents,” Journal of Youth Studies, pp. 512–528.",
+"Lim & Raj, Journal of Youth Studies (2020), Loneliness and smartphone use."
+],
+"a": 0,
+"why": "APA 7: surnames with initials and ‘&’, year in brackets, article title in sentence case, journal name and volume italicised, issue in brackets, pages, DOI as a URL."
+},
+{
+"id": "fx-67",
+"lec": 8,
+"style": "F5",
+"styleName": "APA formatting",
+"tip": 5,
+"q": "Which is the correct APA 7 format for a chapter in an edited book?",
+"opts": [
+"Ng, K. (2019). Coping with exam stress. In R. Ali (Ed.), Student wellbeing (pp. 45–60). Penguin. (book title in italics)",
+"Ng, K. (2019). Coping with exam stress. Student wellbeing, Ali, R., Penguin, 45–60.",
+"Ali, R. (Ed.). (2019). Ng, K., Coping with exam stress, pp. 45–60.",
+"Ng, K. 2019, ‘Coping with exam stress’, in Student Wellbeing, Penguin."
+],
+"a": 0,
+"why": "Chapter author, year, chapter title, then ‘In’ + editor initials and surname (Ed.), italicised book title, page range in brackets, publisher."
+},
+{
+"id": "fx-68",
+"lec": 8,
+"style": "F5",
+"styleName": "APA formatting",
+"tip": 5,
+"q": "In APA 7, the title of a BOOK in the reference list is written in…",
+"opts": [
+"italics and sentence case",
+"bold and title case",
+"quotation marks and title case",
+"plain text, all capitals"
+],
+"a": 0,
+"why": "Book titles are italicised and in sentence case (only the first word, the first word after a colon and proper nouns are capitalised)."
+},
+{
+"id": "fx-69",
+"lec": 10,
+"style": "F6",
+"styleName": "Is it an argument?",
+"tip": 6,
+"q": "Which of the following is LEAST likely to be considered an argument?",
+"opts": [
+"“Nothing anyone says will change my mind: K-pop is the best music ever.”",
+"“Regular exercise reduces depressive symptoms, so universities should fund campus gyms.”",
+"“Because the sample was small, the study's results may not generalise.”",
+"“Online learning is less effective than face-to-face learning for practical skills.”"
+],
+"a": 0,
+"why": "An argument offers claims that can be tested or debated. Refusing to change your mind is a personal position, not an argument."
+},
+{
+"id": "fx-70",
+"lec": 10,
+"style": "F6",
+"styleName": "Propositions",
+"tip": 6,
+"q": "Which sentence is a PROPOSITION (a statement that can be true or false)?",
+"opts": [
+"“Malaysia has 13 states.”",
+"“Please close the door.”",
+"“What time is the exam?”",
+"“Wow!”"
+],
+"a": 0,
+"why": "A proposition asserts something that is either true or false. Commands, questions and exclamations are not propositions."
+},
+{
+"id": "fx-71",
+"lec": 10,
+"style": "F6",
+"styleName": "Why we argue",
+"tip": 6,
+"q": "An argument is LEAST appropriate for…",
+"opts": [
+"…telling a waiter which dish you would like to order.",
+"…persuading your group to choose a better research topic.",
+"…reaching a compromise with your housemates about chores.",
+"…convincing a lecturer to extend a deadline for a valid reason."
+],
+"a": 0,
+"why": "Arguments are used to persuade, convince or compromise. Simply stating your food order needs no premises or conclusion."
+},
+{
+"id": "fx-72",
+"lec": 10,
+"style": "F6",
+"styleName": "Valid? Sound?",
+"tip": 6,
+"q": "Premise 1: All psychologists study behaviour. Premise 2: Dr. Aisha studies behaviour. Conclusion: Dr. Aisha is a psychologist. This deductive argument is…",
+"opts": [
+"invalid and unsound",
+"valid and sound",
+"valid but unsound",
+"invalid but sound"
+],
+"a": 0,
+"why": "The conclusion doesn't necessarily follow: biologists and teachers study behaviour too (affirming the consequent). An invalid argument can never be sound."
+},
+{
+"id": "fx-73",
+"lec": 10,
+"style": "F6",
+"styleName": "Valid? Sound?",
+"tip": 6,
+"q": "Premise 1: All fish can fly. Premise 2: Salmon are fish. Conclusion: Salmon can fly. This argument is…",
+"opts": [
+"valid but unsound",
+"valid and sound",
+"invalid and unsound",
+"invalid but sound"
+],
+"a": 0,
+"why": "The structure guarantees the conclusion IF the premises are true, so it is valid. Premise 1 is false, so it is unsound."
+},
+{
+"id": "fx-74",
+"lec": 10,
+"style": "F6",
+"styleName": "Valid? Sound?",
+"tip": 6,
+"q": "Premise 1: All humans are mortal. Premise 2: Socrates is a human. Conclusion: Socrates is mortal. This argument is…",
+"opts": [
+"valid and sound",
+"valid but unsound",
+"invalid and unsound",
+"invalid but sound"
+],
+"a": 0,
+"why": "The structure is valid and both premises are true, so it is sound."
+},
+{
+"id": "fx-75",
+"lec": 10,
+"style": "F6",
+"styleName": "Valid? Sound?",
+"tip": 6,
+"q": "Which statement about deductive arguments is TRUE?",
+"opts": [
+"An argument can be valid but unsound, but it can never be sound but invalid.",
+"An argument can be sound but invalid if its premises are true.",
+"Validity depends on whether the conclusion is true in real life.",
+"All inductive arguments are valid."
+],
+"a": 0,
+"why": "Soundness = validity + true premises, so a sound argument must be valid. Validity is about structure, not the truth of the conclusion."
+},
+{
+"id": "fx-76",
+"lec": 10,
+"style": "F6",
+"styleName": "Complete the argument",
+"tip": 6,
+"q": "Premise 1: Gratitude journaling increases positive emotions. Premise 2: ______. Conclusion: Gratitude journaling improves well-being. Which premise makes this argument VALID?",
+"opts": [
+"Increased positive emotions improve well-being.",
+"Many people keep gratitude journals.",
+"Journaling takes only ten minutes a day.",
+"Some people feel embarrassed writing about gratitude."
+],
+"a": 0,
+"why": "To be valid, the missing premise must link the middle term (positive emotions) to the conclusion (well-being)."
+},
+{
+"id": "fx-77",
+"lec": 11,
+"style": "F6",
+"styleName": "Strengthen or weaken",
+"tip": 6,
+"q": "Premise 1: Siti attended every PSY113 lecture. Premise 2: Students who attend every lecture usually pass PSY113. Conclusion: Siti will probably pass PSY113. Which premise would WEAKEN this argument?",
+"opts": [
+"Siti slept through most of the lectures she attended.",
+"Siti also completed all the practice questions.",
+"The PSY113 exam questions are based on the lecture content.",
+"Siti's study group meets weekly."
+],
+"a": 0,
+"why": "Sleeping through lectures undermines the link between attendance and learning, so it weakens the conclusion. The others strengthen it."
+},
+{
+"id": "fx-78",
+"lec": 11,
+"style": "F6",
+"styleName": "Strengthen or weaken",
+"tip": 6,
+"q": "Premise 1: The new café near campus uses fresh ingredients. Premise 2: Cafés that use fresh ingredients usually serve good food. Conclusion: The new café probably serves good food. Which premise would STRENGTHEN this argument?",
+"opts": [
+"Ninety percent of 500 online reviews rate its food as excellent.",
+"The café recently changed its chef to someone with no experience.",
+"The café has had two food-poisoning complaints this month.",
+"The café is very expensive."
+],
+"a": 0,
+"why": "A large number of positive reviews adds supporting evidence. The others weaken the argument or are irrelevant."
+},
+{
+"id": "fx-79",
+"lec": 11,
+"style": "F6",
+"styleName": "Inductive arguments",
+"tip": 6,
+"q": "Which statement about inductive arguments is CORRECT?",
+"opts": [
+"They can be strong or weak, are technically invalid, and can be defeated by new information.",
+"They are judged as valid or invalid, just like deductive arguments.",
+"A strong inductive argument guarantees that its conclusion is true.",
+"Adding premises can never change the strength of an inductive argument."
+],
+"a": 0,
+"why": "Inductive arguments are judged by strength, are never deductively valid, and are defeasible: new premises can strengthen or weaken them."
+},
+{
+"id": "fx-80",
+"lec": 11,
+"style": "F6",
+"styleName": "Generalising",
+"tip": 6,
+"q": "A study of 30 volunteers from one gym finds that protein shakes improve mood. Which change would MOST improve the ability to generalise this finding?",
+"opts": [
+"A large, randomly selected sample from different settings and backgrounds",
+"Asking the same 30 volunteers again a week later",
+"Only recruiting people who already love protein shakes",
+"Reporting the result with more confidence"
+],
+"a": 0,
+"why": "Inductive generalisation is stronger with a large, representative sample and objective sampling. A biased sample or more confident wording doesn't help."
+},
+{
+"id": "fx-81",
+"lec": 11,
+"style": "F6",
+"styleName": "Over-generalisation",
+"tip": 6,
+"q": "A large study finds that people who own dogs report slightly lower loneliness. Which conclusion is an OVER-GENERALISATION?",
+"opts": [
+"“Everyone who feels lonely should get a dog to cure their loneliness.”",
+"“Dog ownership is associated with slightly lower loneliness.”",
+"“Other variables, such as going outdoors more, might explain the link.”",
+"“The relationship should be tested experimentally before drawing causal conclusions.”"
+],
+"a": 0,
+"why": "Claiming a cure for everyone goes far beyond a small correlational association."
+},
+{
+"id": "fx-82",
+"lec": 11,
+"style": "F6",
+"styleName": "Falsifiability",
+"tip": 6,
+"q": "Which claim is NOT falsifiable?",
+"opts": [
+"“Invisible energy beings sometimes influence our moods in ways no instrument can ever detect.”",
+"“Students who sleep more than seven hours score higher on memory tests.”",
+"“Mindfulness training reduces self-reported stress.”",
+"“Caffeine improves reaction time.”"
+],
+"a": 0,
+"why": "A claim that no observation could ever disprove is not falsifiable, so it can't be tested scientifically."
+},
+{
+"id": "fx-83",
+"lec": 11,
+"style": "F6",
+"styleName": "Falsifiability",
+"tip": 6,
+"q": "Why is falsifiability important for scientific progress?",
+"opts": [
+"Because claims that can be tested and potentially shown false allow evidence to correct and refine theories.",
+"Because it guarantees that every theory is correct.",
+"Because it means scientists never need to collect data.",
+"Because only falsified theories can be published."
+],
+"a": 0,
+"why": "Science advances by testing claims that could be proven wrong; unfalsifiable claims can't be corrected by evidence."
+},
+{
+"id": "fx-84",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“If we let students resubmit one assignment, soon they'll want to resubmit every exam, then they'll stop studying altogether, and the university's reputation will collapse.” This is the…",
+"opts": [
+"slippery slope fallacy",
+"false dichotomy",
+"circular argument",
+"red herring"
+],
+"a": 0,
+"why": "A slippery slope claims one small step will inevitably lead to a chain of extreme consequences without evidence for each link."
+},
+{
+"id": "fx-85",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“You either support banning all video games, or you don't care about children's safety.” This is a…",
+"opts": [
+"false dichotomy",
+"false equivalence",
+"straw man",
+"slippery slope"
+],
+"a": 0,
+"why": "A false dichotomy presents only two options when many others exist."
+},
+{
+"id": "fx-86",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "Speaker A: “We should reduce sugar in school canteens.” Speaker B: “So you want to ban all food that children enjoy? That's ridiculous.” Speaker B commits a…",
+"opts": [
+"straw man fallacy",
+"circular argument",
+"appeal to popular assent",
+"false equivalence"
+],
+"a": 0,
+"why": "A straw man misrepresents the opponent's position (reducing sugar ≠ banning enjoyable food) so it is easier to attack."
+},
+{
+"id": "fx-87",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“This therapy works because it is effective, and we know it is effective because it works.” This is a…",
+"opts": [
+"circular argument",
+"red herring",
+"slippery slope",
+"false dichotomy"
+],
+"a": 0,
+"why": "A circular argument uses its conclusion as its own premise."
+},
+{
+"id": "fx-88",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "When asked about rising student-loan debt, a politician replies, “What's important is that our football team won the championship this year!” This is a…",
+"opts": [
+"red herring",
+"straw man",
+"false dichotomy",
+"circular argument"
+],
+"a": 0,
+"why": "A red herring changes the subject to distract from the real issue."
+},
+{
+"id": "fx-89",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“Banning junk-food adverts for children is just like banning books — both limit freedom.” This is BEST described as…",
+"opts": [
+"false equivalence",
+"circular reasoning",
+"ambiguity",
+"slippery slope"
+],
+"a": 0,
+"why": "False equivalence treats two things as equal because they share one feature, ignoring major differences."
+},
+{
+"id": "fx-90",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“Millions of people buy this detox tea, so it must work.” This is an…",
+"opts": [
+"appeal to popular assent (a fallacy of relevance)",
+"ambiguity fallacy",
+"circular argument",
+"false dichotomy"
+],
+"a": 0,
+"why": "Popularity is irrelevant to whether a claim is true, so this is a fallacy of relevance (appeal to popular assent/bandwagon)."
+},
+{
+"id": "fx-91",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“The sign said ‘Fine for parking here’, so I parked there and now I have a fine!” The confusion comes from which fallacy?",
+"opts": [
+"Ambiguity",
+"Red herring",
+"False equivalence",
+"Slippery slope"
+],
+"a": 0,
+"why": "The word ‘fine’ has two meanings (‘allowed’ vs ‘a penalty’). Ambiguity fallacies exploit words with more than one meaning."
+},
+{
+"id": "fx-92",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“You should vote for Candidate Y. Everyone in our village supports him, and if you don't, you clearly hate our community.” Which fallacies are present? I. Appeal to popular assent; II. False dichotomy; III. Circular argument; IV. Red herring.",
+"opts": [
+"III and IV only",
+"I and II only",
+"I and III only",
+"II and IV only"
+],
+"a": 1,
+"why": "‘Everyone supports him’ is an appeal to popular assent; ‘vote for him or you hate our community’ is a false dichotomy.",
+"fixed": true
+},
+{
+"id": "fx-93",
+"lec": 12,
+"style": "F6",
+"styleName": "Spot the fallacy",
+"tip": 6,
+"q": "“Our famous guru, who has millions of followers, says this crystal cures anxiety, so it must be true.” This is MOST likely an…",
+"opts": [
+"appeal to (false) authority",
+"ambiguity fallacy",
+"slippery slope",
+"straw man"
+],
+"a": 0,
+"why": "Fame or follower count isn't expertise or evidence. Relying on a non-expert authority is a fallacy of relevance."
+},
+{
+"id": "fx-94",
+"lec": 14,
+"style": "F7",
+"styleName": "Critiquing research",
+"tip": 7,
+"q": "When critiquing the METHOD section of a published article, which aspects should you evaluate?",
+"opts": [
+"Whether the measures were reliable and valid",
+"Whether the sample was adequate and appropriate",
+"Whether the procedure was (mostly) free of bias",
+"All of the above"
+],
+"a": 3,
+"why": "A method critique covers measures, sample and procedure. All three affect how far you can trust the results.",
+"fixed": true
+},
+{
+"id": "fx-95",
+"lec": 14,
+"style": "F7",
+"styleName": "Critiquing research",
+"tip": 7,
+"q": "Which statement reflects the RIGHT attitude when reading a published scientific article?",
+"opts": [
+"Being published doesn't mean an article is perfect; its claims should still be scrutinised.",
+"If it is published, every conclusion must be correct.",
+"Only articles that agree with your view are worth critiquing.",
+"You should only read the abstract because the rest repeats it."
+],
+"a": 0,
+"why": "Quality varies even among ‘scientific’ articles, so readers should question definitions, methods, results and conclusions."
+},
+{
+"id": "fx-96",
+"lec": 14,
+"style": "F7",
+"styleName": "Critiquing research",
+"tip": 7,
+"q": "A cross-sectional survey concludes, “Instagram use causes low self-esteem.” The MOST important critique is that…",
+"opts": [
+"…a cross-sectional correlational design can't establish causation, so the conclusion overclaims.",
+"…the authors should have used fewer participants.",
+"…self-esteem is not a psychological variable.",
+"…the article should not cite past research."
+],
+"a": 0,
+"why": "Causal language needs an experimental (or at least longitudinal) design. A one-time survey shows only an association."
+},
+{
+"id": "fx-97",
+"lec": 14,
+"style": "F7",
+"styleName": "Suggest an improvement",
+"tip": 7,
+"q": "A study on stress and sleep used only first-year students from one private university. Which suggestion would BEST improve the study's generalisability?",
+"opts": [
+"Recruit students from several universities and year levels, using probability sampling where possible",
+"Repeat the study with the same students",
+"Use more hedging language in the Discussion",
+"Add more references to the literature review"
+],
+"a": 0,
+"why": "A more diverse, representative sample improves generalisability. Rewording or extra references don't change who the findings apply to."
+},
+{
+"id": "fx-98",
+"lec": 14,
+"style": "F7",
+"styleName": "Critiquing research",
+"tip": 7,
+"q": "Which question checks whether an article's Discussion is complete?",
+"opts": [
+"Does it explain the theoretical and practical significance of the findings?",
+"Does it describe the questionnaire items in full?",
+"Does it list the participants' names?",
+"Does it repeat the abstract word for word?"
+],
+"a": 0,
+"why": "A good Discussion interprets the findings and explains their theoretical and practical implications, along with limitations and future directions."
+},
+{
+"id": "fx-99",
+"lec": 14,
+"style": "F7",
+"styleName": "Critiquing research",
+"tip": 7,
+"q": "An article says, “Participants completed several questionnaires,” but never names the scales or explains how variables were scored. The BEST critique is that…",
+"opts": [
+"…the method lacks enough detail for readers to evaluate or replicate the study.",
+"…the article has too many hypotheses.",
+"…the results are definitely false.",
+"…questionnaires should never be used in psychology."
+],
+"a": 0,
+"why": "A method section must give enough detail (named measures, scoring, procedure) for readers to judge quality and replicate the study."
+},
+{
+"id": "fx-100",
+"lec": 14,
+"style": "F7",
+"styleName": "Critiquing research",
+"tip": 7,
+"q": "Which of the following is a LIMITATION rather than a suggestion for future research?",
+"opts": [
+"“All data were self-reported, which may have introduced social desirability bias.”",
+"“Future studies could add teacher ratings to verify students' reports.”",
+"“Future research could test the model longitudinally.”",
+"“Researchers could replicate the study in rural schools.”"
+],
+"a": 0,
+"why": "A limitation describes a weakness of the current study; the others suggest what future studies could do about it."
+},
+{
+"id": "fx-101",
+"lec": 2,
+"style": "F2",
+"styleName": "Abstract-based questions",
+"tip": 2,
+"q": "Read the abstract: “This cross-sectional study examined whether daily social media use and fear of missing out (FoMO) were related to sleep quality among 312 Malaysian undergraduates (180 women, M age = 20.4, SD = 1.6). Drawing on displacement theory, which proposes that time spent on media displaces time for sleep, we hypothesised that both social media use and FoMO would be negatively related to sleep quality. Results showed that FoMO was negatively related to sleep quality (r = −.29, p < .001), whereas daily social media use was not significantly related to sleep quality (r = −.08, p = .17). The findings suggest that the psychological need to stay connected, rather than time online, may matter more for students' sleep.”\n\nWhich of the following is TRUE of the abstract?",
+"opts": [
+"Only one of the two hypotheses was supported.",
+"Both hypotheses were supported.",
+"The study used a longitudinal design.",
+"Social media use was positively related to sleep quality."
+],
+"a": 0,
+"why": "FoMO was significantly related to sleep (p < .001), but social media use was not (p = .17), so only one hypothesis was supported.",
+"set": "ab1"
+},
+{
+"id": "fx-102",
+"lec": 2,
+"style": "F2",
+"styleName": "Abstract-based questions",
+"tip": 2,
+"q": "Read the abstract: “This cross-sectional study examined whether daily social media use and fear of missing out (FoMO) were related to sleep quality among 312 Malaysian undergraduates (180 women, M age = 20.4, SD = 1.6). Drawing on displacement theory, which proposes that time spent on media displaces time for sleep, we hypothesised that both social media use and FoMO would be negatively related to sleep quality. Results showed that FoMO was negatively related to sleep quality (r = −.29, p < .001), whereas daily social media use was not significantly related to sleep quality (r = −.08, p = .17). The findings suggest that the psychological need to stay connected, rather than time online, may matter more for students' sleep.”\n\nWhich is the MOST LIKELY research question for this study?",
+"opts": [
+"Are social media use and FoMO related to sleep quality among Malaysian undergraduates?",
+"Does sleep quality cause FoMO among Malaysian undergraduates?",
+"Is displacement theory true for all age groups?",
+"Do women sleep better than men?"
+],
+"a": 0,
+"why": "The study tested whether two predictors relate to sleep quality in this population. Its cross-sectional design can't test causal direction.",
+"set": "ab1"
+},
+{
+"id": "fx-103",
+"lec": 2,
+"style": "F2",
+"styleName": "Abstract-based questions",
+"tip": 2,
+"q": "Read the abstract: “This cross-sectional study examined whether daily social media use and fear of missing out (FoMO) were related to sleep quality among 312 Malaysian undergraduates (180 women, M age = 20.4, SD = 1.6). Drawing on displacement theory, which proposes that time spent on media displaces time for sleep, we hypothesised that both social media use and FoMO would be negatively related to sleep quality. Results showed that FoMO was negatively related to sleep quality (r = −.29, p < .001), whereas daily social media use was not significantly related to sleep quality (r = −.08, p = .17). The findings suggest that the psychological need to stay connected, rather than time online, may matter more for students' sleep.”\n\nWhich statement about the abstract is FALSE?",
+"opts": [
+"The findings show that FoMO causes poor sleep.",
+"Displacement theory is used as the theoretical framework.",
+"The sample included more women than men.",
+"The authors use hedging language when interpreting the findings."
+],
+"a": 0,
+"why": "A cross-sectional correlation can't show causation, so ‘FoMO causes poor sleep’ is false. The other statements are accurate.",
+"set": "ab1"
+},
+{
+"id": "fx-104",
+"lec": 2,
+"style": "F2",
+"styleName": "Abstract-based questions",
+"tip": 2,
+"q": "Read the abstract: “Building on the broaden-and-build theory of positive emotions, this experiment tested whether watching a funny video before a creativity task would improve performance. Ninety participants were randomly assigned to watch a comedy clip, a neutral documentary clip, or a sad clip before completing the Alternative Uses Task. Participants in the comedy condition generated significantly more creative ideas (M = 14.2) than those in the neutral (M = 10.1) and sad (M = 9.6) conditions, F(2, 87) = 8.43, p < .001. The neutral and sad conditions did not differ. These findings support the idea that positive emotions broaden people's thinking, and suggest that brief positive breaks could be used to boost creativity in workplaces.”\n\nWhat is the independent variable in this study?",
+"opts": [
+"Type of video watched (comedy, neutral, sad)",
+"Number of creative ideas generated",
+"The Alternative Uses Task",
+"Broaden-and-build theory"
+],
+"a": 0,
+"why": "The manipulated variable (IV) is the video condition; creative ideas (measured by the Alternative Uses Task) are the DV.",
+"set": "ab2"
+},
+{
+"id": "fx-105",
+"lec": 2,
+"style": "F2",
+"styleName": "Abstract-based questions",
+"tip": 2,
+"q": "Read the abstract: “Building on the broaden-and-build theory of positive emotions, this experiment tested whether watching a funny video before a creativity task would improve performance. Ninety participants were randomly assigned to watch a comedy clip, a neutral documentary clip, or a sad clip before completing the Alternative Uses Task. Participants in the comedy condition generated significantly more creative ideas (M = 14.2) than those in the neutral (M = 10.1) and sad (M = 9.6) conditions, F(2, 87) = 8.43, p < .001. The neutral and sad conditions did not differ. These findings support the idea that positive emotions broaden people's thinking, and suggest that brief positive breaks could be used to boost creativity in workplaces.”\n\nWhich sentence of the abstract states a PRACTICAL implication?",
+"opts": [
+"“…brief positive breaks could be used to boost creativity in workplaces.”",
+"“These findings support the idea that positive emotions broaden people's thinking…”",
+"“Ninety participants were randomly assigned…”",
+"“The neutral and sad conditions did not differ.”"
+],
+"a": 0,
+"why": "A practical implication tells practitioners (e.g., employers) what to do. Supporting broaden-and-build theory is a theoretical implication.",
+"set": "ab2"
+},
+{
+"id": "fx-106",
+"lec": 2,
+"style": "F2",
+"styleName": "Abstract-based questions",
+"tip": 2,
+"q": "Read the abstract: “Building on the broaden-and-build theory of positive emotions, this experiment tested whether watching a funny video before a creativity task would improve performance. Ninety participants were randomly assigned to watch a comedy clip, a neutral documentary clip, or a sad clip before completing the Alternative Uses Task. Participants in the comedy condition generated significantly more creative ideas (M = 14.2) than those in the neutral (M = 10.1) and sad (M = 9.6) conditions, F(2, 87) = 8.43, p < .001. The neutral and sad conditions did not differ. These findings support the idea that positive emotions broaden people's thinking, and suggest that brief positive breaks could be used to boost creativity in workplaces.”\n\nWhich conclusion is justified by the design of this study?",
+"opts": [
+"Watching a funny video can cause an increase in creative performance.",
+"Sad moods permanently reduce creativity.",
+"Comedy improves every type of thinking for everyone.",
+"Creativity causes people to enjoy comedy."
+],
+"a": 0,
+"why": "Random assignment and manipulation allow a causal conclusion about the comedy video's effect on this task, but not about permanent effects or all types of thinking.",
+"set": "ab2"
+}
+]
