@@ -354,6 +354,7 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 .fp-sum{display:flex;flex-wrap:wrap;gap:12px}
 .fp-sum>div{flex:1;min-width:160px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .fp-sum b{font-family:var(--display);font-weight:400;font-size:34px;display:block}
+.tl-open{cursor:pointer;border-radius:8px;padding:4px 6px;margin:0 -6px}.tl-open:hover,.tl-open:focus-visible{background:var(--bg)}.tl-go{margin-left:8px;color:var(--accent);font-weight:600;font-size:13px}
 .fp-rv{border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;font-size:14px}
 .fp-rv.no{border-left-color:var(--bad)}.fp-rv .q{white-space:pre-line;font-weight:500}.fp-rv .why{color:var(--muted)}
 .fp-rv .y{color:var(--bad)}.fp-rv .r{color:var(--ok);font-weight:600}
@@ -458,6 +459,11 @@ td.orig .btn{font-size:12px;padding:5px 10px}
   </section>
 
   <section id="view-exam" hidden>
+    <div class="exambox" id="mbbox" hidden>
+      <div><h2 class="xh">Redo my mistakes</h2><p class="note" id="mb-note"></p></div>
+      <div class="sheet-foot"><button class="btn primary" id="mb-go"></button><button class="btn" id="mb-review">See them first</button></div>
+      <div class="field" id="tl-box"><span class="label">All my past tests · tap one to look back at it</span><ol class="exhist" id="tl-list"></ol></div>
+    </div>
     <div class="exambox fpbox">
       <div><h2 class="xh">Final exam paper</h2><p class="note">A full mock of the real PSY113 final, built from the Lecture 14 topic tips, the August 2023 paper and the practice questions. <b>Section A:</b> 50 MCQs, 1 mark each, arranged by topic like the real paper. <b>Section B:</b> one real journal article with 7 short-answer questions (50 marks). You see no answers until you submit; then Section A is marked for you and you mark Section B against the model answers.</p></div>
       <div class="field"><span class="label">Paper</span><div class="seg" role="group" aria-label="Paper sections" id="fp-part"><button data-p="full">Full paper (A + B)</button><button data-p="A">Section A only</button><button data-p="B">Section B only</button></div></div>
@@ -540,6 +546,16 @@ td.orig .btn{font-size:12px;padding:5px 10px}
 </div>
 
 <!-- quiz: confirm -->
+<div class="scrim" id="rvscrim" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="rv-title" style="--c:var(--accent);--cbg:var(--bg);width:min(820px,100%)">
+    <div class="sheet-in">
+      <div><div class="tag" id="rv-tag">Look back at a test</div><h3 id="rv-title"></h3><p class="note" id="rv-sum" style="margin:6px 0 0"></p></div>
+      <div class="seg" role="group" aria-label="Show" id="rv-show"><button data-v="wrong">Only the ones I got wrong</button><button data-v="all">Every question</button></div>
+      <div id="rv-list" style="display:flex;flex-direction:column;gap:10px"></div>
+      <div class="sheet-foot" style="position:sticky;bottom:-22px;background:var(--paper);padding:12px 0"><button class="btn primary" id="rv-wrong"></button><button class="btn" id="rv-all">Redo the whole test</button><span class="spacer"></span><button class="btn" id="rv-close">Close</button></div>
+    </div>
+  </div>
+</div>
 <div class="scrim" id="qcscrim" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="qc-title" style="--c:var(--accent);--cbg:var(--bg)">
     <div class="sheet-in">
@@ -911,6 +927,7 @@ function answerQuiz(btn){
   if(quiz.answered)return;quiz.answered=true;
   const q=quiz.q,ok=btn.dataset.v===q.right;
   if(q.type==="mcq"){
+    (quiz.log=quiz.log||[]).push([q.id,btn.dataset.v]);
     document.querySelectorAll("#q-opts .qopt").forEach(b=>{b.disabled=true;if(b.dataset.v===q.right)b.classList.add("right")});
     if(!ok)btn.classList.add("wrong");if(ok)quiz.score++;else if(!quiz.missed.includes(q.id))quiz.missed.push(q.id);
     const fb=$("#q-feed");fb.className="qfeed "+(ok?"ok":"bad");fb.textContent=ok?"✓ Correct!":"✗ Not quite. The right answer is highlighted in green.";
@@ -949,16 +966,18 @@ function finishQuiz(){
   quiz.missed.forEach(id=>{const c=byId(id),m=MCQ[id]||PSQ[id];if(c||m){const sp=document.createElement("span");sp.textContent=c?c.name:(m.q.length>90?m.q.slice(0,88)+"…":m.q);mb.appendChild(sp)}});
   $("#q-missbox").hidden=!quiz.missed.length;$("#q-retry").hidden=!quiz.missed.length;$("#q-markmiss").hidden=!quiz.missed.length;
   if(quiz.plan==="exam"||quiz.plan==="ps")$("#q-markmiss").hidden=true;
-  if(quiz.plan==="ps"&&total===quiz.items.length)store.set("p113-psrun",null);
-  if(quiz.plan==="ps"&&total&&quiz.psSet){const h=store.get("p113-psh",[]);h.unshift({at:new Date().toISOString(),set:quiz.psSet,score:quiz.score,total,of:quiz.items.length,retry:/missed$/.test(quiz.label)});store.set("p113-psh",h.slice(0,40))}
-  if(quiz.plan==="exam"&&total&&!/missed$/.test(quiz.label)){exams.unshift({at:new Date().toISOString(),score:quiz.score,total,of:quiz.items.length});exams=exams.slice(0,30);store.set("p113-exams",exams);queueSync()}
+  if(quiz.plan==="ps"&&!quiz.redo&&total===quiz.items.length)store.set("p113-psrun",null);
+  const qs=logOf(quiz.log);
+  if(quiz.redo){if(qs.length){exams.unshift({at:new Date().toISOString(),kind:"redo",label:quiz.label,score:quiz.score,total,of:quiz.items.length,qs});capExams()}}
+  else if(quiz.plan==="ps"&&total&&quiz.psSet){exams.unshift({at:new Date().toISOString(),kind:"ps",set:quiz.psSet,label:quiz.label,score:quiz.score,total,of:quiz.items.length,qs});capExams()}
+  if(quiz.plan==="exam"&&!quiz.redo&&total){exams.unshift({at:new Date().toISOString(),score:quiz.score,total,of:quiz.items.length,qs});capExams()}
   $("#q-markmiss").disabled=false;$("#q-markmiss").textContent="Mark missed as “Totally forgot”";
   $("#q-retry").textContent=`Retry the ${quiz.missed.length} I missed`;
   if(total&&total===quiz.items.length&&!/missed$/.test(quiz.label)){const all=store.get("p113-quizlast",{});all[quiz.label+" · "+quiz.plan]={score:quiz.score,total};store.set("p113-quizlast",all)}
   quiz.answered=false;$("#q-close").focus({preventScroll:true});
 }
 // retry asks the missed cards again, each in a different way than before
-$("#q-retry").onclick=()=>{const set=quiz.psSet;startQuiz(shuffleArr(quiz.missed.map(id=>PSQ[id]?{id,type:"ps"}:MCQ[id]?{id,type:"mcq"}:{id,type:nextType(id)})),quiz.label+" · missed",quiz.plan);quiz.psSet=set;psSave()};
+$("#q-retry").onclick=()=>{const set=quiz.psSet,lab=quiz.label.replace(/ · (missed|redo)$/,"");startQuiz(shuffleArr(quiz.missed.map(id=>PSQ[id]?{id,type:"ps"}:MCQ[id]?{id,type:"mcq"}:{id,type:nextType(id)})),lab+" · redo",quiz.plan);quiz.psSet=set;quiz.redo=true};
 $("#q-markmiss").onclick=()=>{quiz.missed.forEach(id=>{status[id]="forgot"});saveStatus();$("#q-markmiss").textContent="Marked ✓";$("#q-markmiss").disabled=true};
 function closeQuiz(){const ex=quiz&&(quiz.plan==="exam"||quiz.plan==="ps");$("#qscrim").hidden=true;quiz=null;render();if(ex)renderExam()}
 $("#q-close").onclick=closeQuiz;
@@ -1187,7 +1206,7 @@ async function loadAccount(){
   {const sa=data.articles||{};Object.keys(sa).forEach(k=>{const a=artState[k],b=sa[k];const va=a?(a.v||1):0,vb=b.v||1;
     if(!a||vb>va)artState[k]=b;else if(va>vb)return;
     else if((b.at||"")>(a.at||""))artState[k]={...b,best:Math.max(b.best||0,a.best||0)};else artState[k]={...a,best:Math.max(a.best||0,b.best||0)}});store.set("p113-articles",artState);}
-  {const seen=new Set(exams.map(x=>x.at));(data.exams||[]).forEach(x=>{if(!seen.has(x.at))exams.push(x)});exams.sort((a,b)=>a.at<b.at?1:-1);exams=exams.slice(0,30);store.set("p113-exams",exams);}
+  {const seen=new Set(exams.map(x=>x.at));(data.exams||[]).forEach(x=>{if(!seen.has(x.at))exams.push(x)});exams.sort((a,b)=>a.at<b.at?1:-1);capExams(true);}
   if(data.cards){C=withNewTopics(data.cards);customCards=true}else if(localDeck){C=withNewTopics(localDeck);customCards=true}
   store.set("p113-done2",[...done]);store.set("p113-drafts2",drafts);store.set("p113-status2",status);store.set("p113-attempts2",attempts);
   renderAcct();render();await syncNow();return true;
@@ -1423,7 +1442,7 @@ const styleOk=m=>!!m.style; // exam practice uses exam-style questions only
 function lecturesInBank(){return [...new Set(Object.values(MCQ).map(m=>m.lec))].sort((a,b)=>a-b)}
 function bankFor(l){return Object.values(MCQ).filter(m=>(l==null||m.lec===l)&&styleOk(m))}
 function renderExam(){
-  renderPaperSetup();renderPS();
+  renderPaperSetup();renderPS();renderMistakes();
   const lecs=lecturesInBank();ensureLecs();
   document.querySelectorAll("#ex-n button").forEach(b=>{b.setAttribute("aria-pressed",+b.dataset.n===exN);b.onclick=()=>{exN=+b.dataset.n;store.set("p113-exn",exN);renderExam()}});
   document.querySelectorAll("#ex-style button").forEach(b=>{b.setAttribute("aria-pressed",b.dataset.s===exStyle);b.onclick=()=>{exStyle=b.dataset.s;store.set("p113-exstyle",exStyle);renderExam()}});
@@ -1434,9 +1453,50 @@ function renderExam(){
   const pool=bankFor().filter(m=>exLecs.has(m.lec));
   $("#ex-pool").textContent=pool.length?`${pool.length} questions in the bank for these lectures. Each exam picks ${Math.min(exN,pool.length)} at random, spread across the lectures.`:"Pick at least one lecture.";
   $("#ex-go").disabled=!pool.length;
-  const h=$("#ex-hist");h.innerHTML="";$("#ex-histbox").hidden=!exams.some(x=>x.kind!=="paper");
-  exams.filter(x=>x.kind!=="paper").slice(0,8).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));h.appendChild(li)});
+  const h=$("#ex-hist");h.innerHTML="";$("#ex-histbox").hidden=!exams.some(x=>!x.kind);
+  exams.filter(x=>!x.kind).slice(0,8).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));histItem(li,x);h.appendChild(li)});
 }
+/* ===== Test log: look back at any test, redo the wrong ones ===== */
+function qOf(id){return MCQ[id]||PSQ[id]}
+function logOf(log){return (log||[]).map(([id,pick])=>{const m=qOf(id);return [id,m?m.opts.indexOf(pick):-1]})}
+function capExams(noSync){ // keep 30 exam/paper results plus 60 practice-set and redo logs
+  const main=exams.filter(x=>!x.kind||x.kind==="paper").slice(0,30),logs=exams.filter(x=>x.kind==="ps"||x.kind==="redo").slice(0,60),keep=new Set([...main,...logs]);
+  exams=exams.filter(x=>keep.has(x));store.set("p113-exams",exams);if(!noSync)queueSync()}
+function testName(x){if(x.kind==="paper")return "Final exam paper · Section A";if(x.kind==="ps"){const S=PSETS.find(s=>s.id===x.set);return "Practice set · "+(S?S.short:x.set)}
+  if(x.kind==="redo")return "Redo · "+(x.label||"mistakes").replace(/ · redo$/,"");return "Exam-style MCQ practice"}
+function isRight(id,k){const m=qOf(id);return !!m&&k===m.a}
+function wrongBank(){const last={};[...exams].sort((a,b)=>a.at<b.at?-1:1).forEach(x=>(x.qs||[]).forEach(([id,k])=>{if(qOf(id))last[id]=isRight(id,k)}));return Object.keys(last).filter(id=>!last[id])}
+function redoItems(ids){return ids.filter(qOf).map(id=>({id,type:PSQ[id]?"ps":"mcq"}))}
+function startRedo(ids,label){const items=shuffleArr(redoItems(ids));if(!items.length)return;$("#rvscrim").hidden=true;
+  startQuiz(items,label+" · redo",items.every(i=>i.type==="ps")?"ps":"exam");quiz.redo=true}
+let RV=null,rvShow="wrong";
+function openReview(title,sum,qs,label){RV={title,sum,qs,label};rvShow=qs.some(([id,k])=>!isRight(id,k))?"wrong":"all";renderReview();$("#rvscrim").hidden=false;$("#rv-close").focus()}
+function renderReview(){const {title,sum,qs,label}=RV;$("#rv-title").textContent=title;$("#rv-sum").textContent=sum;
+  segSet("#rv-show","v",rvShow,v=>{rvShow=v;renderReview()});$("#rv-show").hidden=label==="My mistakes";
+  const L=$("#rv-list");L.innerHTML="";const wrong=qs.filter(([id,k])=>qOf(id)&&!isRight(id,k));
+  qs.forEach(([id,k],j)=>{const m=qOf(id);if(!m)return;const ok=isRight(id,k);if(rvShow==="wrong"&&ok)return;
+    const d=document.createElement("div");d.className="fp-rv"+(ok?"":" no");
+    const t=document.createElement("div");t.className="why";t.style.fontSize="12px";t.textContent=`Q${j+1}`+(m.set?` · ${m.set.short} Q${m.n} · ${m.set.topics[m.t]}`:m.lec?` · Lecture ${m.lec}`:"");
+    const q=document.createElement("div");q.className="q";q.textContent=m.q;
+    const y=document.createElement("div");y.className=ok?"r":"y";y.textContent=k<0?"You didn't answer it.":(ok?"✓ ":"Your answer: ")+m.opts[k];d.append(t,q,y);
+    if(!ok){const r=document.createElement("div");r.className="r";r.textContent=`Answer: ${m.opts[m.a]}`;d.appendChild(r)}
+    if(m.why){const w=document.createElement("div");w.className="why";w.textContent=m.why;d.appendChild(w)}
+    L.appendChild(d)});
+  if(!L.children.length){const p=document.createElement("p");p.className="note";p.textContent="You got every question right in this test.";L.appendChild(p)}
+  const wb=$("#rv-wrong");wb.hidden=!wrong.length;wb.textContent=`Redo the ${wrong.length} I got wrong`;wb.onclick=()=>startRedo(wrong.map(x=>x[0]),label);
+  $("#rv-all").onclick=()=>startRedo(qs.map(x=>x[0]),label);$("#rv-all").hidden=label==="My mistakes"}
+$("#rv-close").onclick=()=>{$("#rvscrim").hidden=true};
+$("#rvscrim").onclick=e=>{if(e.target.id==="rvscrim")$("#rvscrim").hidden=true};
+function reviewTest(x){const n=(x.qs||[]).filter(([id])=>qOf(id)).length;
+  openReview(testName(x),`${fmtWhen(x.at)} · score ${x.score}/${x.total}`+(x.total<x.of?` (stopped at ${x.total} of ${x.of})`:"")+(n<x.qs.length?` · ${x.qs.length-n} question(s) no longer in the bank`:""),x.qs,testName(x))}
+function histItem(li,x){if(!x.qs||!x.qs.length)return;li.classList.add("tl-open");li.tabIndex=0;li.setAttribute("role","button");li.title="Look back at this test";
+  const b=document.createElement("span");b.className="tl-go";b.textContent="Review →";li.appendChild(b);li.onclick=()=>reviewTest(x);li.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();reviewTest(x)}}}
+function renderMistakes(){const box=$("#mbbox");if(!box)return;const tests=exams.filter(x=>x.qs&&x.qs.length);box.hidden=!tests.length;if(!tests.length)return;
+  const w=wrongBank();$("#mb-note").textContent=w.length?`${w.length} question${w.length>1?"s":""} you got wrong the last time you saw ${w.length>1?"them":"it"}, from all your tests (exam practice, the final exam paper and the practice sets). Get one right and it leaves this list.`:"No mistakes waiting: every question you got wrong, you have since got right. Nice!";
+  $("#mb-go").hidden=!w.length;$("#mb-review").hidden=!w.length;$("#mb-go").textContent=`Redo all ${w.length}`;
+  $("#mb-go").onclick=()=>startRedo(w,"My mistakes");
+  $("#mb-review").onclick=()=>openReview("My mistakes",`${w.length} questions you got wrong last time`,w.map(id=>{let k=-1;exams.forEach(x=>{if(k<0)(x.qs||[]).forEach(([i,kk])=>{if(i===id&&k<0)k=kk})});return [id,k]}),"My mistakes");
+  const L=$("#tl-list");L.innerHTML="";tests.slice(0,12).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${testName(x)} · ${fmtWhen(x.at)}`);histItem(li,x);L.appendChild(li)})}
 /* ===== Practice question sets (from Gary's practice PDFs) ===== */
 let PSETS=[],PSQ={},psSet=store.get("p113-psset","q130"),psOrd=store.get("p113-psord","paper"),psN=store.get("p113-psn",10),psOff=store.get("p113-psoff",{});
 function psCur(){return PSETS.find(x=>x.id===psSet)||PSETS[0]}
@@ -1458,10 +1518,10 @@ function renderPS(){
   $("#ps-pool").textContent=pool.length?`${pool.length} questions in the topics you picked. This round: ${n}${psOrd==="paper"?", in the same order as the PDF":", shuffled"}.`:"Pick at least one topic.";
   $("#ps-go").disabled=!pool.length;$("#ps-fromf").hidden=psOrd!=="paper";
   {const r=store.get("p113-psrun",null),b=$("#ps-resume");b.hidden=!(r&&r.i<r.items.length);if(!b.hidden)b.textContent=`Resume ${r.label}: question ${r.i+1} of ${r.items.length} · score ${r.score}`;}
-  const hs=store.get("p113-psh",[]).filter(x=>x.set===S.id),h=$("#ps-hist");h.innerHTML="";$("#ps-histbox").hidden=!hs.length;
-  hs.slice(0,6).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.retry?" · retry of missed":"")+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));h.appendChild(li)});
+  const hs=[...exams.filter(x=>x.kind==="ps"),...store.get("p113-psh",[])].filter(x=>x.set===S.id).sort((a,b)=>a.at<b.at?1:-1),h=$("#ps-hist");h.innerHTML="";$("#ps-histbox").hidden=!hs.length;
+  hs.slice(0,6).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.retry?" · retry of missed":"")+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));histItem(li,x);h.appendChild(li)});
 }
-function psSave(){if(!quiz||quiz.plan!=="ps")return;store.set("p113-psrun",{items:quiz.items,i:quiz.i+(quiz.answered?1:0),score:quiz.score,missed:quiz.missed,label:quiz.label,psSet:quiz.psSet,at:new Date().toISOString()})}
+function psSave(){if(!quiz||quiz.plan!=="ps"||quiz.redo)return;store.set("p113-psrun",{items:quiz.items,i:quiz.i+(quiz.answered?1:0),score:quiz.score,missed:quiz.missed,label:quiz.label,psSet:quiz.psSet,at:new Date().toISOString()})}
 $("#ps-resume").onclick=()=>{const r=store.get("p113-psrun",null);if(!r)return;
   quiz={items:r.items,i:r.i,score:r.score,missed:r.missed||[],label:r.label,plan:"ps",psSet:r.psSet};
   $("#q-play").hidden=false;$("#q-done").hidden=true;$("#qscrim").hidden=false;showQuestion()};
@@ -1508,7 +1568,7 @@ function renderPaperSetup(){
   const ps=exams.filter(x=>x.kind==="paper"),h=$("#fp-hist");h.innerHTML="";$("#fp-histbox").hidden=!ps.length;
   ps.slice(0,8).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";
     const parts=[];if(x.sa!=null)parts.push(`A ${x.sa}/50`);if(x.sb!=null)parts.push(`B ${x.sb}/50`);
-    sc.textContent=x.part==="full"&&x.sb!=null?`${x.sa+x.sb}/100`:parts.join(" · ");li.append(sc,` · ${parts.length>1?parts.join(" · ")+" · ":""}${fmtWhen(x.at)}`+(x.part==="full"&&x.sb==null?" · Section B not marked yet":""));h.appendChild(li)});
+    sc.textContent=x.part==="full"&&x.sb!=null?`${x.sa+x.sb}/100`:parts.join(" · ");li.append(sc,` · ${parts.length>1?parts.join(" · ")+" · ":""}${fmtWhen(x.at)}`+(x.part==="full"&&x.sb==null?" · Section B not marked yet":""));histItem(li,x);h.appendChild(li)});
 }
 function segSet(sel,attr,val,cb){document.querySelectorAll(sel+" button").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset[attr])===String(val));b.onclick=()=>cb(b.dataset[attr])})}
 function pickPaperA(){
@@ -1594,8 +1654,8 @@ function submitPaper(auto){
     if(!confirm(msg?`You still have ${msg}. Submit anyway?`:"Submit your paper? You can't change your answers after this."))return}
   FP.submitted=true;FP.ended=Date.now();clearInterval(fpTick);$("#fp-timer").hidden=true;
   FP.sa=FP.mcq.length?FP.mcq.filter(x=>{const m=MCQ[x.id];return x.pick===m.opts[m.a]}).length:null;FP.sb=null;FP.view="R";
-  FP.at=new Date().toISOString();exams.unshift({at:FP.at,kind:"paper",part:FP.part,sa:FP.sa,sb:null,score:FP.sa||0,total:FP.mcq.length,of:FP.mcq.length,art:FP.art,mins:Math.round((FP.ended-FP.started)/60000)});
-  exams=exams.slice(0,30);store.set("p113-exams",exams);queueSync();savePaper();renderPaper();
+  FP.at=new Date().toISOString();exams.unshift({at:FP.at,kind:"paper",qs:FP.mcq.map(x=>[x.id,MCQ[x.id]?MCQ[x.id].opts.indexOf(x.pick):-1]),part:FP.part,sa:FP.sa,sb:null,score:FP.sa||0,total:FP.mcq.length,of:FP.mcq.length,art:FP.art,mins:Math.round((FP.ended-FP.started)/60000)});
+  capExams();savePaper();renderPaper();
 }
 function fpScoreB(){const parts=SECB[FP.art]||[];return parts.reduce((s,p,pi)=>s+p.points.reduce((a,pt,k)=>a+((FP.ticks[pi]||[]).includes(k)?pt.m:0),0),0)}
 function renderPaperResults(body,nav,mk,sp){
