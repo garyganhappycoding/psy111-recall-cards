@@ -479,7 +479,8 @@ td.orig .btn{font-size:12px;padding:5px 10px}
       <div class="field"><span class="label">Topics</span><div class="lecpick" id="ps-topics"></div><span class="hint" id="ps-pool"></span></div>
       <div class="field"><span class="label">Order</span><div class="seg" role="group" aria-label="Order" id="ps-ord"><button data-o="paper">Same order as the PDF</button><button data-o="mix">Shuffled</button></div></div>
       <div class="field"><span class="label">How many</span><div class="seg" role="group" aria-label="How many questions" id="ps-n"><button data-n="10">10</button><button data-n="25">25</button><button data-n="0">All of them</button></div></div>
-      <div><button class="btn primary" id="ps-go">Start practice</button></div>
+      <div class="field" id="ps-fromf"><span class="label">Start from question</span><div><input type="number" id="ps-from" min="1" value="1" style="width:90px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit"></div><span class="hint">Skips the questions before this number (same-order mode).</span></div>
+      <div class="sheet-foot"><button class="btn primary" id="ps-go">Start practice</button><button class="btn" id="ps-resume" hidden></button></div>
       <div class="field" id="ps-histbox" hidden><span class="label">Your recent scores</span><ol class="exhist" id="ps-hist"></ol></div>
     </div>
   </section>
@@ -917,7 +918,7 @@ function answerQuiz(btn){
     $("#q-prog").textContent=`Question ${quiz.i+1} of ${quiz.items.length} · Score ${quiz.score}`;
     $("#q-after").hidden=false;$("#q-next").hidden=false;
     requestAnimationFrame(()=>{const bd=$("#q-play .q-body"),af=$("#q-after");if(getComputedStyle(bd).gridTemplateColumns.split(" ").length===1){bd.scrollTo({top:af.offsetTop-bd.offsetTop-8,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}});
-    $("#q-next").textContent=quiz.i+1<quiz.items.length?"Next question →":"See my score →";$("#q-next").focus({preventScroll:true});return}
+    $("#q-next").textContent=quiz.i+1<quiz.items.length?"Next question →":"See my score →";$("#q-next").focus({preventScroll:true});psSave();return}
   const c=byId(q.id);
   document.querySelectorAll("#q-opts .qopt").forEach(b=>{b.disabled=true;if(b.dataset.v===q.right)b.classList.add("right")});
   if(!ok)btn.classList.add("wrong");
@@ -948,6 +949,7 @@ function finishQuiz(){
   quiz.missed.forEach(id=>{const c=byId(id),m=MCQ[id]||PSQ[id];if(c||m){const sp=document.createElement("span");sp.textContent=c?c.name:(m.q.length>90?m.q.slice(0,88)+"…":m.q);mb.appendChild(sp)}});
   $("#q-missbox").hidden=!quiz.missed.length;$("#q-retry").hidden=!quiz.missed.length;$("#q-markmiss").hidden=!quiz.missed.length;
   if(quiz.plan==="exam"||quiz.plan==="ps")$("#q-markmiss").hidden=true;
+  if(quiz.plan==="ps"&&total===quiz.items.length)store.set("p113-psrun",null);
   if(quiz.plan==="ps"&&total&&quiz.psSet){const h=store.get("p113-psh",[]);h.unshift({at:new Date().toISOString(),set:quiz.psSet,score:quiz.score,total,of:quiz.items.length,retry:/missed$/.test(quiz.label)});store.set("p113-psh",h.slice(0,40))}
   if(quiz.plan==="exam"&&total&&!/missed$/.test(quiz.label)){exams.unshift({at:new Date().toISOString(),score:quiz.score,total,of:quiz.items.length});exams=exams.slice(0,30);store.set("p113-exams",exams);queueSync()}
   $("#q-markmiss").disabled=false;$("#q-markmiss").textContent="Mark missed as “Totally forgot”";
@@ -956,7 +958,7 @@ function finishQuiz(){
   quiz.answered=false;$("#q-close").focus({preventScroll:true});
 }
 // retry asks the missed cards again, each in a different way than before
-$("#q-retry").onclick=()=>{const set=quiz.psSet;startQuiz(shuffleArr(quiz.missed.map(id=>PSQ[id]?{id,type:"ps"}:MCQ[id]?{id,type:"mcq"}:{id,type:nextType(id)})),quiz.label+" · missed",quiz.plan);quiz.psSet=set};
+$("#q-retry").onclick=()=>{const set=quiz.psSet;startQuiz(shuffleArr(quiz.missed.map(id=>PSQ[id]?{id,type:"ps"}:MCQ[id]?{id,type:"mcq"}:{id,type:nextType(id)})),quiz.label+" · missed",quiz.plan);quiz.psSet=set;psSave()};
 $("#q-markmiss").onclick=()=>{quiz.missed.forEach(id=>{status[id]="forgot"});saveStatus();$("#q-markmiss").textContent="Marked ✓";$("#q-markmiss").disabled=true};
 function closeQuiz(){const ex=quiz&&(quiz.plan==="exam"||quiz.plan==="ps");$("#qscrim").hidden=true;quiz=null;render();if(ex)renderExam()}
 $("#q-close").onclick=closeQuiz;
@@ -1454,14 +1456,20 @@ function renderPS(){
   all.onclick=()=>{psOff[S.id]=off.size?[]:S.topics.map((_,i)=>i);store.set("p113-psoff",psOff);renderPS()};tb.appendChild(all);
   const pool=psPool(),n=psN?Math.min(psN,pool.length):pool.length;
   $("#ps-pool").textContent=pool.length?`${pool.length} questions in the topics you picked. This round: ${n}${psOrd==="paper"?", in the same order as the PDF":", shuffled"}.`:"Pick at least one topic.";
-  $("#ps-go").disabled=!pool.length;
+  $("#ps-go").disabled=!pool.length;$("#ps-fromf").hidden=psOrd!=="paper";
+  {const r=store.get("p113-psrun",null),b=$("#ps-resume");b.hidden=!(r&&r.i<r.items.length);if(!b.hidden)b.textContent=`Resume ${r.label}: question ${r.i+1} of ${r.items.length} · score ${r.score}`;}
   const hs=store.get("p113-psh",[]).filter(x=>x.set===S.id),h=$("#ps-hist");h.innerHTML="";$("#ps-histbox").hidden=!hs.length;
   hs.slice(0,6).forEach(x=>{const li=document.createElement("li");const sc=document.createElement("span");sc.className="sc";sc.textContent=`${x.score}/${x.total} (${Math.round(x.score/x.total*100)}%)`;li.append(sc,` · ${fmtWhen(x.at)}`+(x.retry?" · retry of missed":"")+(x.total<x.of?` · stopped at ${x.total} of ${x.of}`:""));h.appendChild(li)});
 }
-$("#ps-go").onclick=()=>{const S=psCur(),pool=psPool();if(!pool.length)return;
+function psSave(){if(!quiz||quiz.plan!=="ps")return;store.set("p113-psrun",{items:quiz.items,i:quiz.i+(quiz.answered?1:0),score:quiz.score,missed:quiz.missed,label:quiz.label,psSet:quiz.psSet,at:new Date().toISOString()})}
+$("#ps-resume").onclick=()=>{const r=store.get("p113-psrun",null);if(!r)return;
+  quiz={items:r.items,i:r.i,score:r.score,missed:r.missed||[],label:r.label,plan:"ps",psSet:r.psSet};
+  $("#q-play").hidden=false;$("#q-done").hidden=true;$("#qscrim").hidden=false;showQuestion()};
+$("#ps-go").onclick=()=>{const S=psCur();let pool=psPool();if(!pool.length)return;
+  const from=Math.max(1,+$("#ps-from").value||1);if(psOrd==="paper"&&from>1){pool=pool.filter(q=>q.n>=from);if(!pool.length)return}
   let pick=psN?shuffleArr(pool.slice()).slice(0,psN):pool.slice();
   pick=psOrd==="paper"?pick.sort((a,b)=>a.n-b.n):shuffleArr(pick);
-  startQuiz(pick.map(q=>({id:q.id,type:"ps"})),`${S.short} · ${pick.length} questions`,"ps");quiz.psSet=S.id};
+  startQuiz(pick.map(q=>({id:q.id,type:"ps"})),`${S.short} · ${pick.length} questions`,"ps");quiz.psSet=S.id;psSave()};
 function ensureLecs(){if(!exLecs){const off=new Set(store.get("p113-exoff",[]));exLecs=new Set(lecturesInBank().filter(l=>!off.has(l)))}}
 function pickExam(n){ensureLecs();
   // spread questions across lectures: round-robin over shuffled per-lecture pools
